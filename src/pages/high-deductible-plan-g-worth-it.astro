@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import CTASection from '../components/CTASection.astro';
 import Disclaimer from '../components/Disclaimer.astro';
-import { BUSINESS, MEDICARE_2026 } from '../data/site';
+import { BUSINESS, MEDICARE_2027 } from '../data/site';
 
 const title = 'Is a High-Deductible Plan Worth it...the Pros & Cons';
 const description = 'A fair look at High-Deductible Plan G: lower premiums and real protection on one side, higher out-of-pocket costs on the other. Is it worth it for you?';
@@ -53,10 +53,10 @@ const schema = {
       <h2>The Cons</h2>
       <p>
         The trade-off is real: you pay more out of pocket before coverage kicks in. You cover Medicare's gaps yourself until
-        your costs reach {MEDICARE_2026.hdDeductible} ({MEDICARE_2026.year}), so you need the cash flow to handle a heavy-care year.
+        your costs reach {MEDICARE_2027.hdDeductible} ({MEDICARE_2027.year}), so you need the cash flow to handle a heavy-care year.
       </p>
       <p>
-        In a heavy-care year, the most you'd pay is your lower annual premium <strong>plus</strong> the {MEDICARE_2026.hdDeductible}
+        In a heavy-care year, the most you'd pay is your lower annual premium <strong>plus</strong> the {MEDICARE_2027.hdDeductible}
         deductible. In a light-care year, you still pay the lower premium plus a lower amount for care. Compare either of
         those against a full year of standard Plan G premiums. Because the deductible is fixed and there are savings with the
         premium, even after paying the higher deductible, you're still ahead financially.
@@ -76,7 +76,7 @@ const schema = {
         <Disclaimer variant="tpmo" />
         <p class="text-xs text-navy-500 mt-3 leading-relaxed">
           High-Deductible Plan G involves higher out-of-pocket costs before coverage begins and is not suitable for everyone.
-          The {MEDICARE_2026.hdDeductible} figure is the {MEDICARE_2026.year} deductible set by Medicare and changes annually.
+          The {MEDICARE_2027.hdDeductible} figure is the {MEDICARE_2027.year} deductible set by Medicare and changes annually.
           NY producer license #: {BUSINESS.nyLicense}.
         </p>
       </div>

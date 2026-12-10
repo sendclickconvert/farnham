@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import CTASection from '../components/CTASection.astro';
 import Disclaimer from '../components/Disclaimer.astro';
-import { BUSINESS, MEDICARE_2026 } from '../data/site';
+import { BUSINESS, MEDICARE_2027 } from '../data/site';
 
 const title = 'High-Deductible Plan G vs. Standard Plan G';
 const description = 'High-Deductible Plan G and standard Plan G offer the same coverage — the difference is how you pay. Here\'s how to decide which setting fits you.';
@@ -31,9 +31,9 @@ const schema = {
       <div class="not-prose mb-8 rounded-xl border-l-4 border-crst-gold bg-navy-50 p-5">
         <p class="text-navy-800 leading-relaxed m-0">
           <strong>High-Deductible Plan G and standard Plan G offer the same standardized benefits.</strong> The difference is
-          how you pay: High-Deductible Plan G has a lower premium and a <strong>{MEDICARE_2026.hdDeductible}</strong> annual
-          deductible ({MEDICARE_2026.year}) before full coverage begins. Standard Plan G has a higher monthly premium with a
-          lower deductible ({MEDICARE_2026.partBDeductible} in {MEDICARE_2026.year}).
+          how you pay: High-Deductible Plan G has a lower premium and a <strong>{MEDICARE_2027.hdDeductible}</strong> annual
+          deductible ({MEDICARE_2027.year}) before full coverage begins. Standard Plan G has a higher monthly premium with a
+          lower deductible ({MEDICARE_2027.partBDeductible} in {MEDICARE_2027.year}).
         </p>
       </div>
 
@@ -56,7 +56,7 @@ const schema = {
           <h3 class="font-heading font-semibold text-crst-gold mb-3 mt-0">High-Deductible Plan G</h3>
           <ul class="space-y-2 text-sm text-white/85 list-none p-0 m-0">
             <li>• Lower monthly premium</li>
-            <li>• You pay covered costs up to {MEDICARE_2026.hdDeductible} ({MEDICARE_2026.year}), then the plan pays 100%</li>
+            <li>• You pay covered costs up to {MEDICARE_2027.hdDeductible} ({MEDICARE_2027.year}), then the plan pays 100%</li>
             <li>• Potential for lower total annual cost</li>
           </ul>
         </div>
@@ -64,7 +64,7 @@ const schema = {
           <h3 class="font-heading font-semibold text-crst-primary mb-3 mt-0">Standard Plan G</h3>
           <ul class="space-y-2 text-sm text-navy-600 list-none p-0 m-0">
             <li>• Higher monthly premium</li>
-            <li>• Low out-of-pocket costs once the Part B deductible ({MEDICARE_2026.partBDeductible}) is met</li>
+            <li>• Low out-of-pocket costs once the Part B deductible ({MEDICARE_2027.partBDeductible}) is met</li>
             <li>• Most hands-off; predictable spending</li>
           </ul>
         </div>
@@ -73,7 +73,7 @@ const schema = {
       <h2>The cost trade-off in plain terms</h2>
       <p>
         Neither is "better" in the abstract — it depends on you. With High-Deductible Plan G you pay a lower premium, then
-        cover costs up to {MEDICARE_2026.hdDeductible} before the plan pays 100%. With standard Plan G you pay a higher
+        cover costs up to {MEDICARE_2027.hdDeductible} before the plan pays 100%. With standard Plan G you pay a higher
         premium every month and less when you use care. The right choice is whichever gives you the lower total annual cost
         for the way you actually use care.
       </p>
@@ -81,13 +81,13 @@ const schema = {
       <h2>How the deductible works over a year</h2>
       <p>
         Think of it as a running tally. Early in the year, you pay your share of Medicare-covered costs yourself, and each
-        payment moves you closer to the deductible. The moment your covered costs reach {MEDICARE_2026.hdDeductible}, the
+        payment moves you closer to the deductible. The moment your covered costs reach {MEDICARE_2027.hdDeductible}, the
         plan takes over and pays 100% of Medicare-approved charges for the rest of the year — just like standard Plan G.
       </p>
 
       <h2>Does the Part B deductible count toward it?</h2>
       <p>
-        Yes. The {MEDICARE_2026.year} Part B deductible of {MEDICARE_2026.partBDeductible} counts toward your {MEDICARE_2026.hdDeductible} high-deductible amount.
+        Yes. The {MEDICARE_2027.year} Part B deductible of {MEDICARE_2027.partBDeductible} counts toward your {MEDICARE_2027.hdDeductible} high-deductible amount.
       </p>
 
       <h2>When does the deductible reset?</h2>
@@ -113,7 +113,7 @@ const schema = {
       <div class="not-prose mt-8">
         <Disclaimer variant="tpmo" />
         <p class="text-xs text-navy-500 mt-3 leading-relaxed">
-          {MEDICARE_2026.year} figures are set by Medicare and change annually. Plan availability and pricing vary by insurer
+          {MEDICARE_2027.year} figures are set by Medicare and change annually. Plan availability and pricing vary by insurer
           and location. NY producer license #: {BUSINESS.nyLicense}.
         </p>
       </div>

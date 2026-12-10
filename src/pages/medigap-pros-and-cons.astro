@@ -6,7 +6,7 @@ import Disclaimer from '../components/Disclaimer.astro';
 import AuthorByline from '../components/AuthorByline.astro';
 import { BUSINESS } from '../data/site';
 
-const title = 'Medigap Pros and Cons (2026)';
+const title = 'Medigap Pros and Cons (2027)';
 const description = 'A fair look at Medigap pros and cons: provider freedom and predictable costs on one side, higher premiums and separate drug coverage on the other.';
 const today = '2026-06-03';
 
@@ -17,7 +17,7 @@ const faqs = [
   { q: 'Does Medigap cover prescriptions, dental, or vision?', a: 'No. Medigap covers the gaps in Original Medicare’s medical and hospital coverage. Prescriptions require a separate Part D plan, and dental, vision, and hearing are separate as well.' },
 ];
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Medigap Pros and Cons (2026)', description, author: { '@id': `${BUSINESS.url}/#agent` }, publisher: { '@id': `${BUSINESS.url}/#organization` }, datePublished: today, dateModified: today, mainEntityOfPage: `${BUSINESS.url}/medigap-pros-and-cons` };
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Medigap Pros and Cons (2027)', description, author: { '@id': `${BUSINESS.url}/#agent` }, publisher: { '@id': `${BUSINESS.url}/#organization` }, datePublished: today, dateModified: today, mainEntityOfPage: `${BUSINESS.url}/medigap-pros-and-cons` };
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const speakableSchema = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${BUSINESS.url}/medigap-pros-and-cons#webpage`, name: title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead', 'h2'] } };
 const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faqSchema, speakableSchema] };

@@ -56,7 +56,7 @@ const present = [
   ['R1', HD, 'High-Deductible Plan G is a Medicare Supplement (Medigap) plan with the same standardized benefits as regular Plan G, but with a lower monthly premium and a higher annual deductible'],
   ['R1', HD, 'When you use care, you cover the costs Original Medicare leaves behind — its deductibles, copays, and coinsurance — out of your own pocket.'],
   ['R1', HD, 'Once you reach it, the plan takes over, exactly like a standard supplement.'],
-  ['R1', HD, 'your total annual out of pocket is your lower annual premium plus the $2,950 deductible'],
+  ['R1', HD, 'your total annual out of pocket is your lower annual premium plus the $3,050 deductible'],
   ['R1', HD, 'You trade a lower monthly premium for a higher deductible.'],
   ['R1', HD, 'You only pay if you actually need care.'],
   ['R1', HD, 'Can be a lower total annual cost compared with Standard Plan G'],
@@ -68,11 +68,11 @@ const present = [
   ['R1', HD, 'Is a High-Deductible Plan Worth it'],
   ['R1', WORTH, 'A lower monthly premium than standard Plan G, which frees up cash every month.'],
   ['R1', WORTH, 'Your exposure in any year is capped at the deductible plus your low premium.'],
-  ['R1', WORTH, 'In a heavy-care year, the most you’d pay is your lower annual premium plus the $2,950 deductible.'],
+  ['R1', WORTH, 'In a heavy-care year, the most you’d pay is your lower annual premium plus the $3,050 deductible.'],
   ['R1', WORTH, 'In a light-care year, you still pay the lower premium plus a lower amount for care.'],
   ['R1', WORTH, 'Because the deductible is fixed and there’s savings with the premium, even after paying the higher deductible, you’re still ahead financially.'],
   ['R1', WORTH, 'I’m glad to pull those for you at no cost.'],
-  ['R1', VS, 'Standard Plan G has a higher monthly premium with lower deductible ($283 in 2026).'],
+  ['R1', VS, 'Standard Plan G has a higher monthly premium with lower deductible ($292 in 2027).'],
   ['R1', VS, 'Potential for lower total annual cost'],
   ['R1', VS, 'With standard Plan G you pay a higher premium every month and lesser when you use care.'],
   ['R1', VS, 'The right choice is whichever gives you the lower total annual cost for the way you actually use care'],
@@ -132,7 +132,9 @@ const present = [
   ['R3', '/contact', 'By completing this form, you agree that an authorized representative or licensed insurance agent may contact you by phone, text or email'],
   ['R3', '/contact', 'Please do not submit sensitive personal or health information'],
   ['R3', HOME, 'A non-government health insurance agent'],
-  ['R3', HOME, 'Currently, I represent 5 different healthcare companies with 20+ plan options.'],
+  ['R6', HOME, 'Currently we represent 9 organizations which offer 520 products in your area.'],
+  ['R6', HOME, 'The following disclaimer is cumulative for all plans and all states.'],
+  ['R6', HOME, 'NY producer license #: LA-799338. High-Deductible Medigap plans are not suitable for everyone.'],
   ['R3', HOME, 'Your First Medicare Decisions and Beyond'],
   ['R3', HOME, 'Does Your Current Coverage Still Make Sense?'],
   ['R3', FIRST, 'Medigap Rules Are Different Depending on Where You Live'],
@@ -142,7 +144,7 @@ const present = [
   ['R4', EV, 'After registering, you will receive an attendance email containing information on joining the webinar.'],
   ['R4', EV, 'At the online registration page, please fill in your first name only and leave your last name blank.'],
   ['R4', EV, 'Please self-register, again, with your first name only, at one of the following:'],
-  ['R4', EV, 'Wednesday, December 9, 2026'],
+  // Dec 9, 2026 class date has passed: the Events page now hides it by itself (expected), so no check here.
   ['R4', EV, 'Saturday, December 12, 2026'],
   // Round 5
   ['R5', HOME, 'Request a No-Cost Review'],
@@ -175,6 +177,7 @@ const absent = [
   ['R5', PARTD, 'out-of-pocket cap'],
   ['5.1', '*', 'Plan N'],
   ['R4', EV, 'November 17, 2026'],
+  ['R6', '*', 'Currently, I represent 5 different healthcare companies'],
 ];
 
 let bad = 0;

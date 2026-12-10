@@ -6,7 +6,7 @@ import Disclaimer from '../components/Disclaimer.astro';
 import AuthorByline from '../components/AuthorByline.astro';
 import { BUSINESS } from '../data/site';
 
-const title = 'Medicare Advantage Pros and Cons (2026)';
+const title = 'Medicare Advantage Pros and Cons (2027)';
 const description = 'A fair look at Medicare Advantage pros and cons — low premiums and bundled extras on one side, networks and yearly changes on the other — to help you decide.';
 const today = '2026-06-03';
 
@@ -17,7 +17,7 @@ const faqs = [
   { q: 'Does Medicare Advantage have an out-of-pocket maximum?', a: 'Yes. Medicare Advantage plans include an annual limit on in-network out-of-pocket costs, after which the plan pays 100% of covered services for the rest of the year. Original Medicare by itself has no such cap, which is part of why people add Medigap.' },
 ];
 
-const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Medicare Advantage Pros and Cons (2026)', description, author: { '@id': `${BUSINESS.url}/#agent` }, publisher: { '@id': `${BUSINESS.url}/#organization` }, datePublished: today, dateModified: today, mainEntityOfPage: `${BUSINESS.url}/medicare-advantage-pros-and-cons` };
+const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: 'Medicare Advantage Pros and Cons (2027)', description, author: { '@id': `${BUSINESS.url}/#agent` }, publisher: { '@id': `${BUSINESS.url}/#organization` }, datePublished: today, dateModified: today, mainEntityOfPage: `${BUSINESS.url}/medicare-advantage-pros-and-cons` };
 const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const speakableSchema = { '@context': 'https://schema.org', '@type': 'WebPage', '@id': `${BUSINESS.url}/medicare-advantage-pros-and-cons#webpage`, name: title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead', 'h2'] } };
 const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faqSchema, speakableSchema] };

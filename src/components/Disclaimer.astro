@@ -14,7 +14,8 @@ const tpmoText = variant === 'tpmo' ? DISCLAIMERS.tpmo : DISCLAIMERS.tpmoGeneric
 ---
 
 <aside class="border border-navy-100 bg-navy-50/50 rounded-lg p-4 text-sm leading-relaxed text-navy-600" role="note" aria-label="Required Medicare disclosures">
-  <p>{tpmoText}</p>
+  <p>{DISCLAIMERS.cumulative}</p>
+  <p class="mt-2">{tpmoText}</p>
   {full && (
     <>
       <p class="mt-2">{DISCLAIMERS.noGovernment}</p>

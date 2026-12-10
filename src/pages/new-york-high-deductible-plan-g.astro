@@ -4,9 +4,9 @@ import PageHero from '../components/PageHero.astro';
 import CTASection from '../components/CTASection.astro';
 import Disclaimer from '../components/Disclaimer.astro';
 import AuthorByline from '../components/AuthorByline.astro';
-import { BUSINESS, MEDICARE_2026 } from '../data/site';
+import { BUSINESS, MEDICARE_2027 } from '../data/site';
 
-const title = 'High-Deductible Plan G in New York (2026)';
+const title = 'High-Deductible Plan G in New York (2027)';
 const description = 'In New York, High-Deductible Plan G pairs a lower premium with community rating and year-round guaranteed issue: switch anytime, no health questions.';
 const today = '2026-06-03';
 
@@ -14,7 +14,7 @@ const faqs = [
   { q: 'Is High-Deductible Plan G available in New York?', a: 'Yes. High-Deductible Plan G is available to New York Medicare beneficiaries, and like all Medigap in New York it is offered on a year-round, guaranteed-issue basis — you cannot be turned down and you do not answer health questions to enroll.' },
   { q: 'Why does High-Deductible Plan G make particular sense in New York?', a: 'Because New York uses community rating, premiums tend to run higher than in many states, which makes the lower-premium high-deductible version save proportionally more. And because you can switch any time without underwriting, choosing it carries little long-term risk.' },
   { q: 'Can I switch out of High-Deductible Plan G anytime in New York?', a: 'Yes. New York has continuous open enrollment, so you can move to standard Plan G or another Medigap plan in any month, with no health questions and no risk of being declined.' },
-  { q: 'How much is the High-Deductible Plan G deductible in 2026?', a: `It is ${MEDICARE_2026.hdDeductible} for ${MEDICARE_2026.year}. The Part B deductible (${MEDICARE_2026.partBDeductible}) counts toward it. After you meet the deductible, the plan pays 100% of Medicare-approved costs for the rest of the year.` },
+  { q: 'How much is the High-Deductible Plan G deductible in 2027?', a: `It is ${MEDICARE_2027.hdDeductible} for ${MEDICARE_2027.year}. The Part B deductible (${MEDICARE_2027.partBDeductible}) counts toward it. After you meet the deductible, the plan pays 100% of Medicare-approved costs for the rest of the year.` },
 ];
 
 const articleSchema = { '@context': 'https://schema.org', '@type': 'Article', headline: title, description, author: { '@id': `${BUSINESS.url}/#agent` }, publisher: { '@id': `${BUSINESS.url}/#organization` }, datePublished: today, dateModified: today, mainEntityOfPage: `${BUSINESS.url}/new-york-high-deductible-plan-g`, about: 'High-Deductible Plan G in New York' };
@@ -44,8 +44,8 @@ const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faq
         <p class="text-navy-800 leading-relaxed m-0">
           In New York, <strong>High-Deductible Plan G</strong> pairs a much lower premium with the state’s community rating and
           year-round guaranteed issue. The result: the premium savings are often <strong>larger here</strong>, and you can switch
-          plans <strong>any time of year with no health questions</strong>. The {MEDICARE_2026.year} deductible is
-          {' '}{MEDICARE_2026.hdDeductible}.
+          plans <strong>any time of year with no health questions</strong>. The {MEDICARE_2027.year} deductible is
+          {' '}{MEDICARE_2027.hdDeductible}.
         </p>
       </div>
 
@@ -88,7 +88,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faq
       <h2>Is it right for you in New York?</h2>
       <p>
         It tends to fit New Yorkers who are generally healthy, want to lower monthly costs, and can cover up to
-        {' '}{MEDICARE_2026.hdDeductible} in a heavy-care year. It’s a weaker fit if you expect frequent, costly care. Because you
+        {' '}{MEDICARE_2027.hdDeductible} in a heavy-care year. It’s a weaker fit if you expect frequent, costly care. Because you
         can change later without penalty, many New Yorkers find it low-risk to start here — but
         <strong> it isn’t right for everyone</strong>, and the honest way to decide is to compare your real total annual cost.
       </p>
@@ -111,7 +111,7 @@ const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faq
       <div class="not-prose mt-8">
         <Disclaimer variant="tpmo" />
         <p class="text-xs text-navy-500 mt-3 leading-relaxed">
-          New York guaranteed-issue and community-rating rules reflect state law as of {MEDICARE_2026.year} and may change.
+          New York guaranteed-issue and community-rating rules reflect state law as of {MEDICARE_2027.year} and may change.
           High-Deductible Plan G involves higher out-of-pocket costs before coverage begins and is not suitable for everyone.
           Potential savings vary and are not guaranteed. NY producer license #: {BUSINESS.nyLicense}.
         </p>

@@ -4,7 +4,7 @@ import Hero from '../components/Hero.astro';
 import TrustBar from '../components/TrustBar.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import CTASection from '../components/CTASection.astro';
-import { BUSINESS, SERVICES, MEDICARE_2026 } from '../data/site';
+import { BUSINESS, SERVICES, MEDICARE_2027 } from '../data/site';
 
 // Client-requested display order for the "How I Can Help" grid (site.ts stays untouched).
 const SERVICE_ORDER = [
@@ -92,7 +92,7 @@ const whyPoints = [
           <p class="text-navy-600 leading-relaxed mb-4">
             It works just like a traditional Medicare Supplement plan, with two key differences: you pay a
             <strong class="text-crst-primary"> lower monthly premium</strong> and take on a
-            <strong class="text-crst-primary"> higher annual deductible</strong> ({MEDICARE_2026.hdDeductible} in {MEDICARE_2026.year}).
+            <strong class="text-crst-primary"> higher annual deductible</strong> ({MEDICARE_2027.hdDeductible} in {MEDICARE_2027.year}).
             Once you meet that deductible, coverage works exactly like a standard plan.
           </p>
           <p class="text-navy-600 leading-relaxed mb-6">
@@ -105,7 +105,7 @@ const whyPoints = [
             <h3 class="font-heading font-semibold text-crst-gold mb-3">High-Deductible Medigap</h3>
             <ul class="space-y-2 text-sm text-white/80">
               <li class="flex gap-2"><span class="text-crst-gold">•</span> Lower monthly premiums</li>
-              <li class="flex gap-2"><span class="text-crst-gold">•</span> Higher deductible before coverage begins ({MEDICARE_2026.hdDeductible} in {MEDICARE_2026.year})</li>
+              <li class="flex gap-2"><span class="text-crst-gold">•</span> Higher deductible before coverage begins ({MEDICARE_2027.hdDeductible} in {MEDICARE_2027.year})</li>
               <li class="flex gap-2"><span class="text-crst-gold">•</span> Identical to standard coverage once the deductible is met</li>
             </ul>
           </div>

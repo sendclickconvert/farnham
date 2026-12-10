@@ -1,6 +1,8 @@
 ---
 import { BUSINESS, SERVICES, COUNTIES, DISCLAIMERS, pendingMarker } from '../data/site';
 const currentYear = new Date().getFullYear();
+// Jim's disclaimer: the NY license number and High-Deductible paragraph appear on the home page only.
+const isHome = Astro.url.pathname === '/';
 ---
 
 <footer class="bg-navy-800 text-white/80 relative overflow-hidden">
@@ -83,10 +85,9 @@ const currentYear = new Date().getFullYear();
 
       <!-- Required disclosures (site-wide) -->
       <div class="mt-12 pt-8 border-t border-white/10 space-y-3 text-xs text-white/45 leading-relaxed">
+        <p>{DISCLAIMERS.cumulative}</p>
         <p>{DISCLAIMERS.tpmo}</p>
-        <p>{DISCLAIMERS.noGovernment}</p>
-        <p>{DISCLAIMERS.educational} {DISCLAIMERS.solicitation}</p>
-        <p>NY producer license #: {BUSINESS.nyLicense}. {DISCLAIMERS.hdNotForEveryone}</p>
+        {isHome && <p>NY producer license #: {BUSINESS.nyLicense}. {DISCLAIMERS.hdNotForEveryone}</p>}
         <p><a href="/disclosures" class="underline hover:text-white/70">Read full disclosures &amp; underwriting information &rarr;</a></p>
       </div>
     </div>

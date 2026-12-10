@@ -132,7 +132,7 @@ export const SERVICES = [
     flagship: true,
     summary: 'Lower monthly premiums with the same standardized Medigap protection once your deductible is met. Our specialty.',
     description:
-      'High-Deductible Plan G offers the same standardized benefits as regular Plan G, but with a lower monthly premium in exchange for a higher annual deductible ($2,950 in 2026). For many people — especially in New York and Connecticut — it is one of the most cost-effective ways to cover the gaps in Original Medicare.',
+      'High-Deductible Plan G offers the same standardized benefits as regular Plan G, but with a lower monthly premium in exchange for a higher annual deductible ($3,050 in 2027). For many people — especially in New York and Connecticut — it is one of the most cost-effective ways to cover the gaps in Original Medicare.',
   },
   {
     title: 'Medicare Supplement Insurance (Medigap)',
@@ -245,24 +245,26 @@ export const NAV_ITEMS = [
 ] as const;
 
 // =====================================================================
-// KEY MEDICARE FIGURES — 2026 (grounded in CMS / Medicare.gov)
-// Update each year. Sources: CMS F/G/J Deductible Announcement (Oct 2025),
-// Medicare.gov plan-benefits comparison.
+// KEY MEDICARE FIGURES — 2027 (grounded in CMS / Medicare.gov)
+// Update each year. Converted from 2026 to 2027 on 10 Dec 2026 at Jim's request.
+// Sources: CMS 2027 Medicare Parts A & B premiums and deductibles fact sheet
+// (cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles),
+// CMS CY 2027 Rate Announcement (Part D), Medicare.gov Compare Medigap Plan Benefits.
+// 2026 values were: HD deductible $2,950, Part B deductible $283, Part B premium $202.90,
+// Part A deductible $1,736, Part D out-of-pocket limit $2,100, Part D maximum deductible $615.
+// Only hdDeductible and partBDeductible appear on the site today; the rest are kept
+// here so the next conversion is one edit.
 // =====================================================================
-export const MEDICARE_2026 = {
-  year: 2026,
-  hdDeductible: '$2,950',     // HD Plan F/G annual deductible, CY2026 (CMS)
-  partBDeductible: '$283',    // counts toward the HD deductible
-  // Eligibility note: HD Plan F is only for those eligible before 1/1/2020.
-  // Anyone newly eligible (turning 65 now) uses HD Plan G.
-} as const;
-
-// 2027 figures, read on Medicare.gov (Compare Medigap Plan Benefits) and the CMS
-// October 2026 high-deductible announcement on 27 Nov 2026. Update each year.
 export const MEDICARE_2027 = {
   year: 2027,
-  hdDeductible: '$3,050',
-  partBDeductible: '$292',
+  hdDeductible: '$3,050',        // HD Plan F/G annual deductible, CY2027
+  partBDeductible: '$292',       // counts toward the HD deductible
+  partBPremium: '$209.40',       // standard monthly premium (not shown on the site)
+  partADeductible: '$1,776',     // per benefit period (not shown on the site)
+  partDOutOfPocketLimit: '$2,400', // (not shown on the site)
+  partDMaxDeductible: '$700',    // (not shown on the site)
+  // Eligibility note: HD Plan F is only for those eligible before 1/1/2020.
+  // Anyone newly eligible (turning 65 now) uses HD Plan G.
 } as const;
 
 // =====================================================================
@@ -270,16 +272,17 @@ export const MEDICARE_2027 = {
 // is edited in ONE place. Rendered via <Disclaimer /> and the Footer.
 // =====================================================================
 export const DISCLAIMERS = {
-  // CMS-required TPMO disclaimer (numbered version).
-  // Counts (5 companies / 20+ plan options) confirmed by the client on
-  // 30 Sep 2026. These are compliance facts — update this string whenever
-  // his carrier appointments change.
+  // Jim's disclaimer, word for word (his answer of Dec 2026, relayed by Leizl 10 Dec 2026).
+  // Replaces the earlier TPMO text and the footer paragraphs on government affiliation,
+  // education and solicitation. Compliance wording: do not reword. The counts (9 organizations,
+  // 520 products) are Jim's compliance facts: update them whenever his appointments change.
+  cumulative: 'The following disclaimer is cumulative for all plans and all states.',
   tpmo:
-    'If we do not offer every plan available in your area, any information we provide is limited to those plans we do offer in your area. Please contact Medicare.gov, 1-800-MEDICARE or your local State Health Insurance Program (SHIP) to get information on all of your options. Currently, I represent 5 different healthcare companies with 20+ plan options.',
+    'This is an advertisement. By calling this number or providing your information you agree to speak with a licensed insurance agent about Medicare Advantage, Part D Prescription Drug Plans or Medicare Supplements. Not affiliated with any government agency including Medicare. We do not offer every plan available in your area. Currently we represent 9 organizations which offer 520 products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.',
 
-  // Generic version — acceptable on anonymous landing pages where no ZIP is entered.
+  // Same text for the generic variant: Jim's disclaimer is cumulative for all pages.
   tpmoGeneric:
-    'We do not offer every plan available in your area. Any information we provide is limited to those plans we do offer in your area. Please contact Medicare.gov, 1-800-MEDICARE, or your local State Health Insurance Assistance Program (SHIP) to get information on all of your options.',
+    'This is an advertisement. By calling this number or providing your information you agree to speak with a licensed insurance agent about Medicare Advantage, Part D Prescription Drug Plans or Medicare Supplements. Not affiliated with any government agency including Medicare. We do not offer every plan available in your area. Currently we represent 9 organizations which offer 520 products in your area. Please contact Medicare.gov or 1-800-MEDICARE to get information on all of your options.',
 
   noGovernment:
     'We are not affiliated with or endorsed by the federal government or the Medicare program. This is a proprietary website and is not associated, endorsed, or authorized by the Social Security Administration, the Department of Health and Human Services, or the Centers for Medicare & Medicaid Services.',

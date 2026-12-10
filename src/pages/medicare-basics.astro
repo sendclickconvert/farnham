@@ -3,7 +3,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHero from '../components/PageHero.astro';
 import CTASection from '../components/CTASection.astro';
 import Disclaimer from '../components/Disclaimer.astro';
-import { BUSINESS, MEDICARE_2026 } from '../data/site';
+import { BUSINESS, MEDICARE_2027 } from '../data/site';
 
 const title = 'Medicare Basics: Parts A, B, C, and D Explained';
 const description = 'A plain-language guide to Medicare basics — what Parts A, B, C, and D each cover, what they cost, and how they fit together. No jargon, just the essentials.';
@@ -55,7 +55,7 @@ const schema = {
       <h2>Part B — Medical Insurance</h2>
       <p>
         Part B covers doctor visits, outpatient care, preventive services, lab work, and durable medical equipment. It has a
-        standard monthly premium and an annual deductible ({MEDICARE_2026.partBDeductible} in {MEDICARE_2026.year}), after
+        standard monthly premium and an annual deductible ({MEDICARE_2027.partBDeductible} in {MEDICARE_2027.year}), after
         which you generally pay 20% of the Medicare-approved amount — with no annual cap on its own.
       </p>
 
@@ -81,7 +81,7 @@ const schema = {
       <div class="not-prose mt-8">
         <Disclaimer variant="tpmo" />
         <p class="text-xs text-navy-500 mt-3 leading-relaxed">
-          Figures shown are {MEDICARE_2026.year} amounts set by Medicare and change annually. NY producer license #: {BUSINESS.nyLicense}.
+          Figures shown are {MEDICARE_2027.year} amounts set by Medicare and change annually. NY producer license #: {BUSINESS.nyLicense}.
         </p>
         <p class="text-xs text-navy-500 mt-2 leading-relaxed">
           Source: <a href="https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics" rel="nofollow noopener" target="_blank">Medicare.gov — Medicare basics</a>.
