@@ -43,8 +43,9 @@ export const BUSINESS = {
     longitude: 0,
   },
 
-  // Mailing address (from client docs) — used ONLY in legal/privacy "contact"
-  // text. This is a P.O. Box and must NOT be used as the storefront/map address.
+  // Mailing address: a P.O. Box. Shown in the site footer (Jim's OK, 11 Dec 2026) and in the
+  // legal/privacy "contact" text. It must NOT be used as the storefront/map address or in the
+  // Google Business Profile or schema: that needs a real street address from Jim.
   mailingAddress: 'P.O. Box 85, New Paltz, NY 12561',
 
   owner: 'James W. Farnham',

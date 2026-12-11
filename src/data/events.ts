@@ -60,6 +60,21 @@ export const EVENTS: MedicareEvent[] = [
   { start: '2026-11-17T18:00:00-05:00', end: '2026-11-17T20:00:00-05:00', registerUrl: 'https://bit.ly/4uqy1eD' }, // Tue Nov 17, 6 – 8 PM
   { start: '2026-12-09T18:00:00-05:00', end: '2026-12-09T20:00:00-05:00', registerUrl: 'https://bit.ly/3QA1VhU' }, // Wed Dec 9, 6 – 8 PM
   { start: '2026-12-12T10:00:00-05:00', end: '2026-12-12T12:00:00-05:00', registerUrl: 'https://bit.ly/4tMq0AM' }, // Sat Dec 12, 10 AM – 12 Noon
+  // ---- 2027 (Jim's list of 11 Dec 2026; EST -05:00 until 14 Mar 2027, EDT -04:00 after) ----
+  { start: '2027-01-12T18:00:00-05:00', end: '2027-01-12T20:00:00-05:00', registerUrl: 'https://bit.ly/4zznKPR' }, // Tue Jan 12, 6 – 8 PM
+  { start: '2027-01-23T10:00:00-05:00', end: '2027-01-23T12:00:00-05:00', registerUrl: 'https://bit.ly/4yMlV1H' }, // Sat Jan 23, 10 AM – 12 Noon
+  { start: '2027-02-18T18:00:00-05:00', end: '2027-02-18T20:00:00-05:00', registerUrl: 'https://bit.ly/47BQFH7' }, // Thu Feb 18, 6 – 8 PM
+  { start: '2027-02-20T10:00:00-05:00', end: '2027-02-20T12:00:00-05:00', registerUrl: 'https://bit.ly/4eqaeWj' }, // Sat Feb 20, 10 AM – 12 Noon
+  { start: '2027-03-17T18:00:00-04:00', end: '2027-03-17T20:00:00-04:00', registerUrl: 'https://bit.ly/4jUti2v' }, // Wed Mar 17, 6 – 8 PM
+  { start: '2027-03-20T10:00:00-04:00', end: '2027-03-20T12:00:00-04:00', registerUrl: 'https://bit.ly/4euXjCu' }, // Sat Mar 20, 10 AM – 12 Noon
+  { start: '2027-04-17T10:00:00-04:00', end: '2027-04-17T12:00:00-04:00', registerUrl: 'https://bit.ly/4zA7Kgw' }, // Sat Apr 17, 10 AM – 12 Noon
+  { start: '2027-04-22T18:00:00-04:00', end: '2027-04-22T20:00:00-04:00', registerUrl: 'https://bit.ly/4jTOcim' }, // Thu Apr 22, 6 – 8 PM
+  { start: '2027-05-15T10:00:00-04:00', end: '2027-05-15T12:00:00-04:00', registerUrl: 'https://bit.ly/4B4hIrX' }, // Sat May 15, 10 AM – 12 Noon
+  { start: '2027-05-19T18:00:00-04:00', end: '2027-05-19T20:00:00-04:00', registerUrl: 'https://bit.ly/4zxcO5a' }, // Wed May 19, 6 – 8 PM
+  { start: '2027-06-15T18:00:00-04:00', end: '2027-06-15T20:00:00-04:00', registerUrl: 'https://bit.ly/4B4ii97' }, // Tue Jun 15, 6 – 8 PM
+  { start: '2027-06-26T10:00:00-04:00', end: '2027-06-26T12:00:00-04:00', registerUrl: 'https://bit.ly/4s2YD56' }, // Sat Jun 26, 10 AM – 12 Noon
+  { start: '2027-07-13T18:00:00-04:00', end: '2027-07-13T20:00:00-04:00', registerUrl: 'https://bit.ly/4s7j7dd' }, // Tue Jul 13, 6 – 8 PM
+  { start: '2027-07-17T10:00:00-04:00', end: '2027-07-17T12:00:00-04:00', registerUrl: 'https://bit.ly/3U0FsMK' }, // Sat Jul 17, 10 AM – 12 Noon
 ];
 
 /**

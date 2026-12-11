@@ -134,7 +134,9 @@ const present = [
   ['R3', HOME, 'A non-government health insurance agent'],
   ['R6', HOME, 'Currently we represent 9 organizations which offer 520 products in your area.'],
   ['R6', HOME, 'The following disclaimer is cumulative for all plans and all states.'],
-  ['R6', HOME, 'NY producer license #: LA-799338. High-Deductible Medigap plans are not suitable for everyone.'],
+  ['R6', HOME, 'NY producer license #: LA-799338.'],
+  ['R6', EV, 'Tuesday, January 12, 2027'],
+  ['R6', '/', 'P.O. Box 85, New Paltz, NY 12561'],
   ['R3', HOME, 'Your First Medicare Decisions and Beyond'],
   ['R3', HOME, 'Does Your Current Coverage Still Make Sense?'],
   ['R3', FIRST, 'Medigap Rules Are Different Depending on Where You Live'],
@@ -178,6 +180,9 @@ const absent = [
   ['5.1', '*', 'Plan N'],
   ['R4', EV, 'November 17, 2026'],
   ['R6', '*', 'Currently, I represent 5 different healthcare companies'],
+  ['R6', '/services/medicare-supplement', 'Figures shown are'],
+  ['R6', '/medicare-part-d-late-enrollment-penalty', 'Source:'],
+  ['R6', '/medigap-open-enrollment', 'Source:'],
 ];
 
 let bad = 0;

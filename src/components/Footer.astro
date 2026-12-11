@@ -34,11 +34,8 @@ const isHome = Astro.url.pathname === '/';
             </a>
             <div class="flex items-start gap-2">
               <svg class="w-4 h-4 text-crst-gold shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
-              {BUSINESS.addressConfirmed ? (
-                <span>{BUSINESS.address.full}</span>
-              ) : (
-                <span><Fragment set:html={pendingMarker('footer address: confirmed office address not yet supplied')} />Serving New York and Connecticut by phone and Zoom</span>
-              )}
+              {/* Jim, 11 Dec 2026: keep "Serving New York and Connecticut by phone and Zoom" and add the mailing address. */}
+              <span>{BUSINESS.mailingAddress}<br />Serving New York and Connecticut by phone and Zoom</span>
             </div>
           </div>
         </div>
@@ -89,7 +86,7 @@ const isHome = Astro.url.pathname === '/';
       <div class="mt-12 pt-8 border-t border-white/10 space-y-3 text-xs text-white/45 leading-relaxed">
         <p>{DISCLAIMERS.cumulative}</p>
         <p>{DISCLAIMERS.tpmo}</p>
-        {isHome && <p>NY producer license #: {BUSINESS.nyLicense}. {DISCLAIMERS.hdNotForEveryone}</p>}
+        {isHome && <p>NY producer license #: {BUSINESS.nyLicense}.</p>}
         <p><a href="/disclosures" class="underline hover:text-white/70">Read full disclosures &amp; underwriting information &rarr;</a></p>
       </div>
     </div>
