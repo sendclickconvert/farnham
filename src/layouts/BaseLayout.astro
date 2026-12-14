@@ -36,7 +36,7 @@ const fullTitle =
 // Demo (preview) builds are noindex until PUBLISH=1 is set for the launch build.
 const robotsNoIndex = noIndex || !IS_PUBLISH;
 const pendingMarkers = [
-  !BUSINESS.domainConfirmed && 'final domain: farnhamseniorhealth.com is not registered or confirmed',
+  !BUSINESS.domainConfirmed && 'final domain is not confirmed',
   !BUSINESS.addressConfirmed && 'office/verification address for Google Business Profile (street address and geo withheld from schema)',
 ].filter(Boolean).map((l) => pendingMarker(l as string)).join('');
 

@@ -18,8 +18,9 @@ https://farnham-bryancollinsonl.replit.app (noindex; see "Demo vs launch").
 
 ## Facts still pending (all block `PUBLISH=1`)
 
-1. **Domain.** `farnhamseniorhealth.com` is a placeholder. Checked 20 Nov 2026: not registered (RDAP 404, NXDOMAIN).
-   Set `BUSINESS.domainConfirmed = true` only after it is registered and the same name is in `astro.config.mjs`.
+1. **Domain.** RESOLVED 14 Dec 2026: `jimfarnhaminsurance.com` (bought in the Farnham GHL sub-account, connected to Replit,
+   root and www). `BUSINESS.domainConfirmed = true`; the same name is in `astro.config.mjs`, `scripts/audit.mjs` and `server.mjs`.
+   (The old placeholder `farnhamseniorhealth.com` was never registered.)
 2. **Office / verification address.** Site shows "Serving New York and Connecticut by phone and Zoom"; schema has city and
    state only, no street, no geo. Set `BUSINESS.addressConfirmed = true` with the address Jim supplies for Google verification.
 3. **Licensed-states list.** Eight states appear on About, Where and How I Work, Resources and the FAQ. Jim must reconfirm

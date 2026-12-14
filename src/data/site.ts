@@ -49,13 +49,12 @@ export const BUSINESS = {
   mailingAddress: 'P.O. Box 85, New Paltz, NY 12561',
 
   owner: 'James W. Farnham',
-  // PENDING: farnhamseniorhealth.com is a placeholder name. Checked 20 Nov 2026:
-  // it is NOT registered (RDAP 404, NXDOMAIN) and nobody holds it. Set
-  // `domainConfirmed` to true only after the domain is registered under CRST's
-  // delegate access and the same value is in astro.config.mjs `site`.
-  domainConfirmed: false,
-  domain: 'farnhamseniorhealth.com',
-  url: 'https://farnhamseniorhealth.com',
+  // Domain: jimfarnhaminsurance.com, bought in the Farnham GHL sub-account on 14 Dec 2026 and connected
+  // to the Replit site (root and www). The earlier placeholder farnhamseniorhealth.com was never registered.
+  // The same value must stay in astro.config.mjs `site`, scripts/audit.mjs ORIGIN and server.mjs SITE_HOST.
+  domainConfirmed: true,
+  domain: 'jimfarnhaminsurance.com',
+  url: 'https://jimfarnhaminsurance.com',
 
   // NY producer license number: confirmed by Jim (round 3, p11: NYS number only).
   nyLicense: 'LA-799338',

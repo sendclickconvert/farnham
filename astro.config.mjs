@@ -10,9 +10,9 @@ const LEFT_OUT = new Set(['/privacy', '/terms', '/disclosures', '/contact', '/th
 let LASTMOD = {};
 try { LASTMOD = JSON.parse(fs.readFileSync(new URL('./src/data/lastmod.json', import.meta.url), 'utf8')); } catch {}
 
-// TODO: CONFIRM final production domain with client, then update here + in src/data/site.ts
+// Production domain (bought 14 Dec 2026); keep in step with src/data/site.ts, scripts/audit.mjs and server.mjs.
 export default defineConfig({
-  site: 'https://farnhamseniorhealth.com',
+  site: 'https://jimfarnhaminsurance.com',
   output: 'static',
   trailingSlash: 'never',
   vite: { server: { allowedHosts: true } },

@@ -9,7 +9,7 @@
 //   PUBLISH=1             launch mode: Turnstile becomes mandatory (missing secret = fail closed).
 //   CSP_ENFORCE=1         enforce the Content-Security-Policy (default is Report-Only).
 //   CSP_SCRIPT_UNSAFE_INLINE=1  escape hatch if a hash ever fails: allow inline scripts.
-//   SITE_HOST             canonical host (default farnhamseniorhealth.com); www.* redirects to it.
+//   SITE_HOST             canonical host (default jimfarnhaminsurance.com); www.* redirects to it.
 //   LEAD_DRY_RUN=1        accept leads and log a redaction-only line instead of forwarding (tests only).
 import http from 'node:http';
 import fs from 'node:fs';
@@ -28,7 +28,7 @@ const COMPRESSIBLE = /^(text\/|application\/(json|xml)|image\/svg)/;
 
 export function createApp({ distDir = path.resolve('dist'), env = process.env, fetchImpl = fetch, now = () => Date.now() } = {}) {
   const publish = env.PUBLISH === '1';
-  const siteHost = (env.SITE_HOST || 'farnhamseniorhealth.com').toLowerCase();
+  const siteHost = (env.SITE_HOST || 'jimfarnhaminsurance.com').toLowerCase();
   const log = (...a) => console.log('[server]', ...a);
 
   // ---- per-page CSP: hash every inline script found in the built HTML ----

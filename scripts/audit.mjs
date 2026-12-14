@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const DIST = path.resolve('dist');
-const ORIGIN = 'https://farnhamseniorhealth.com';
+const ORIGIN = 'https://jimfarnhaminsurance.com';
 const PUBLISH = process.env.PUBLISH === '1';
 
 const walk = (d) =>
