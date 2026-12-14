@@ -3,6 +3,7 @@ import { BUSINESS, AGENT, IS_PUBLISH, pendingMarker } from '../data/site';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import '../styles/global.css';
+import lastmod from '../data/lastmod.json';
 
 export interface Props {
   title: string;
@@ -141,7 +142,23 @@ const websiteSchema = {
   publisher: { '@id': `${BUSINESS.url}/#organization` },
 };
 const base = isHome ? [businessSchema, websiteSchema, agentSchema] : [organizationLite, agentSchema];
-const schemaGraph = schema ? [...base, schema] : base;
+// Page schema written before the shared fields existed is completed here, so every WebPage names its
+// url, author and reviewer and every Article and WebPage carries the same last-modified date.
+const pagePath = Astro.url.pathname.replace(/\/$/, '') || '/';
+const modifiedOn = (lastmod as Record<string, string>)[pagePath];
+const agentRef = { '@id': `${BUSINESS.url}/#agent` };
+const completeNode = (n: any): any => {
+  if (!n || typeof n !== 'object') return n;
+  if (Array.isArray(n['@graph'])) return { ...n, '@graph': n['@graph'].map(completeNode) };
+  if (n['@type'] === 'WebPage') {
+    return { ...n, url: n.url ?? canonicalUrl, author: n.author ?? agentRef, reviewedBy: n.reviewedBy ?? agentRef, dateModified: n.dateModified ?? modifiedOn };
+  }
+  if (n['@type'] === 'Article' && modifiedOn && (!n.dateModified || n.dateModified < modifiedOn)) {
+    return { ...n, dateModified: modifiedOn };
+  }
+  return n;
+};
+const schemaGraph = schema ? [...base, completeNode(schema)] : base;
 ---
 
 <!DOCTYPE html>
