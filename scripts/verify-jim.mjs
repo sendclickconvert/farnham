@@ -136,7 +136,7 @@ const present = [
   ['R6', HOME, 'The following disclaimer is cumulative for all plans and all states.'],
   ['R6', HOME, 'NY producer license #: LA-799338.'],
   ['R6', EV, 'Tuesday, January 12, 2027'],
-  ['R6', '/', 'P.O. Box 85, New Paltz, NY 12561'],
+  ['R6', '/', 'Serving New York and Connecticut by phone and Zoom'],
   ['R3', HOME, 'Your First Medicare Decisions and Beyond'],
   ['R3', HOME, 'Does Your Current Coverage Still Make Sense?'],
   ['R3', FIRST, 'Medigap Rules Are Different Depending on Where You Live'],
@@ -147,7 +147,7 @@ const present = [
   ['R4', EV, 'At the online registration page, please fill in your first name only and leave your last name blank.'],
   ['R4', EV, 'Please self-register, again, with your first name only, at one of the following:'],
   // Dec 9, 2026 class date has passed: the Events page now hides it by itself (expected), so no check here.
-  ['R4', EV, 'Saturday, December 12, 2026'],
+  // The 12 Dec 2026 class has passed, so the Events page hides it by itself (expected).
   // Round 5
   ['R5', HOME, 'Request a No-Cost Review'],
 ];
@@ -180,6 +180,7 @@ const absent = [
   ['5.1', '*', 'Plan N'],
   ['R4', EV, 'November 17, 2026'],
   ['R6', '*', 'Currently, I represent 5 different healthcare companies'],
+  ['R6', '*', 'P.O. Box 85'],
   ['R6', '/services/medicare-supplement', 'Figures shown are'],
   ['R6', '/medicare-part-d-late-enrollment-penalty', 'Source:'],
   ['R6', '/medigap-open-enrollment', 'Source:'],

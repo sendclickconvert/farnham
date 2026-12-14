@@ -43,10 +43,9 @@ export const BUSINESS = {
     longitude: 0,
   },
 
-  // Mailing address: a P.O. Box. Shown in the site footer (Jim's OK, 11 Dec 2026) and in the
-  // legal/privacy "contact" text. It must NOT be used as the storefront/map address or in the
-  // Google Business Profile or schema: that needs a real street address from Jim.
-  mailingAddress: 'P.O. Box 85, New Paltz, NY 12561',
+  // Service-area business: NO street address and NO P.O. box is shown anywhere on the site (Bryan, 14 Dec 2026).
+  // Jim's own profiles for the footer icons. Leave a value empty until Jim supplies the real URL; empty ones are not shown.
+  social: { facebook: '', youtube: '' },
 
   owner: 'James W. Farnham',
   // Domain: jimfarnhaminsurance.com, bought in the Farnham GHL sub-account on 14 Dec 2026 and connected
