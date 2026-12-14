@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Ellenville in?',
+    a: 'Ellenville ZIP code 12428 starts with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Ellenville?',
+    a: 'Yes. Ellenville Regional Hospital is at 10 Healthy Way. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check that hospital and your doctors by name.',
+  },
+  {
+    q: 'Where can I get a meal or use a computer in Ellenville?',
+    a: 'The Ulster County Community Café meets at 50 Center Street on Mondays and Wednesdays at 11:30, and you must reserve a seat. The Ellenville Public Library & Museum is at 40 Center Street.',
+  },
+  {
+    q: 'I live in Napanoch or Kerhonkson. Can you still help me?',
+    a: 'Yes. The Town of Wawarsing is wider than the village, and I help people across it. I meet by phone or Zoom, so your hamlet does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Ellenville"
+  slug="ellenville"
+  county="ulster"
+  seoTitle="Medicare Help in Ellenville, NY | Farnham Senior Health"
+  description="Medicare help for Ellenville and the Town of Wawarsing, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and local hospital. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Ellenville and the Town of Wawarsing."
+  wikiPath="Ellenville,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12428)"
+  mapQuery="Ellenville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rochester', slug: 'rochester' }, { name: 'Rosendale', slug: 'rosendale' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Gardiner', slug: 'gardiner' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Ellenville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Ellenville and the
+    Town of Wawarsing. Ellenville Regional Hospital is in the village, so how each plan treats that hospital is a real question. The first conversation is no-cost and carries
+    no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Ellenville and across the Town of Wawarsing compare Medicare Supplement, Part D and Medicare Advantage plans. Ellenville has its own hospital, and that
+    shapes the plan choice.
+  </Fragment>
+
+  <h2>A hospital inside the village</h2>
+  <p>
+    Ellenville Regional Hospital is at 10 Healthy Way. It calls itself a critical access hospital and a teaching hospital. Its website lists an emergency department, urgent
+    care, cardiology, physical therapy and other services.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, so the hospital in your village is covered.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. I check whether the hospital and your doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Village hall, town hall and the hamlets between</h2>
+  <p>
+    The Village of Ellenville and the Town of Wawarsing are two governments. Village offices are at the Government Center, 2 Elting Court, open weekdays from 8:30 to 4:00. Town
+    Hall is at 108 Canal Street, open weekdays from 8:00 to 4:00. The town’s recreation pages list Camp Shawangunk, pools and town parks.
+  </p>
+  <p>
+    The local chamber of commerce says Route 209 runs through Ellenville, Napanoch, the hamlet of Wawarsing and Kerhonkson. It also says most of Minnewaska State Park and Sam’s
+    Point Preserve lie in the town. Downtown Ellenville, along Canal, Center, Liberty, Main and Market Streets, is a National Register historic district.
+  </p>
+
+  <h2>Meals, books and rides</h2>
+  <p>
+    The Ulster County Community Café meets at the Trudy Resnick Farber Building, 50 Center Street, on Mondays and Wednesdays at 11:30. You must reserve a seat by calling
+    (845) 443-8836. The Ellenville Public Library & Museum is at 40 Center Street. It was chartered in 1893 and serves the Ellenville School District and the towns of Wawarsing and
+    Rochester.
+  </p>
+  <p>
+    The county’s Office for the Aging also lists rides for people 60 and older. These include volunteer drivers to medical visits and a weekly shopping trip. Its
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP program</a>
+    offers free Medicare counseling at 1003 Development Court in Kingston.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Ellenville</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to drive to Kingston. We start with your doctors, your hospital and your medications. Then I compare what each option would cost
+    in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Ellenville’s ZIP code, 12428, starts with 124, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

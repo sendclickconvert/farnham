@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Gardiner in?',
+    a: 'Gardiner Town Hall uses ZIP code 12525, which starts with 124. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code, so check yours if your mail comes through New Paltz.',
+  },
+  {
+    q: 'Is there a hospital in Gardiner?',
+    a: 'I could not confirm one. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is a hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Gardiner?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free counseling program. Call (845) 340-3456. Counselors meet clients in Kingston and can also arrange community appointments.',
+  },
+  {
+    q: 'Can you help me if I live in the Shawangunk Mountains part of town?',
+    a: 'Yes. I meet by phone or Zoom, so the distance from the hamlet does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Gardiner"
+  slug="gardiner"
+  county="ulster"
+  seoTitle="Medicare Help in Gardiner, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Gardiner, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, library and county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Gardiner and the Wallkill Valley."
+  wikiPath="Gardiner,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12525)"
+  mapQuery="Gardiner, NY"
+  faqs={faqs}
+  nearby={[{ name: 'New Paltz', slug: 'new-paltz' }, { name: 'Shawangunk', slug: 'shawangunk' }, { name: 'Plattekill', slug: 'plattekill' }, { name: 'Rosendale', slug: 'rosendale' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Gardiner, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Gardiner. I could not confirm a
+    hospital in town, so how a plan treats hospitals matters. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Gardiner compare Medicare Supplement, Part D and Medicare Advantage plans. Gardiner has no hospital that I could confirm, so I start with where you get
+    your care.
+  </Fragment>
+
+  <h2>Medicare in the Town of Gardiner</h2>
+  <p>
+    Gardiner Town Hall is at 2340 State Route 44/55, ZIP code 12525. The town lists its hours as Monday through Friday, 9:00 am to 4:00 pm. Wikipedia lists the town’s ZIP codes
+    as 12525 and 12561, the second of which is New Paltz. Because of that, your mailing address may not match the name of the town.
+  </p>
+  <p>
+    Wikipedia also says the Wallkill Valley Rail Trail begins in the southern part of Gardiner, at Denniston Road, and runs north toward Kingston. It lists Majestic Park, off
+    Farmer’s Turnpike, with a playground and a disc golf course. The town’s Parks and Recreation Committee posts its own events, including a full moon night hike.
+  </p>
+
+  <h2>Getting care from Gardiner</h2>
+  <p>
+    I could not confirm a hospital inside the Town of Gardiner. HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston, is one I verified. Your doctors and hospital decide
+    which plan fits.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network and has a yearly limit. Check your hospital and doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local and county help</h2>
+  <p>
+    Gardiner Library is at 133 Farmer’s Turnpike. Its site lists a Digital Navigator Program for technology help, plus printing, faxing and scanning. That can help when a Medicare
+    form needs to go out. The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program.
+  </p>
+  <p>
+    The county lists Community Café lunches for people 60 and older, including one at the Town of New Paltz Community Center, 3 Veterans Drive. It also lists Neighbor to
+    Neighbor volunteer drivers and limited medical trips for people 60 and older.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Gardiner</h2>
+  <p>
+    I meet by phone or Zoom. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Gardiner’s ZIP code, 12525, starts with 124, so you fall in the Mid-Hudson price region, the same as New Paltz and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state
+      lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,102 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Esopus in?',
+    a: 'The town’s own pages use ZIP codes 12466 (Port Ewen), 12487 (Ulster Park), 12429, 12417 and 12493. All start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Esopus?',
+    a: 'I could not confirm one. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is a hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Esopus?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free counseling program. Call (845) 340-3456. Counselors meet clients in Kingston and can also arrange community appointments.',
+  },
+  {
+    q: 'Does it matter that my mail says Port Ewen, Ulster Park or West Park?',
+    a: 'Not for your price region. The ZIP codes the town lists for these places all start with 124. It can matter for which doctors and hospitals you use, so I start with your care.',
+  },
+];
+---
+
+<TownPage
+  name="Esopus"
+  slug="esopus"
+  county="ulster"
+  seoTitle="Medicare Help in Esopus, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Esopus, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free county counseling. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Esopus, from Port Ewen to West Park."
+  wikiPath="Esopus,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12466 and 12487)"
+  mapQuery="Town of Esopus, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Kingston', slug: 'kingston' }, { name: 'Highland', slug: 'highland' }, { name: 'Marlborough', slug: 'marlborough' }, { name: 'Ulster', slug: 'ulster' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Esopus, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Esopus, from Port Ewen to
+    West Park. I could not confirm a hospital inside the town, so how a plan treats hospitals matters. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Esopus compare Medicare Supplement, Part D and Medicare Advantage plans. The town spreads across several hamlets and ZIP codes, so I start with
+    where you get your care.
+  </Fragment>
+
+  <h2>Medicare in the Town of Esopus</h2>
+  <p>
+    The Town of Esopus includes the hamlets of Port Ewen, Ulster Park, West Park, Sleightsburgh and Connelly. Town Hall is at 1 Town Hall Way in Ulster Park, and its community room
+    is on the lower level. The town’s own pages use addresses in Port Ewen, Ulster Park, Esopus, Connelly and West Park. Your mailing address may not match the name of the town.
+  </p>
+  <p>
+    The town lists parks in several of those hamlets. They include Ross Park at 208 Bowne Street in Port Ewen, Cas Landi Park at 1390 Route 213 in Ulster Park, and Joe Clark
+    Park in West Park.
+  </p>
+
+  <h2>Getting care from Esopus</h2>
+  <p>
+    I could not confirm a hospital inside the Town of Esopus. HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston, is one I verified. Your doctors and hospital decide
+    which plan fits.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network and has a yearly limit. Check your hospital and doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Places in town where I would start</h2>
+  <p>
+    The Town of Esopus Library is at 128 Canal Street in Port Ewen. Its site lists adult programs and book clubs. The Klyne Esopus Museum is at 764 Route 9W in Ulster Park.
+    Its site lists free admission and seasonal hours from April 1 through October 31.
+  </p>
+
+  <h2>Free county help</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The county also lists Neighbor to Neighbor volunteer drivers, senior shopping trips, and limited medical trips for people 60
+    and older. Ask the Office for the Aging which of these cover your address.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Esopus</h2>
+  <p>
+    I meet by phone or Zoom, so it does not matter which hamlet you live in. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Esopus ZIP codes such as 12466 and 12487 start with 124, so you fall in the Mid-Hudson price region, the same as Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state
+      lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

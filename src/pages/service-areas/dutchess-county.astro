@@ -1,4 +1,5 @@
 ---
+import PlacesList from '../../components/PlacesList.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
@@ -99,6 +100,14 @@ const schema = { '@context': 'https://schema.org', '@graph': [
         seen real change in who runs its hospitals, that stability is worth something. We’d look at which doctors you want to keep and
         make sure your coverage protects that choice.
       </p>
+
+      <h2>Places in Dutchess County I serve</h2>
+      <p>
+        Every place below has its own page, with the state price region, local senior services and answers for that town. For the plans themselves, see <a href="/services/medicare-supplement">Medicare Supplement</a>,
+        <a href="/services/prescription-drug-plans">Part D drug plans</a> and <a href="/services/medicare-advantage">Medicare Advantage</a>.
+      </p>
+      <PlacesList county="dutchess" />
+      
 
       <h2>How we meet</h2>
       <p>

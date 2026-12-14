@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Highland Falls in?',
+    a: 'Highland Falls ZIP code 10928 starts with 109, which puts you in the state’s Westchester region, even though you live in Orange County. The state sets your region by the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Highland Falls?',
+    a: 'I could not confirm a civilian hospital in the village. The Newburgh campus of Montefiore St. Luke’s Cornwall is at 70 Dubois Street in Newburgh. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Is there help with rides to appointments?',
+    a: 'The Town of Highlands runs Dial-A-Bus, with half fare for riders 60 and older. It serves Highland Falls, Fort Montgomery, Bear Mountain and West Point on weekdays. Book at least 24 hours ahead at 845-446-7433.',
+  },
+  {
+    q: 'Where is the village library?',
+    a: 'The Highland Falls Library is at 298 Main Street, and its phone is (845) 446-3113. It lists adult book clubs and Mah Jongg. Call before you go, because hours differ by day.',
+  },
+];
+---
+
+<TownPage
+  name="Highland Falls"
+  slug="highland-falls"
+  county="orange"
+  seoTitle="Medicare Help in Highland Falls, NY | Farnham Senior Health"
+  description="Medicare help in Highland Falls, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, Dial-A-Bus rides and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Highland Falls, in the Town of Highlands."
+  wikiPath="Highland_Falls,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10928)"
+  mapQuery="Highland Falls, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Highlands', slug: 'highlands' }, { name: 'Cornwall-on-Hudson', slug: 'cornwall-on-hudson' }, { name: 'Cornwall', slug: 'cornwall' }, { name: 'New Windsor', slug: 'new-windsor' }, { name: 'Newburgh', slug: 'newburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Highland Falls, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Highland Falls. The village
+    sits in the Town of Highlands, and its ZIP code puts you in the Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Highland Falls compare Medicare Supplement, Part D and Medicare Advantage plans. The village has a historic Village Hall, a public library and a town bus service.
+  </Fragment>
+
+  <h2>The village and the Town of Highlands</h2>
+  <p>
+    The Town of Highlands says the village was incorporated as Highland Falls in 1906. It was called Buttermilk Falls until the late 1800s. Village Hall is at 303 Main Street, and the
+    ZIP code is 10928. The National Park Service’s National Register database lists Highland Falls Village Hall, with a 1982 date. The village sits inside the
+    <a href="/service-areas/highlands">Town of Highlands</a>, whose Town Hall is at 254 Main Street.
+  </p>
+  <p>
+    The town’s history page says the federal government bought private land here for a military post in 1790. That post was the start of West Point.
+  </p>
+
+  <h2>Rides, the library and day-to-day help</h2>
+  <p>
+    The Town of Highlands runs Dial-A-Bus. Weekday service runs 8 AM to 4 PM. It covers Highland Falls, Fort Montgomery, Bear Mountain and West
+    Point. Seniors 60 and older pay half fare. Book at least 24 hours ahead at 845-446-RIDE. The office is at 254 Main Street.
+  </p>
+  <p>
+    The Highland Falls Library is at 298 Main Street. Its website says Mrs. J. P. Morgan gave the library to the village around 1884. The state chartered it in 1896, and the
+    current building opened on August 6, 2001. It is open 10 AM to 5 PM Monday and Wednesday through Friday, and until 7 PM on Tuesday. Its adult programs include
+    book clubs and Mah Jongg.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a civilian hospital inside the village. Montefiore St. Luke’s Cornwall has a 242-bed Newburgh campus at 70 Dubois Street in Newburgh. Its Cornwall campus, at
+    19 Laurel Avenue in Cornwall, is an outpatient center that includes the Littman Cancer Center. Garnet Health Medical Center is at 707 East Main Street in Middletown.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in any of these towns.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I help</h2>
+  <p>
+    New York’s <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> program offers free
+    Medicare counseling. The state helpline is 1-800-701-0501, and callers say which county they live in. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Highland Falls ZIP code 10928 starts with 109, so you fall in the Westchester price region. Orange County is split between two regions, so a neighbor with a 125 ZIP code may see
+      different prices. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

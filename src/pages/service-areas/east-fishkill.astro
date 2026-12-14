@@ -1,0 +1,94 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is East Fishkill in?',
+    a: 'Hopewell Junction ZIP code 12533 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in East Fishkill?',
+    a: 'Dutchess County’s hospital list names none in East Fishkill. It names two in Poughkeepsie: MidHudson Regional Hospital and Vassar Brothers Medical Center. A Medigap plan works at any hospital that accepts Medicare. With Medicare Advantage, check the network by name.',
+  },
+  {
+    q: 'Where is the senior center in East Fishkill?',
+    a: 'The county’s Friendship Center is in the East Fishkill Community Center at 890 Route 82, Hopewell Junction. It lists weekday hours of 10 a.m. to 2 p.m. and the phone number 845-226-3605.',
+  },
+  {
+    q: 'Do I have to travel to meet you from East Fishkill?',
+    a: 'I meet by phone or Zoom screen-share, so you can stay home.',
+  },
+];
+---
+
+<TownPage
+  name="East Fishkill"
+  slug="east-fishkill"
+  county="dutchess"
+  seoTitle="Medicare Help in East Fishkill, NY | Farnham Senior Health"
+  description="Local Medicare help for East Fishkill and Hopewell Junction, NY: Medigap, Part D, Medicare Advantage, Mid-Hudson prices and a county senior center."
+  subtitle="Plain-English Medicare guidance for the Town of East Fishkill and Hopewell Junction."
+  wikiPath="East_Fishkill,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12533)"
+  mapQuery="East Fishkill, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Fishkill', slug: 'fishkill' }, { name: 'Wappinger', slug: 'wappinger' }, { name: 'LaGrange', slug: 'lagrange' }, { name: 'Beacon', slug: 'beacon' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in East Fishkill, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of East Fishkill, including
+    Hopewell Junction. The county runs a senior Friendship Center at the East Fishkill Community Center. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in East Fishkill compare Medicare Supplement, Part D and Medicare Advantage plans. Hopewell Junction uses ZIP code 12533 and sits in the state’s Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Medicare in the Town of East Fishkill</h2>
+  <p>
+    Town Hall is at 330 Route 376 in Hopewell Junction. Wikipedia says the town formed in 1849 from the eastern part of the Town of Fishkill. It lists Hopewell Junction and Stormville
+    among the town’s hamlets. The Dutchess Rail Trail runs 13.4 miles from Poughkeepsie to the restored Hopewell Depot in Hopewell Junction. The county says it passes through LaGrange, Wappinger and East Fishkill.
+  </p>
+
+  <h2>The Friendship Center and the library</h2>
+  <p>
+    The county Office for the Aging runs a Friendship Center in the East Fishkill Community Center, at 890 Route 82. It lists weekday hours of 10 a.m. to 2 p.m. and the phone
+    number 845-226-3605. The county’s page gives no meal or registration details. Call the Office for the Aging at 845-486-2555 before you go.
+  </p>
+  <p>
+    The East Fishkill Community Library is at 348 Route 376, and its phone number is 845-221-9943.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list names no hospital in East Fishkill. It names two in Poughkeepsie. They are MidHudson Regional Hospital at 241 North Road and Vassar Brothers Medical Center at 45 Reade Place. Each kind of plan treats them differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Office for the Aging also runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The HIICAP hotline is 845-486-2566. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in East Fishkill</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The Hopewell Junction ZIP code, 12533, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

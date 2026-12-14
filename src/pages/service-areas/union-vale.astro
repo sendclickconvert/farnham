@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Union Vale in?',
+    a: 'Union Vale ZIP codes, including 12540 in LaGrangeville and 12585 in Verbank, start with 125. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Union Vale?',
+    a: 'The state’s hospital directory lists none in Union Vale. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check each hospital and doctor by name in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Does Union Vale have a senior center?',
+    a: 'The town runs the Union Vale Senior Club at 8 Tymor Park Road in LaGrangeville. It is open to people age 50 and over. The club phone is 845-260-0962.',
+  },
+  {
+    q: 'Can you help with Medicare if I belong to the Senior Club?',
+    a: 'Yes. I help members and non-members alike. I meet by phone or Zoom, so you can stay home.',
+  },
+];
+---
+
+<TownPage
+  name="Union Vale"
+  slug="union-vale"
+  county="dutchess"
+  seoTitle="Medicare Help in Union Vale, NY | Farnham Senior Health"
+  description="Local Medicare help for Union Vale, NY, including LaGrangeville and Verbank: Medigap, Part D, Medicare Advantage, Mid-Hudson prices and free counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Union Vale, including LaGrangeville and Verbank."
+  wikiPath="Union_Vale,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12540 and 12585)"
+  mapQuery="Union Vale, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Beekman', slug: 'beekman' }, { name: 'LaGrange', slug: 'lagrange' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }, { name: 'East Fishkill', slug: 'east-fishkill' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Union Vale, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Union Vale, including LaGrangeville and Verbank.
+    The town runs its own Senior Club at Tymor Park. The first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Union Vale compare Medicare Supplement, Part D and Medicare Advantage plans. The state lists no hospital in Union Vale, so how a plan treats hospitals is a real question here.
+  </Fragment>
+
+  <h2>Medicare in Union Vale</h2>
+  <p>
+    Union Vale Town Hall is at 249 Duncan Road in LaGrangeville, ZIP code 12540. It is open Monday through Thursday, 8:00 a.m. to 4:00 p.m., and its number is 845-724-5600. The Union Vale Fire District
+    runs two stations. Station 1 is at 3373 Route 82 in Verbank, ZIP code 12585, and Station 2 is at 1795 Clove Road in LaGrangeville. The town’s Albrecht Equestrian Center and its Historical Society
+    each have a page on the town’s site.
+  </p>
+
+  <h2>The Senior Club at Tymor Park</h2>
+  <p>
+    The town calls Tymor Park the largest municipal park in New York State. The Union Vale Senior Center is there, at 8 Tymor Park Road. The Senior Club is open to people age 50 and over. It is open
+    weekdays, with hours that change by day, and it holds a members’ meeting and luncheon on the third Friday of each month. In winter it follows the Arlington Central School snow closure policy. The
+    club phone is also the number for Erna’s Medical Closet, where you can donate or borrow medical equipment. Union Vale Public Library shares the same address and is open Saturday and Sunday, 9 a.m. to 5 p.m.
+  </p>
+
+  <h2>Hospitals when you live in Union Vale</h2>
+  <p>
+    The New York State Department of Health directory lists no hospital in Union Vale. It lists Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie and the Mid-Hudson Valley Division
+    of Westchester Medical Center at 241 North Road in Poughkeepsie. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program. The HIICAP
+    hotline is 845-486-2566. The town’s website also links to a county flyer for Gogo Grandparent, a ride service for seniors.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Union Vale</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in
+    a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Union Vale’s ZIP codes, 12540 and 12585, start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

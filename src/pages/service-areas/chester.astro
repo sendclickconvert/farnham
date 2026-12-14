@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Chester in?',
+    a: 'Chester ZIP code 10918 starts with 109, which puts you in the state’s Westchester region, not Mid-Hudson. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Chester?',
+    a: 'I could not confirm a hospital in Chester. The nearest one I verified is Garnet Health Medical Center at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Does the Town of Chester have a senior center?',
+    a: 'Yes. The town’s recreation office is at 81 Laroe Road. Its site describes a Senior Center for residents 60 and older. It posts exercise classes and a senior dining program on Mondays and Thursdays. Reserve meals 24 hours ahead at 845-469-7000, option 3.',
+  },
+  {
+    q: 'Can you help me if I live outside the village?',
+    a: 'Yes. The Village of Chester sits inside the Town of Chester, and your Medicare benefits are the same wherever you live. I meet by phone or Zoom, so I can help in Sugar Loaf or on a back road.',
+  },
+];
+---
+
+<TownPage
+  name="Chester"
+  slug="chester"
+  county="orange"
+  seoTitle="Medicare Help in Chester, NY | Farnham Senior Health"
+  description="Local Medicare help for Chester, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, the town senior center and Dial-A-Bus. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Chester, including Sugar Loaf."
+  wikiPath="Chester,_Orange_County,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10918)"
+  mapQuery="Chester, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Goshen', slug: 'goshen' }, { name: 'Monroe', slug: 'monroe' }, { name: 'Warwick', slug: 'warwick' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Chester, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Chester. The town
+    runs its own senior center, with a dining program, and a Dial-A-Bus for rides. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Chester compare Medicare Supplement, Part D and Medicare Advantage plans. The town has a senior center and a shared-ride bus. I could not confirm a
+    hospital in town, and that shapes the choice of plan.
+  </Fragment>
+
+  <h2>Medicare in the Town and Village of Chester</h2>
+  <p>
+    Town Hall is at 1786 Kings Highway. Village Hall is at 47 Main Street. The village was incorporated in 1892. The town historian describes Sugar Loaf as a hamlet of
+    craftsmen by the 1740s. The historian also notes that Chester made cream cheese by the 1870s. The Chester Historical Society runs the local history museum in the
+    1915 Erie Station, at 19 Winkler Place. Chester Public Library is at 1784 Kings Highway.
+  </p>
+
+  <h2>Hospitals and doctors for Chester residents</h2>
+  <p>
+    I could not confirm a hospital inside the town. The nearest one I verified is Garnet Health Medical Center, at 707 East Main Street in Middletown. Each plan type treats a
+    hospital like this one differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The senior center and rides</h2>
+  <p>
+    The Town of Chester Recreation office is at 81 Laroe Road. Its site describes the Senior Center as the hub for residents 60 and older. It lists Gentle Stretch and Chair Yoga classes, card games,
+    and a senior dining program on Mondays and Thursdays. Meals need a reservation 24 hours ahead. Chester Commons, the park at that address, has senior exercise equipment. Schedules change,
+    so call Town Hall at 845-469-7000 first.
+  </p>
+  <p>
+    The Chester and Goshen Dial-A-Bus charges seniors $2 each way and stops at the Chester ShopRite on weekdays. Residents inside the Monroe-Woodbury school district can also use the
+    Monroe Dial-A-Ride. Both are worth knowing about if a doctor’s office is far from home.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York runs a free Medicare counseling program called
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Its helpline, 1-800-701-0501,
+    routes you to your local program by ZIP code. The Orange County Office for the Aging is at 40 Matthews Street in Goshen. I am an independent agent, and the first conversation with
+    me is no-cost. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Chester</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I can also explain
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Chester’s ZIP code, 10918, starts with 109, so you fall in the Westchester price region, not Mid-Hudson. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

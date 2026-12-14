@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Harriman in?',
+    a: 'The village’s ZIP code is 10926, which starts with 109. That puts you in the state’s Westchester region, not the Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is Harriman in the Town of Monroe or the Town of Woodbury?',
+    a: 'Both. The village says it is almost equally split between the two towns. Your town decides which town senior center you can join, but it does not change your Medicare plan choices.',
+  },
+  {
+    q: 'Is there a hospital in Harriman?',
+    a: 'I did not find a hospital listed in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. A Medigap plan works with any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Which library serves Harriman?',
+    a: 'Monroe Free Library, at 44 Millpond Parkway in Monroe, says residents of Monroe and some portions of Harriman can get a library card. Call the library to check your address.',
+  },
+];
+---
+
+<TownPage
+  name="Harriman"
+  slug="harriman"
+  county="orange"
+  seoTitle="Medicare Help in Harriman, NY | Farnham Senior Health"
+  description="Medicare help for Harriman, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, town senior centers and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Harriman, in the towns of Monroe and Woodbury."
+  wikiPath="Harriman,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10926)"
+  mapQuery="Harriman, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Monroe', slug: 'monroe' }, { name: 'Woodbury', slug: 'woodbury' }, { name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Harriman, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Harriman. The village is split
+    between the Town of Monroe and the Town of Woodbury. Its ZIP code is priced in the Westchester region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Harriman compare Medicare Supplement, Part D and Medicare Advantage plans. Harriman sits in two towns, which affects the senior center you can
+    join.
+  </Fragment>
+
+  <h2>A village in two towns</h2>
+  <p>
+    The village says it was incorporated in October 1914. It is named for E.H. Harriman, a former president of the Union Pacific Railroad, and it was known as Turner before that.
+    Village Hall is at 1 Church Street, ZIP code 10926, and the village police work from the same address. The village also has its own justice court and a park, Mary Harriman Park.
+    Only village residents may reserve its pavilion. The village is almost equally split between the Town of Monroe and the Town of Woodbury. See my
+    <a href="/service-areas/monroe">Monroe page</a> and <a href="/service-areas/woodbury">Woodbury page</a> for each town.
+  </p>
+
+  <h2>Which senior center and library you use</h2>
+  <p>
+    The Town of Monroe Senior Center is at 101 Mine Road in Monroe. Membership is open to Town of Monroe residents age 55 or older, with proof of residency. The Town of
+    Woodbury Senior Center is at 16 County Route 105 in Highland Mills. The town says it serves seniors in Central Valley, Highland Mills and parts of Harriman in the Town of
+    Woodbury. Ask each center which side of the village line your address falls on.
+  </p>
+  <p>
+    Monroe Free Library is at 44 Millpond Parkway in Monroe. It says residents of Monroe and some portions of Harriman are eligible for a library card. The county’s Senior Dining
+    Program lists no site in Harriman.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital listed in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. Each plan type treats a hospital differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The county lists its HIICAP line as 845-862-5315. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Harriman</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The village’s ZIP code, 10926, starts with 109, so you fall in the state’s Westchester price region. That is different from Newburgh and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for
+      your region.
+    </p>
+  </Fragment>
+</TownPage>

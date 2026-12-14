@@ -1,0 +1,104 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Greenburgh in?',
+    a: 'Greenburgh ZIP codes such as 10607 and 10523 start with 106 or 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code, not from which village you live in.',
+  },
+  {
+    q: 'Is there a hospital in Greenburgh?',
+    a: 'One hospital serving Westchester is Westchester Medical Center, at 100 Woods Road in Valhalla. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the plan’s network by name first.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Greenburgh?',
+    a: 'The Westchester Library System has listed walk-in Medicare counseling at Greenburgh Public Library, 300 Tarrytown Road in Elmsford. Call the county Medicare Information Line at (914) 813-6100 to confirm the next dates.',
+  },
+  {
+    q: 'I live in Hartsdale, not in a village. Can you still help?',
+    a: 'Yes. Hartsdale is not one of the town’s six villages, but Medicare does not care. I meet by phone or Zoom screen-share, so I can help you from anywhere in Greenburgh.',
+  },
+];
+---
+
+<TownPage
+  name="Greenburgh"
+  slug="greenburgh"
+  county="westchester"
+  seoTitle="Medicare Help in Greenburgh, NY | Farnham Senior Health"
+  description="Medicare help in Greenburgh, NY: Medigap, Part D and Medicare Advantage for Hartsdale, Elmsford, Ardsley, Irvington and Hastings. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Greenburgh and its villages."
+  wikiPath="Greenburgh,_New_York"
+  region="westchester"
+  zipPrefixes="105 and 106 (for example 10523 and 10607)"
+  mapQuery="Greenburgh, NY"
+  faqs={faqs}
+  nearby={[{ name: 'White Plains', slug: 'white-plains' }, { name: 'Dobbs Ferry', slug: 'dobbs-ferry' }, { name: 'Tarrytown', slug: 'tarrytown' }, { name: 'Scarsdale', slug: 'scarsdale' }, { name: 'Yonkers', slug: 'yonkers' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Greenburgh, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across the town, from Hartsdale to Elmsford to
+    Hastings-on-Hudson. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Greenburgh compare Medicare Supplement, Part D and Medicare Advantage plans. Greenburgh is one town with six villages inside it, and all of it is priced in the
+    same state region.
+  </Fragment>
+
+  <h2>One town, six villages</h2>
+  <p>
+    The Town of Greenburgh runs its business from Town Hall at 177 Hillside Avenue. The town’s website lists six villages inside it: Ardsley, Dobbs Ferry, Elmsford, Hastings-on-Hudson,
+    Irvington and Tarrytown. I cover <a href="/service-areas/dobbs-ferry">Dobbs Ferry</a> and <a href="/service-areas/tarrytown">Tarrytown</a> on their own pages.
+  </p>
+  <p>
+    Hartsdale is not one of the six villages. The town’s website lists Hartsdale and Fairview each with its own fire department. None of this changes your Medicare options.
+    Your ZIP code sets your Medigap price range, and your plan choices come from your doctors and your medications.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    One hospital serving Westchester is Westchester Medical Center, at 100 Woods Road in Valhalla. How you reach any hospital depends on the plan you pick.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> sets out the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help in Greenburgh</h2>
+  <p>
+    The town’s Senior Services Unit works out of the Theodore D. Young Community Center at 32 Manhattan Avenue, White Plains, ZIP 10607. The unit lists weekday hours of 8:30 a.m. to 2:30 p.m.
+    It also says a Bee-Line bus stop is half a block away. The county lists that center as a meal site, along with the Embassy Center at 60 Palisade Street in Dobbs Ferry and the Neighborhood House
+    at 43 Widley Street in Tarrytown.
+  </p>
+  <p>
+    For Medicare questions, Westchester County runs a Medicare Information Line at (914) 813-6100. The
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">county’s Medicare page</a> explains its free sessions.
+    Greenburgh Public Library, at 300 Tarrytown Road in Elmsford, has also hosted walk-in Medicare counseling through the library system. Its home page links to Medicare programs, so check there for dates.
+  </p>
+  <p>
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Getting around the town</h2>
+  <p>
+    Greenburgh is spread out. The Nature Center at Greenburgh, which the town lists among its park facilities, is at 99 Dromore Road. The Old Croton Aqueduct State Historic Park keeps its
+    office at 15 Walnut Street in Dobbs Ferry. A town this size can put you far from the offices above. That is one reason I meet by phone or Zoom.
+  </p>
+
+  <h2>How I work with people in Greenburgh</h2>
+  <p>
+    We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Greenburgh ZIP codes start with 105 or 106, such as 10523 in Elmsford and 10607. Both fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

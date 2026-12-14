@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Millbrook in?',
+    a: 'Millbrook ZIP code 12545 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Millbrook?',
+    a: 'The county’s hospital list shows none in Millbrook. It lists Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works with any hospital that accepts Medicare, while a Medicare Advantage plan uses a network.',
+  },
+  {
+    q: 'Does Millbrook have a county senior center?',
+    a: 'The county’s list of Senior Friendship Centers shows no site in Millbrook. The Town of Washington runs its own senior program for adults 60 and older at the Turletes Building, 3744 Route 44.',
+  },
+  {
+    q: 'I have a Millbrook mailing address. Does that put me in the village?',
+    a: 'Not always. The village says many people with a Millbrook mailing address live outside the village, in the Town of Washington or the Town of Union Vale. Medicare treats you the same either way, and I serve both.',
+  },
+];
+---
+
+<TownPage
+  name="Millbrook"
+  slug="millbrook"
+  county="dutchess"
+  seoTitle="Medicare Help in Millbrook, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Millbrook, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and local senior services. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Millbrook, inside the Town of Washington."
+  wikiPath="Millbrook,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12545)"
+  mapQuery="Village of Millbrook, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Washington', slug: 'washington' }, { name: 'Union Vale', slug: 'union-vale' }, { name: 'Pine Plains', slug: 'pine-plains' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Millbrook, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Millbrook and the area around it.
+    The Town of Washington runs a senior program for adults 60 and older. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Millbrook compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits inside the Town of Washington and is priced in the state’s Mid-Hudson region.
+  </Fragment>
+
+  <h2>Inside the village and outside it</h2>
+  <p>
+    Village Hall is at 35 Merritt Avenue, Millbrook, NY 12545. The village runs its own police, fire, public works, and water and sewer departments. Many people with a Millbrook mailing
+    address live outside the village limits, in the Town of Washington or the Town of Union Vale, and the village posts a boundary map so you can check. The Town of Washington’s Town Hall is
+    at 10 Reservoir Drive. My pages on the <a href="/service-areas/washington">Town of Washington</a> and <a href="/service-areas/union-vale">Union Vale</a> cover the surrounding land.
+  </p>
+
+  <h2>A library and a school on the National Register</h2>
+  <p>
+    Millbrook Library is at 3 Friendly Lane. Its original building opened in 1908, and it later added a wing in 1973 and study rooms in 2017. The library lists Tech Help, notary
+    service and a Library of Things. Thorne Memorial School, at Maple and Franklin Avenues, is on the National Register of Historic Places. The listing describes it as Beaux Arts in style
+    and dates it to 1894.
+  </p>
+
+  <h2>Senior services near the village</h2>
+  <p>
+    The Town of Washington Senior Center serves adults 60 and older on Tuesdays, Wednesdays and Thursdays, 10 am to 2 pm, at the Turletes Building, 3744 Route 44. Lunch at Lyall is
+    held at 30 Maple Avenue on the second and fourth Thursdays. The village’s senior page also lists Dial-A-Ride, which offers home pickup in Millbrook and trips to a doctor or hospital
+    in Sharon, Connecticut. I do not run any of these programs, but it helps to know what is nearby when you plan your care.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list shows none in Millbrook. It does list Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including one across the state line.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program,
+    and offers Navigating Medicare workshops. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Millbrook</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Millbrook ZIP code 12545 starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

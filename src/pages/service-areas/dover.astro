@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Dover in?',
+    a: 'Dover Plains ZIP code 12522 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Dover?',
+    a: 'The state’s hospital directory lists none in Dover. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check each hospital and doctor by name in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Does Dover have a senior program?',
+    a: 'The Town of Dover lists a Senior Recreation Program and Scheduled Trips. Call the Recreation office at 845-832-9168, Monday through Friday, 8 a.m. to 4 p.m.',
+  },
+  {
+    q: 'Is there a free ride to medical appointments?',
+    a: 'North East Community Center runs a free ride program that serves Dover residents. It says drivers take riders anywhere in Dutchess County for medical care. Call 518-789-4259, extension 101, about five days ahead.',
+  },
+];
+---
+
+<TownPage
+  name="Dover"
+  slug="dover"
+  county="dutchess"
+  seoTitle="Medicare Help in Dover, NY | Farnham Senior Health"
+  description="Local Medicare help for Dover, NY, with Dover Plains and Wingdale: Medigap, Part D, Medicare Advantage, Mid-Hudson prices, free counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Dover, including Dover Plains and Wingdale."
+  wikiPath="Dover,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12522)"
+  mapQuery="Dover Plains, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Pawling', slug: 'pawling' }, { name: 'Amenia', slug: 'amenia' }, { name: 'North East', slug: 'north-east' }, { name: 'Beekman', slug: 'beekman' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Dover, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Dover, including Dover Plains and Wingdale.
+    The state lists no hospital in town, so I start with the hospitals and doctors you want to keep. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Dover compare Medicare Supplement, Part D and Medicare Advantage plans. The county lists no Friendship Center in Dover, so I meet by phone or Zoom and you do not need to travel.
+  </Fragment>
+
+  <h2>Medicare in Dover</h2>
+  <p>
+    Dover Town Hall is at 126 East Duncan Hill Road in Dover Plains, ZIP code 12522. Its main number is 845-832-6111. The town’s visitor page links to the Appalachian Trail, the Nellie Hill trail maps, Metro-North
+    Railroad and the Dover Stone Church. The Dover Union Free School District serves the town. Volunteer firefighters with the J.H. Ketcham Hose Co. staff stations in Dover Plains and Wingdale. The
+    Dover Plains station is at 3133 Route 22, and the town says neither station is staffed around the clock.
+  </p>
+
+  <h2>Library and recreation</h2>
+  <p>
+    Dover Plains Library is at 1797 Route 22, in the American Legion Building. The town’s site says it was founded in 1904. It is open Monday through Friday, 10 a.m. to 8 p.m., and Saturday, 10 a.m. to 4 p.m.
+    The town’s Recreation office lists adult fitness classes and a Senior Recreation Program and Scheduled Trips. You can reach the office at 845-832-9168.
+  </p>
+
+  <h2>Hospitals when you live in Dover</h2>
+  <p>
+    The New York State Department of Health directory lists no hospital in Dover. It lists Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie and Northern Dutchess Hospital at 6511
+    Springbrook Avenue in Rhinebeck. North East Community Center also says its ride program reaches a doctor or hospital in Sharon, Connecticut.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program. The HIICAP
+    hotline is 845-486-2566. The county lists no Friendship Center in Dover. It lists centers at the Town Hall Annex, 154 Charles Colman Boulevard in Pawling, and at 229 South Amenia Road in Wassaic.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Dover</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in
+    a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Dover Plains ZIP code 12522 starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

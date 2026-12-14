@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Mount Vernon in?',
+    a: 'Mount Vernon ZIP codes 10550, 10552 and 10553 start with 105. That puts you in the state’s Westchester price region, which covers ZIP codes starting 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Mount Vernon?',
+    a: 'Montefiore Mount Vernon Hospital is at 12 North 7th Avenue. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether the hospital and your own doctors are in the plan’s network.',
+  },
+  {
+    q: 'The county’s senior office is in Mount Vernon. Is that where I go for Medicare help?',
+    a: 'The county Department of Senior Programs and Services is at 9 South First Avenue, 10th Floor. Its Medicare Information Line is (914) 813-6100. Call first to register for counseling or a workshop.',
+  },
+  {
+    q: 'Where do older residents meet in the city?',
+    a: 'The county lists the Armory Senior Citizens at 144 North Fifth Avenue, plus senior groups at Trinity Church and Sacred Heart. Call before you go, since schedules change.',
+  },
+];
+---
+
+<TownPage
+  name="Mount Vernon"
+  slug="mount-vernon"
+  county="westchester"
+  seoTitle="Medicare Help in Mount Vernon, NY | Farnham Senior Health"
+  description="Medicare help for Mount Vernon, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Montefiore hospital, county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the City of Mount Vernon."
+  wikiPath="Mount_Vernon,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10550 and 10552)"
+  mapQuery="Mount Vernon, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Yonkers', slug: 'yonkers' }, { name: 'New Rochelle', slug: 'new-rochelle' }, { name: 'Pelham', slug: 'pelham' }, { name: 'Eastchester', slug: 'eastchester' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Mount Vernon, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of Mount Vernon. The city
+    has its own hospital and is home to the county’s senior services office. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Mount Vernon compare Medicare Supplement, Part D and Medicare Advantage plans. The city has a hospital on North 7th Avenue and is priced in the Westchester
+    state region.
+  </Fragment>
+
+  <h2>The county’s senior office is here</h2>
+  <p>
+    The Westchester County Department of Senior Programs and Services is at 9 South First Avenue, 10th Floor, Mount Vernon. The same building is also listed as 100 East First
+    Street. The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free in-person Medicare
+    Basics workshops in that building, taught by a county social case worker. The Medicare Information Line is (914) 813-6100, and the page asks you to register early.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Montefiore Mount Vernon Hospital</h2>
+  <p>
+    The hospital is at 12 North 7th Avenue, Mount Vernon, NY 10550. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior groups and city offices</h2>
+  <p>
+    City Hall is at 1 Roosevelt Square North. The city’s website lists an Office for the Aging and a Seniors Program under its Recreation department. The county’s club list
+    names the Armory Senior Citizens at 144 North Fifth Avenue. It also names the WJCS Senior Center at Sinai Free Synagogue, 550 North Columbus Avenue. Two more are Trinity Church
+    Seniors, 335 South Fourth Avenue, and Swinging Seniors of Sacred Heart, 115 Sharpe Boulevard. The Mount Vernon Public Library, at 28 South First Avenue, has posted
+    computer classes for seniors.
+  </p>
+
+  <h2>A piece of history</h2>
+  <p>
+    The National Park Service runs Saint Paul’s Church National Historic Site, with a mailing address of 897 South Columbus Avenue, Mount Vernon. The service says the church
+    began its role in colonial life in 1665. During the Revolutionary War, troops used the unfinished stone chapel as a hospital.
+  </p>
+
+  <h2>How I work with people in Mount Vernon</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Mount Vernon ZIP codes, such as 10550 and 10552, start with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Goshen in?',
+    a: 'Goshen ZIP code 10924 starts with 109, which puts you in the state’s Westchester region, not Mid-Hudson. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Goshen?',
+    a: 'I could not confirm a hospital in Goshen. The nearest one I verified is Garnet Health Medical Center at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Is there a senior center in Goshen?',
+    a: 'Yes. The Goshen Senior Center is at 100 Trotter Circle. It is open Monday through Friday to anyone 55 or older. Call the Town of Goshen at 845-294-6250 for the current activities.',
+  },
+  {
+    q: 'What is the difference between the Town and the Village of Goshen?',
+    a: 'They are separate local governments with separate halls. The village is in the northern part of the town. Medicare treats you the same either way, and I help people in both.',
+  },
+];
+---
+
+<TownPage
+  name="Goshen"
+  slug="goshen"
+  county="orange"
+  seoTitle="Medicare Help in Goshen, NY | Farnham Senior Health"
+  description="Local Medicare help for Goshen, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, the Goshen Senior Center and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Goshen, the Orange County seat."
+  wikiPath="Goshen,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10924)"
+  mapQuery="Goshen, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Chester', slug: 'chester' }, { name: 'Wallkill', slug: 'wallkill' }, { name: 'Warwick', slug: 'warwick' }, { name: 'Wawayanda', slug: 'wawayanda' }, { name: 'Hamptonburgh', slug: 'hamptonburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Goshen, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Goshen. The Orange
+    County Office for the Aging is in Goshen. So is a senior center for people 55 and older. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Goshen compare Medicare Supplement, Part D and Medicare Advantage plans. Goshen is the county seat, so free counseling sits close by. Your ZIP code
+    prices you in the Westchester region, not Mid-Hudson.
+  </Fragment>
+
+  <h2>Medicare in the county seat</h2>
+  <p>
+    Goshen is the seat of Orange County government. The Village of Goshen was incorporated in 1809, and Village Hall is at 276 Main Street. The Town of Goshen runs separately,
+    with Town Hall at 41 Webster Avenue. The Goshen Public Library and Historical Society is at 366 Main Street. The Harness Racing Museum &amp; Hall of Fame is at 240 Main Street.
+    The town is also home to the Goshen Historic Track, a National Historic Landmark.
+  </p>
+
+  <h2>Hospitals and doctors for Goshen residents</h2>
+  <p>
+    I could not confirm a hospital inside Goshen. The nearest one I verified is Garnet Health Medical Center, at 707 East Main Street in Middletown. How you reach it matters, so
+    it helps to know how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The senior center and getting around</h2>
+  <p>
+    The Goshen Senior Center is at 100 Trotter Circle. It is open Monday through Friday and offers planned activities to anyone 55 or older. A Senior Commission advises the town
+    and village on the center. For rides, the Goshen and Chester Dial-A-Bus is a shared-ride service. Seniors 60 and older pay half the public fare. Call 845-294-8920 on weekday
+    mornings to book a ride.
+  </p>
+
+  <h2>Free counseling close to home</h2>
+  <p>
+    New York runs a free Medicare counseling program called
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Its helpline, 1-800-701-0501,
+    routes you to your local program by ZIP code. The Orange County Office for the Aging is at 40 Matthews Street, Suite 305, in Goshen. Its main number is 845-615-3700. I am an
+    independent agent, not part of the county office, and the first conversation with me is no-cost.
+  </p>
+  <p>
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Goshen</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I can explain
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Goshen’s ZIP code, 10924, starts with 109, so you fall in the Westchester price region, not Mid-Hudson. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

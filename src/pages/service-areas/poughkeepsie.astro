@@ -1,0 +1,93 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Poughkeepsie in?',
+    a: 'Poughkeepsie ZIP codes start with 126, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Can I use Vassar Brothers or MidHudson Regional with Medicare?',
+    a: 'With a Medigap plan, yes. You can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether Vassar Brothers Medical Center, MidHudson Regional Hospital and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Where can I get free Medicare help in Dutchess County?',
+    a: 'The Dutchess County Office for the Aging, at 114 Delafield Street, runs HIICAP, New York’s free Medicare counseling program. The county also offers Navigating Medicare workshops, which used to be called Medicare 101. I can also compare specific plans for you by phone or Zoom.',
+  },
+  {
+    q: 'Do you help people in the Town of Poughkeepsie too?',
+    a: 'Yes. The city and the town are separate governments, but your Medicare benefits are the same in both. I work with people in both by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Poughkeepsie"
+  slug="poughkeepsie"
+  county="dutchess"
+  seoTitle="Medicare Help in Poughkeepsie, NY | Farnham Senior Health"
+  description="Local Medicare help for Poughkeepsie, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, nearby hospitals and county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the City and Town of Poughkeepsie."
+  wikiPath="Poughkeepsie,_New_York"
+  region="midHudson"
+  zipPrefixes="126 (for example 12601)"
+  mapQuery="Poughkeepsie, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Newburgh', slug: 'newburgh' }, { name: 'Kingston', slug: 'kingston' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Poughkeepsie, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City and Town of
+    Poughkeepsie. Two hospitals are close by, so which plan lets you use them matters. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Poughkeepsie compare Medicare Supplement, Part D and Medicare Advantage plans. Poughkeepsie is the Dutchess County seat, and two hospitals serve it,
+    so your hospital choice should drive your plan choice.
+  </Fragment>
+
+  <h2>Medicare in Poughkeepsie</h2>
+  <p>
+    The City of Poughkeepsie is the county seat of Dutchess County, and Market Street is home to county government. The Mid-Hudson Bridge, which opened in 1930, carries Routes 44
+    and 55 across the river. The Walkway Over the Hudson State Historic Park has an entrance on Parker Avenue in the city.
+  </p>
+  <p>
+    The Town of Poughkeepsie is a separate government around the city. Its Town Hall is at 1 Overocker Road. Both fall in the same Medigap price region.
+  </p>
+
+  <h2>Two hospitals, one big question</h2>
+  <p>
+    Vassar Brothers Medical Center is at 45 Reade Place. MidHudson Regional Hospital is at 241 North Road. With two hospitals this close, the key question is simple. Does your plan let you use both?
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging is at 114 Delafield Street, and so is the Poughkeepsie Friendship Center, the county’s senior center, open Monday to Friday. The office
+    runs <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. It also runs Navigating Medicare workshops, which used to be called Medicare 101. Check that page for dates and places.
+  </p>
+  <p>
+    Adriance Memorial Library, at 93 Market Street, is part of the Poughkeepsie Public Library District. I teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Poughkeepsie</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home or take the call at work. We start with your doctors, your hospital and your medications. Then I compare what each option would
+    cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Poughkeepsie ZIP codes start with 126, so you fall in the Mid-Hudson price region, the same as Kingston and New Paltz. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

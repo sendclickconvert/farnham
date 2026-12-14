@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Millerton in?',
+    a: 'Millerton ZIP code 12546 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code, not from the phone area code.',
+  },
+  {
+    q: 'Is there a hospital in Millerton?',
+    a: 'The county’s hospital list shows none in Millerton. It lists Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works with any hospital that accepts Medicare, while a Medicare Advantage plan uses a network.',
+  },
+  {
+    q: 'Does Millerton have a county senior center?',
+    a: 'Yes. The Millerton Friendship Center is in the library annex at 28 Century Boulevard and is open Monday to Thursday, 9 am to 2 pm. It serves a hot meal, and reservations are required.',
+  },
+  {
+    q: 'Why does Millerton use a 518 phone number?',
+    a: 'The village and the library list 518 numbers, even though Millerton is in Dutchess County. Call me at the number on this page, or use the county’s HIICAP line for free counseling.',
+  },
+];
+---
+
+<TownPage
+  name="Millerton"
+  slug="millerton"
+  county="dutchess"
+  seoTitle="Medicare Help in Millerton, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Millerton, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and the Friendship Center. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Millerton, inside the Town of North East."
+  wikiPath="Millerton,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12546)"
+  mapQuery="Village of Millerton, NY"
+  faqs={faqs}
+  nearby={[{ name: 'North East', slug: 'north-east' }, { name: 'Amenia', slug: 'amenia' }, { name: 'Pine Plains', slug: 'pine-plains' }, { name: 'Millbrook', slug: 'millbrook' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Millerton, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Millerton. The county runs a
+    Senior Friendship Center in the village, at the library annex. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Millerton compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits in the far northeastern corner of Dutchess County, inside the Town of North East.
+  </Fragment>
+
+  <h2>A village in the county’s northeast corner</h2>
+  <p>
+    The village says it was incorporated in 1875. Village Hall is at 5933 North Elm Avenue, Millerton, NY 12546, open Monday to Thursday. Its phone number starts with 518, which can
+    confuse people who expect a Dutchess County number. The Town of North East has its own Town Hall at 19 North Maple Avenue. My page on the
+    <a href="/service-areas/north-east">Town of North East</a> covers the wider town.
+  </p>
+
+  <h2>Library, park and rail trail</h2>
+  <p>
+    The NorthEast-Millerton Library is at 75 Main Street. It says it began in 1867 as the Millerton Reading Association with 326 books. Its annex at 28 Century Boulevard is where the
+    county’s Friendship Center meets. Eddie Collins Memorial Park, a village park, reopened in 2022 after several years of renovation, with a new soccer field. The Harlem Valley Rail
+    Trail runs about 26 paved miles from Wassaic to Hillsdale, and Millerton has a trailhead.
+  </p>
+
+  <h2>The Friendship Center and local rides</h2>
+  <p>
+    The Dutchess County Office for the Aging runs the Millerton Friendship Center in the library annex. It serves a hot meal with social activities, Monday to Thursday. Meal reservations
+    are required, and the center suggests a voluntary $4 contribution. The Office for the Aging can also arrange home-delivered meals. The North East Community Center runs a
+    transportation program that gives medical appointments priority. I do not run these services, but they matter when you weigh plan choices.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list shows none in Millerton. It lists Northern Dutchess Hospital in Rhinebeck and Vassar Brothers Medical Center in Poughkeepsie. Your own doctors and hospital may
+    be elsewhere, so start with them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program,
+    and offers Navigating Medicare workshops. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Millerton</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Millerton ZIP code 12546 starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

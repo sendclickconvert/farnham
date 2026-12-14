@@ -1,0 +1,104 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Shawangunk in?',
+    a: 'Wallkill ZIP code 12589 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Shawangunk?',
+    a: 'The town’s website lists none. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is the Ulster County hospital I verified. Medigap lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Is there a senior lunch program in Wallkill?',
+    a: 'Yes. The Ulster County Senior Café meets on Tuesdays at noon at Wallkill Reformed Church, 45 Bridge Street. Reservations are required. Call (845) 443-8836 to reserve a seat.',
+  },
+  {
+    q: 'Can you help me if I live out in Walker Valley instead of Wallkill?',
+    a: 'Yes. I help people across the Town of Shawangunk. I meet by phone or Zoom screen-share, so your hamlet does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Shawangunk"
+  slug="shawangunk"
+  county="ulster"
+  seoTitle="Medicare Help in Shawangunk, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Shawangunk, NY, including Wallkill: Medigap, Part D, Medicare Advantage, Mid-Hudson prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Shawangunk and the hamlet of Wallkill."
+  wikiPath="Shawangunk,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12589)"
+  mapQuery="Wallkill, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Plattekill', slug: 'plattekill' }, { name: 'Gardiner', slug: 'gardiner' }, { name: 'Crawford', slug: 'crawford' }, { name: 'Kingston', slug: 'kingston' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Shawangunk, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Wallkill, Walker Valley and the rest
+    of the Town of Shawangunk. Wallkill has a county Senior Café on Tuesdays. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Shawangunk compare Medicare Supplement, Part D and Medicare Advantage plans. Town Hall, the library and the county lunch site are all in
+    Wallkill.
+  </Fragment>
+
+  <h2>Wallkill is where the town does its business</h2>
+  <p>
+    Town Hall is at 14 Central Avenue in Wallkill, ZIP code 12589. It is open Monday through Friday, 9 AM to 4 PM. The town’s website also has a community page for Walker
+    Valley. The Wallkill School District’s offices are at 1500 State Route 208 in Wallkill. The Wallkill Public Library is at 7 Bona Ventura Avenue, and its phone is
+    (845) 895-3707.
+  </p>
+  <p>
+    The library keeps a local history collection on the Town of Shawangunk. It includes Borden family and Wallkill School District collections. You need an appointment
+    made at least 48 hours ahead to view the non-circulating items.
+  </p>
+
+  <h2>A refuge on Hoagerburgh Road</h2>
+  <p>
+    The Shawangunk Grasslands National Wildlife Refuge is at 890 Hoagerburgh Road in Wallkill. It protects 597 acres, has 3.6 miles of trails, and opens daily from
+    sunrise to sunset. The U.S. Fish and Wildlife Service says the land was once the Galeville Military Airport. It protects grassland birds such as the Short-eared Owl and
+    Northern Harrier.
+  </p>
+
+  <h2>Which hospital, and how each plan treats it</h2>
+  <p>
+    The town’s website lists no hospital. The Ulster County hospital I verified is HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston. Your plan decides whether you can
+    pick any hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and each doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. See
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s
+    free Medicare counseling program. The county held its 2025 public hearing for seniors at Shawangunk Town Hall. The Wallkill Senior Café meets on Tuesdays at noon at
+    Wallkill Reformed Church, 45 Bridge Street. Reservations are required. Call the Office for the Aging at (845) 340-3456 to book a counseling appointment.
+  </p>
+  <p>
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Shawangunk</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare each option in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Wallkill’s ZIP code, 12589, starts with 125, so you fall in the Mid-Hudson price region, the same as Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for
+      your region.
+    </p>
+  </Fragment>
+</TownPage>

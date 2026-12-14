@@ -1,0 +1,11 @@
+---
+import { PLACES, placesIn, COUNTY_LABEL } from '../data/places';
+interface Props { county?: 'ulster' | 'dutchess' | 'orange' | 'westchester'; class?: string }
+const { county } = Astro.props;
+const list = county ? placesIn(county) : PLACES;
+---
+<ul class="not-prose grid sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-1 text-sm list-none p-0 my-4">
+  {list.map((p) => (
+    <li><a href={`/service-areas/${p.slug}`} class="text-crst-accent font-semibold">{p.name}{p.village ? ' (village)' : ''}</a></li>
+  ))}
+</ul>

@@ -1,0 +1,94 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Port Chester in?',
+    a: 'Port Chester ZIP code 10573 starts with 105, so you are in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Port Chester?',
+    a: 'A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name first.',
+  },
+  {
+    q: 'Where is the Port Chester senior center?',
+    a: 'The Senior Community Center is at 222 Grace Church Street, the same address as Village Hall. The village lists its phone as 914-939-4975. Call to ask about hours, lunches and rides.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Port Chester?',
+    a: 'The Westchester Library System has listed Friday walk-in sessions with HIICAP-certified counselors at the Port Chester–Rye Brook Public Library, 1 Haseco Avenue. Dates change, so call the county Medicare Information Line at (914) 813-6100 first.',
+  },
+];
+---
+
+<TownPage
+  name="Port Chester"
+  slug="port-chester"
+  county="westchester"
+  seoTitle="Medicare Help in Port Chester, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Port Chester, NY: Medigap, Part D and Medicare Advantage, Westchester prices, senior center and free library counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Port Chester."
+  wikiPath="Port_Chester,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10573)"
+  mapQuery="Port Chester, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rye', slug: 'rye' }, { name: 'Harrison', slug: 'harrison' }, { name: 'Mamaroneck', slug: 'mamaroneck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Port Chester, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Port Chester. The village
+    runs its own Senior Community Center on Grace Church Street, and the first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Port Chester compare Medicare Supplement, Part D and Medicare Advantage plans. The village has a senior center and a library that hosts county
+    Medicare counseling, and it is priced in the Westchester region.
+  </Fragment>
+
+  <h2>One address for village services and seniors</h2>
+  <p>
+    Village Hall is at 222 Grace Church Street. The Senior Community Center and the Recreation Department use the same address. The village’s page says the program is open
+    to Port Chester residents age 60 or older. It has no income test and no membership fee. It lists congregate lunches, home-delivered meals for medically homebound seniors, and a
+    suggested lunch contribution that nobody has to pay. Its phone is 914-939-4975.
+  </p>
+  <p>
+    The village also lists a senior shuttle to doctor appointments and a shopping shuttle to a grocery store. That page was written during the pandemic and says transportation was
+    limited, so call to ask what runs now. A separate village notice says Saturday senior programming is suspended.
+  </p>
+
+  <h2>Counseling at the library</h2>
+  <p>
+    The Port Chester–Rye Brook Public Library is at 1 Haseco Avenue. The Westchester Library System has listed Friday walk-in sessions there, from 10 a.m. to 1 p.m., with
+    HIICAP-certified counselors. Check the dates before you go. Westchester County’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists a Medicare Information Line at
+    (914) 813-6100. I teach no-cost Medicare 101 classes by Zoom, so see the <a href="/events">classes page</a> as well.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network and has a yearly limit on what you pay. Check each doctor and hospital by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Parks and how I work with you</h2>
+  <p>
+    The village lists nine parks and facilities, among them Abendroth Park, Lyon Park, Columbus Park and the Port Chester Marina. I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and in a heavy-care year.
+  </p>
+  <p>
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Port Chester’s ZIP code, 10573, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

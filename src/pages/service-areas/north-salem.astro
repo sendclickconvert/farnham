@@ -1,0 +1,111 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is North Salem in?',
+    a: 'North Salem ZIP code 10560 starts with 105, which puts you in the state’s Westchester region. Croton Falls ZIP code 10519 does the same. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in North Salem?',
+    a: 'I found no hospital in town. The state lists Northern Westchester Hospital in Mount Kisco and Putnam Hospital in Carmel. Medigap lets you use any hospital that accepts Medicare, and Medicare Advantage uses a network you check by name.',
+  },
+  {
+    q: 'Does North Salem have a senior van?',
+    a: 'Yes. The town runs door-to-door van trips for North Salem residents 60 and older. Riders reserve each trip at least one business day ahead. The town’s van page lists only the Town Clerk’s number, (914) 669-5577, so start there.',
+  },
+  {
+    q: 'Are the Purdys and Croton Falls hamlets covered?',
+    a: 'Yes. I help people in Purdys, Croton Falls and the rest of the town. I meet by phone or Zoom, so your hamlet does not change how I work.',
+  },
+];
+---
+
+<TownPage
+  name="North Salem"
+  slug="north-salem"
+  county="westchester"
+  seoTitle="Medicare Help in North Salem, NY | Farnham Senior Health"
+  description="Medicare help for North Salem, NY, with Purdys and Croton Falls: Medigap, Part D, Medicare Advantage, Westchester prices, senior van. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of North Salem, including Purdys and Croton Falls."
+  wikiPath="North_Salem,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10560 and 10519)"
+  mapQuery="North Salem, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Lewisboro', slug: 'lewisboro' }, { name: 'Pound Ridge', slug: 'pound-ridge' }, { name: 'Somers', slug: 'somers' }, { name: 'Bedford', slug: 'bedford' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in North Salem, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in North Salem, including Purdys
+    and Croton Falls. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in North Salem compare Medicare Supplement, Part D and Medicare Advantage plans. The town runs a community center and a senior van. I help with the
+    insurance side.
+  </Fragment>
+
+  <h2>The northeast corner of Westchester</h2>
+  <p>
+    North Salem sits in the northeast corner of Westchester County and covers 24 square miles. The town was incorporated in 1788. Its two hamlets, Purdys and Croton Falls, grew
+    in the 1840s around stations on the Harlem Railroad. Balanced Rock, a 60-ton glacial boulder on stone pillars, stands in town. The North Salem Open Land Foundation oversees
+    more than 1,300 acres of permanently open land. Riders can use over 100 miles of bridle trails. Town Hall is at 266 Titicus Road, ZIP code 10560.
+  </p>
+
+  <h2>The community center and the senior van</h2>
+  <p>
+    The North Salem Community Center is at 3 Owens Road in Croton Falls. It is open to residents on weekdays from 9:00 a.m. to 4:30 p.m. The town lists free chair yoga, balance
+    and strength classes for ages 55 and up. It also lists Mahjong Mondays, Coffee and Chat, and a Tech Academy for technology help.
+  </p>
+  <p>
+    The town’s senior van carries North Salem residents 60 and older door to door. On Tuesdays it runs to the Community Center and the Ruth Keeler Memorial Library. On Fridays it
+    goes shopping, and the stop changes by week. The list includes the Croton Falls hamlet, Danbury, Ridgefield and Brewster. From May to October, a second-Saturday trip goes to the
+    farmers market.
+  </p>
+  <p>
+    Home-delivered lunches reach North Salem seniors 60 and older who need help for health reasons. The town works with Somers on the program. The number is 914-232-0807, and the
+    suggested donation is $3 per meal. Friends In Service Here is a community group, not a town program. It gives free non-emergency rides to doctors, clinics and hospitals. Call 914-733-6188. The North Salem
+    Senior Citizens Club meets on the second Tuesday of each month at the firehouse, 301 Titicus Road.
+  </p>
+
+  <h2>The Keeler library</h2>
+  <p>
+    Ruth Keeler Memorial Library is at 276 Titicus Road. It began in 1932 as the North Salem Free Library, in two rooms of the Town House. The Universalist Church donated 1,600 books. The current building opened in 1980. A 2003 expansion nearly doubled its size. The library took its present name after the estate of longtime resident Ruth
+    Keeler paid off the remaining debt.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside North Salem. New York State’s facility list shows Northern Westchester Hospital at 400 East Main Street in Mount Kisco. It also shows Putnam
+    Hospital at 670 Stoneleigh Avenue in Carmel, in Putnam County.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in either county.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free Medicare help, and how I fit in</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. HIICAP volunteers and counselors help by phone or at sites
+    around the county. The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare 101 classes.
+    I hold no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a>.
+  </p>
+  <p>
+    I meet by phone or Zoom. I check your doctors, your hospital and your medications against each plan. Then I show you the cost in a quiet year and in a heavy-care year. If you
+    are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      North Salem’s ZIP code, 10560, starts with 105, so you fall in the Westchester price region. So does Croton Falls, 10519. A
+      <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> costs less each month than a standard Plan G, and it has a yearly deductible. Here is what
+      the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

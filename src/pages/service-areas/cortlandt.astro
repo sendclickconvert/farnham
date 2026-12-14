@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Cortlandt in?',
+    a: 'Cortlandt ZIP codes such as 10567 and 10548 start with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Cortlandt?',
+    a: 'NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Does the Town of Cortlandt run a senior program?',
+    a: 'Yes. The town runs the Cortlandt Golden Connection at the Muriel H. Morabito Community Center, 29 Westbrook Drive, Cortlandt Manor, phone 914-528-1572. You must live in the town and be 60 or older.',
+  },
+  {
+    q: 'Do you cover Buchanan and Croton-on-Hudson too?',
+    a: 'Yes. The town’s website lists both as incorporated villages inside the Town of Cortlandt. I meet by phone or Zoom, so your address does not limit our conversation.',
+  },
+];
+---
+
+<TownPage
+  name="Cortlandt"
+  slug="cortlandt"
+  county="westchester"
+  seoTitle="Medicare Help in Cortlandt, NY | Farnham Senior Health"
+  description="Local Medicare help for Cortlandt, NY: Medigap, Part D, Medicare Advantage, Westchester prices, the town senior program and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Cortlandt, from Montrose to Verplanck."
+  wikiPath="Cortlandt,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10567 and 10548)"
+  mapQuery="Cortlandt Manor, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Peekskill', slug: 'peekskill' }, { name: 'Croton-on-Hudson', slug: 'croton-on-hudson' }, { name: 'Yorktown', slug: 'yorktown' }, { name: 'Ossining', slug: 'ossining' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Cortlandt, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Cortlandt. The town has a
+    hospital in Cortlandt Manor and runs its own senior program on Westbrook Drive. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Cortlandt compare Medicare Supplement, Part D and Medicare Advantage plans. The town covers several hamlets, and its hospital and its senior program are
+    both in Cortlandt Manor.
+  </Fragment>
+
+  <h2>One town, several hamlets</h2>
+  <p>
+    The Town of Cortlandt sits in the northwestern corner of Westchester County. Its website lists Montrose, Crugers and Verplanck among the hamlets. It names Buchanan
+    and Croton-on-Hudson as incorporated villages inside the town. Town Hall is at 1 Heady Street in Cortlandt Manor and is open weekdays from 8:30 a.m. to 4 p.m. The town
+    puts its population at almost 43,000. ZIP codes such as 10567 and 10548 begin with 105. The state sets your Medigap price region from those first three digits. I give Croton-on-Hudson its own page, linked below.
+  </p>
+
+  <h2>The Golden Connection on Westbrook Drive</h2>
+  <p>
+    The town’s Senior Services program is called the Cortlandt Golden Connection. It operates from the Muriel H. Morabito Community Center at 29 Westbrook Drive in Cortlandt
+    Manor, phone 914-528-1572. To join, you must be a Cortlandt resident aged 60 or older. The county’s nutrition directory lists this site for congregate meals and home-delivered
+    meals. The town also keeps a page on senior housing in Cortlandt.
+  </p>
+
+  <h2>The hospital in Cortlandt Manor</h2>
+  <p>
+    NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road. The hospital says it has 128 beds and is open 24 hours a day, seven days a week. Having a hospital in town is useful, but the plan you choose decides whether you can use it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether this hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Library and landmarks</h2>
+  <p>
+    The Hendrick Hudson Free Library is at 185 Kings Ferry Road in Montrose. It is a member of the Westchester Library System and serves the Hendrick Hudson School District.
+    The National Park Service lists the Aaron Copland House as a National Historic Landmark. It is at 1538 Washington Street in Cortlandt Manor. Old St. Peter’s Church, at Oregon Road
+    and Locust Avenue in Van Cortlandtville, is on the National Register of Historic Places.
+  </p>
+
+  <h2>Free counseling, and how I work with you</h2>
+  <p>
+    Westchester County runs a Medicare Information Line at 914-813-6100. It connects you with counselors certified in
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The Westchester Library System listed no fall 2026 walk-in counseling day in Cortlandt. It did list days at the John C. Hart Memorial Library in Shrub Oak and the
+    Capellini Community Center in Yorktown Heights. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Cortlandt ZIP codes, such as 10567 and 10548, start with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -88,6 +88,16 @@ const schema = { '@context': 'https://schema.org', '@graph': [articleSchema, faq
       <h2>Frequently asked questions</h2>
       {faqs.map((f) => (<div class="mb-5"><h3 class="text-xl">{f.q}</h3><p>{f.a}</p></div>))}
 
+      <h2>Related reading</h2>
+      <ul>
+        <li><a href="/services/medicare-advantage">Medicare Advantage plans</a>: the main page on this topic.</li>
+        <li><a href="/services/prescription-drug-plans">Part D drug plans</a>: the main page on this topic.</li>
+        <li><a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage?</a></li>
+        <li><a href="/does-your-coverage-still-make-sense">Does your current coverage still make sense?</a></li>
+        <li><a href="/your-first-medicare-decisions">Your first Medicare decisions</a></li>
+        <li><a href="/services/dental-vision-hearing">Dental, vision and hearing coverage</a></li>
+      </ul>
+
       <AuthorByline />
 
       <div class="not-prose mt-8">

@@ -1,0 +1,95 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Woodstock in?',
+    a: 'Woodstock ZIP code 12498 starts with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Woodstock?',
+    a: 'I could not confirm a hospital in Woodstock. HealthAlliance Hospital in Kingston is the nearest one I would check. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'What senior programs does the Town of Woodstock run?',
+    a: 'The town runs Woodstock Senior Recreation for residents 55 and older at the Mescal Hornbeck Community Center, 56 Rock City Road. The town is also a member of the World Health Organization’s Age-Friendly network. Call the town recreation office for the current schedule.',
+  },
+  {
+    q: 'Can you help me from outside the hamlet, up in the hills?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so it does not matter how far up the road you live.',
+  },
+];
+---
+
+<TownPage
+  name="Woodstock"
+  slug="woodstock"
+  county="ulster"
+  seoTitle="Medicare Help in Woodstock, NY | Farnham Senior Health"
+  description="Local Medicare help for Woodstock, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, town senior programs and county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Woodstock, from the hamlet to the hills."
+  wikiPath="Woodstock,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12498)"
+  mapQuery="Woodstock, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Saugerties', slug: 'saugerties' }, { name: 'Kingston', slug: 'kingston' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Rhinebeck', slug: 'rhinebeck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Woodstock, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Woodstock. The town
+    has no hospital that I could confirm, so the choice of plan matters. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Woodstock compare Medicare Supplement, Part D and Medicare Advantage plans. Woodstock is spread across mountain roads, and it has no hospital that I could
+    confirm, so how a plan handles distance and hospitals deserves a close look.
+  </Fragment>
+
+  <h2>Medicare in Woodstock</h2>
+  <p>
+    The Town of Woodstock covers the hamlet of Woodstock and the hills around it. Town Hall is at 45 Comeau Drive. The Overlook Mountain Wild Forest, with its fire tower at
+    3,140 feet, is in the town. The Byrdcliffe Historic District is on the National Register of Historic Places.
+  </p>
+  <p>
+    The town joined the World Health Organization’s Age-Friendly network in 2016.
+  </p>
+
+  <h2>Getting care from Woodstock</h2>
+  <p>
+    I could not confirm a hospital inside Woodstock. HealthAlliance Hospital in Kingston is the nearest one I would check. Distance to a hospital affects which plan fits.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, wherever you are.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check which hospitals and doctors are in it, and how it covers care away from home.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The town runs Woodstock Senior Recreation for residents 55 and older at the Mescal Hornbeck Community Center, 56 Rock City Road. Woodstock Public Library is at 5 Library
+    Lane. The Ulster County Office for the Aging, in Kingston, runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The state’s
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP helpline</a>
+    also connects you with local counseling.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom, so you can learn without the drive. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Woodstock</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Woodstock’s ZIP code, 12498, starts with 124, so you fall in the Mid-Hudson price region, the same as Kingston and Saugerties. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

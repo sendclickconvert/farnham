@@ -1,0 +1,92 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Mount Hope in?',
+    a: 'Mount Hope Town Hall and Otisville Village Hall both use ZIP code 10963. It starts with 109, which puts you in the state’s Westchester region. Your region comes from the first three digits of your own ZIP code, so check your mailing address.',
+  },
+  {
+    q: 'Is there a hospital in Mount Hope?',
+    a: 'The state’s list of Orange County hospitals shows none in Mount Hope. It lists Garnet Health Medical Center at 707 East Main Street in Middletown. It also lists Port Jervis Community Hospital at 160 East Main Street in Port Jervis. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan needs the hospital in its network.',
+  },
+  {
+    q: 'Can you help if I live in the Village of Otisville or out in the town?',
+    a: 'Yes. The village and the town are separate governments, but Your Medicare benefits are the same in both. I meet by phone or Zoom, so it does not matter where you live.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Otisville?',
+    a: 'The Orange County Office for the Aging runs HIICAP, New York’s free Medicare counseling program. Call (845) 862-5315. I also teach no-cost Medicare 101 classes by Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Mount Hope"
+  slug="mount-hope"
+  county="orange"
+  seoTitle="Medicare Help in Mount Hope, NY | Farnham Senior Health"
+  description="Local Medicare help for Mount Hope and Otisville, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, and free county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Mount Hope and the Village of Otisville."
+  wikiPath="Mount_Hope,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10963)"
+  mapQuery="Otisville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Middletown', slug: 'middletown' }, { name: 'Deerpark', slug: 'deerpark' }, { name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Greenville', slug: 'greenville' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Mount Hope and Otisville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Mount Hope and Otisville. The town has no hospital, and its ZIP code puts it in the state’s Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Mount Hope compare Medicare Supplement, Part D and Medicare Advantage plans. The town’s ZIP code starts with 109, so it is in a different state price region from Port Jervis.
+  </Fragment>
+
+  <h2>Town Hall, village hall and the train stop</h2>
+  <p>
+    The Town of Mount Hope says on its website that it was established in 1825. Town Hall is at 1706 Route 211 West in Otisville. The clerk’s office is open Monday through Friday, 8:00 AM to 4:00 PM. The phone number is (845) 386-1460. The Village of Otisville has its own hall at 66 Highland Avenue, its own fire department and its own clerk. The town also
+    has its own police department. Metro-North’s Port Jervis Line stops at Otisville, and NJ Transit runs that service under contract with Metro-North.
+  </p>
+
+  <h2>Parks, a youth center and clean-up days</h2>
+  <p>
+    The town’s Highway Department looks after two town parks and Howells Cemetery, and it takes pavilion reservations. The Youth Center can be rented by residents for private
+    events. It holds up to 200 people and has a kitchen. Each spring and fall the Highway Department holds a trash clean-up day. It also runs recycling programs for electronics, waste oil, batteries,
+    ink and toner, and yard waste. The town posts recreation news on its website and its Facebook page.
+  </p>
+
+  <h2>Ambulance and hospitals</h2>
+  <p>
+    The town’s website links its ambulance service to Greenville Volunteer Ambulance. That group says it serves the Town of Greenville and the Town of Mount Hope. It provides basic life support. The state’s list of Orange County hospitals shows none in Mount Hope. It does list Garnet Health Medical Center at 707 East Main Street in Middletown. It also lists Port Jervis Community Hospital, a member of WMCHealth, at 160 East Main Street in Port Jervis. Here is how each plan treats hospitals like these.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program, at (845) 862-5315. For home-delivered meals, call NY Connects at 845-615-3710 for a referral. I teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Mount Hope</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to drive to Middletown or Port Jervis. I start with your doctors, your hospital and your medications. Then I compare what each option
+    would cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">See when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Mount Hope’s ZIP code, 10963, starts with 109, so you fall in the state’s Westchester price region. Port Jervis and Deerpark start with 127 and use the Mid-Hudson region.
+      Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

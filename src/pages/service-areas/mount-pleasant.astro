@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Mount Pleasant in?',
+    a: 'Valhalla ZIP code 10595 and Pleasantville ZIP code 10570 both start with 105, so you are in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Mount Pleasant?',
+    a: 'Westchester Medical Center is at 100 Woods Road in Valhalla. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether that hospital and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Where are the senior programs in Mount Pleasant?',
+    a: 'The county lists Mount Pleasant Seniors at the Mt. Pleasant Community Center, 125 Lozza Drive in Valhalla, phone (914) 769-0155. It also lists Pleasantville Senior Services at 1A Clinton Street, phone (914) 769-2021.',
+  },
+  {
+    q: 'Do you help people in Thornwood, Hawthorne and Briarcliff Manor?',
+    a: 'Yes. I help people in all of them, and the Medicare rules are the same. I meet by phone or Zoom, so your location does not change how I help.',
+  },
+];
+---
+
+<TownPage
+  name="Mount Pleasant"
+  slug="mount-pleasant"
+  county="westchester"
+  seoTitle="Medicare Help in Mount Pleasant, NY | Farnham Senior Health"
+  description="Medicare help for Mount Pleasant, NY: Valhalla, Thornwood, Hawthorne, Pleasantville and Briarcliff Manor. Medigap, Part D, Advantage and local senior help."
+  subtitle="Plain-English Medicare guidance for Valhalla, Thornwood, Hawthorne, Pleasantville and Briarcliff Manor."
+  wikiPath="Mount_Pleasant,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10595 and 10570)"
+  mapQuery="Valhalla, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Sleepy Hollow', slug: 'sleepy-hollow' }, { name: 'Greenburgh', slug: 'greenburgh' }, { name: 'North Castle', slug: 'north-castle' }, { name: 'New Castle', slug: 'new-castle' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Mount Pleasant, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Valhalla, Thornwood, Hawthorne,
+    Pleasantville and Briarcliff Manor. Westchester Medical Center is in Valhalla, and the first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Mount Pleasant compare Medicare Supplement, Part D and Medicare Advantage plans. The town has a hospital in Valhalla and several
+    senior programs, and it is priced in the Westchester region.
+  </Fragment>
+
+  <h2>A town made of hamlets and villages</h2>
+  <p>
+    Town Hall is at One Town Hall Plaza in Valhalla. It is open weekdays from 8:30 a.m. to 4:30 p.m. Valhalla, Thornwood and Hawthorne are hamlets in the town. Pleasantville and Sleepy Hollow are villages in it, along with part of
+    Briarcliff Manor. Pleasantville Village Hall is at 80 Wheeler Avenue. For Medicare, what counts is your ZIP code, such as 10595 in Valhalla or 10570 in Pleasantville.
+  </p>
+
+  <h2>The hospital in Valhalla</h2>
+  <p>
+    Westchester Medical Center is at 100 Woods Road, according to the New York State Department of Health. Having a hospital in town is a real advantage. It helps to know how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether Westchester Medical Center and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior programs and libraries</h2>
+  <p>
+    Westchester County’s directory lists two groups at the Mt. Pleasant Community Center, 125 Lozza Drive in Valhalla. Mount Pleasant Seniors can be reached at (914) 769-0155. The
+    Thornwood Neighborhood Group can be reached at (914) 742-2310. The county also lists Pleasantville Senior Services at the Clinton Street Center, 1A Clinton Street, phone
+    (914) 769-2021. Call each one for hours.
+  </p>
+  <p>
+    The Mount Pleasant Public Library has a main library at 350 Bedford Road in Pleasantville and a branch at 125 Lozza Drive in Valhalla. For free counseling, Westchester County’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists a Medicare Information Line at
+    (914) 813-6100. It also lists free Medicare Basics 101 sessions in Mount Vernon. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the
+    current list.
+  </p>
+
+  <h2>Parks, trails and how I work with you</h2>
+  <p>
+    Kensico Dam Plaza is at 1 Bronx River Parkway in Valhalla. Westchester County says the dam is 307 feet high and 1,843 feet long. Rockefeller State Park Preserve has a
+    Pleasantville mailing address, 125 Phelps Way, and New York State Parks lists 45 miles of carriage roads there.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Valhalla’s ZIP code, 10595, and Pleasantville’s, 10570, both start with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

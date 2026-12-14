@@ -1,0 +1,95 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is New Rochelle in?',
+    a: 'New Rochelle ZIP codes 10801, 10804 and 10805 start with 108. That puts you in the state’s Westchester price region, which covers ZIP codes starting 105 to 109. The table above shows the range the state lists.',
+  },
+  {
+    q: 'Is there a hospital in New Rochelle?',
+    a: 'Montefiore New Rochelle Hospital is at 101 Glover Johnson Place. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether the hospital and your own doctors are in the plan’s network.',
+  },
+  {
+    q: 'Does New Rochelle have a senior center?',
+    a: 'The county lists the Hugh A. Doyle Senior Center at 94 Davis Avenue. The city’s Office for the Aging uses the same phone number, (914) 235-2363. Call before you go, since programs change.',
+  },
+  {
+    q: 'Where do I get free Medicare counseling near New Rochelle?',
+    a: 'Call the county Medicare Information Line at (914) 813-6100. The county’s library counseling list, dated October 2026, shows no New Rochelle site, so ask the line which location is closest.',
+  },
+];
+---
+
+<TownPage
+  name="New Rochelle"
+  slug="new-rochelle"
+  county="westchester"
+  seoTitle="Medicare Help in New Rochelle, NY | Farnham Senior Health"
+  description="Medicare help for New Rochelle, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Montefiore hospital, Doyle Senior Center. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the City of New Rochelle."
+  wikiPath="New_Rochelle,_New_York"
+  region="westchester"
+  zipPrefixes="108 (for example 10801 and 10805)"
+  mapQuery="New Rochelle, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Pelham', slug: 'pelham' }, { name: 'Mount Vernon', slug: 'mount-vernon' }, { name: 'Eastchester', slug: 'eastchester' }, { name: 'Scarsdale', slug: 'scarsdale' }, { name: 'Mamaroneck', slug: 'mamaroneck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in New Rochelle, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of New Rochelle. The
+    city has its own hospital and its own Office for the Aging. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in New Rochelle compare Medicare Supplement, Part D and Medicare Advantage plans. New Rochelle has a hospital on Glover Johnson Place and is priced in
+    the Westchester state region.
+  </Fragment>
+
+  <h2>The hospital on Glover Johnson Place</h2>
+  <p>
+    Montefiore New Rochelle Hospital is at 101 Glover Johnson Place, New Rochelle, NY 10801. Its website also lists a health center at 29 Glover Johnson Place. Here is how each
+    kind of plan treats the hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior centers and the Office for the Aging</h2>
+  <p>
+    The city lists an Office for the Aging at (914) 235-2363. The county’s club list shows the same number for the Hugh A. Doyle Senior Center, 94 Davis Avenue. The county also
+    lists the Beth-El Senior Synagogue Center at North Avenue and Northfield Road. Other entries are the Friendship Club at Temple Israel, 1000 Pinebrook Boulevard, and the Martin
+    Luther King, Jr. Center, 95 Lincoln Avenue.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare workshops and
+    the Medicare Information Line at (914) 813-6100. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Library, history and the waterfront</h2>
+  <p>
+    The New Rochelle Public Library’s main branch is at 1 Library Plaza. The Huguenot Children’s Library is at 794 North Avenue. City Hall is at 515 North Avenue. The Thomas
+    Paine Cottage, at 20 Sicard Avenue, is a house museum that opened to the public in 1910. Its operator, the Huguenot and New Rochelle Historical Association, calls it the last
+    standing building Paine called home in America. Glen Island Park, a 105-acre county park on Weyman Avenue, reaches the mainland by a drawbridge built in the 1920s.
+  </p>
+
+  <h2>How I work with people in New Rochelle</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to travel. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light
+    year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      New Rochelle ZIP codes, such as 10801 and 10805, start with 108, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

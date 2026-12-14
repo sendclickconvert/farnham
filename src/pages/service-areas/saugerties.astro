@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Saugerties in?',
+    a: 'Saugerties ZIP codes start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Saugerties?',
+    a: 'I could not confirm a hospital in Saugerties. There is an urgent care center on Route 9W, and the nearest hospital I would check is HealthAlliance Hospital in nearby Kingston. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where do Saugerties seniors meet and get help?',
+    a: 'The Frank D. Greco Multi-Purpose Building, called the Greco Senior Center, is at 207 Market Street. The Ulster County Office for the Aging serves a community meal there on Tuesdays and runs HIICAP, New York’s free Medicare counseling program. Reservations are required for the meal.',
+  },
+  {
+    q: 'Can you help me by phone if I live outside the village?',
+    a: 'Yes. I meet by phone or Zoom screen-share and work with people across the Town of Saugerties, including the Village of Saugerties. You do not need to travel.',
+  },
+];
+---
+
+<TownPage
+  name="Saugerties"
+  slug="saugerties"
+  county="ulster"
+  seoTitle="Medicare Help in Saugerties, NY | Farnham Senior Health"
+  description="Local Medicare help for Saugerties, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the Greco Senior Center and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Saugerties."
+  wikiPath="Saugerties,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12477)"
+  mapQuery="Saugerties, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Kingston', slug: 'kingston' }, { name: 'Woodstock', slug: 'woodstock' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Rhinebeck', slug: 'rhinebeck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Saugerties, from a local agent.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of
+    Saugerties, by phone or Zoom. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Saugerties compare Medicare Supplement, Part D and Medicare Advantage plans. The town has a senior center and an urgent care on Route 9W. I could not confirm a
+    hospital here, so the hospital question deserves attention.
+  </Fragment>
+
+  <h2>Medicare in Saugerties</h2>
+  <p>
+    Saugerties sits where Esopus Creek meets the Hudson River, in the northeast corner of Ulster County. The village was incorporated in 1831 as Ulster and renamed
+    Saugerties in 1855. It grew around an iron works, a paper mill, coated-paper production at the Martin Cantine Paper Company and bluestone. Main Street still has the
+    Kiersted House, built in 1727. The Saugerties Lighthouse, built in 1869, stands in the Hudson.
+  </p>
+  <p>
+    The Town of Saugerties and the Village of Saugerties are separate governments, and your Medicare benefits are the same in both. Your price region comes from your ZIP code, not
+    from which one you live in.
+  </p>
+
+  <h2>Where to get care</h2>
+  <p>
+    I could not confirm a hospital in Saugerties. EmUrgentCare Saugerties, at 2976 Route 9W, is an urgent care center that is part of the Albany Med Health System. For a
+    hospital stay, HealthAlliance Hospital in nearby Kingston is one to check. Your plan decides how easy that is.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> if you are still deciding between them.
+  </p>
+
+  <h2>Free local help in Saugerties</h2>
+  <p>
+    The Greco Senior Center, officially the Frank D. Greco Multi-Purpose Building, is at 207 Market Street. The Ulster County Office for the Aging serves a community
+    meal there on Tuesdays. Reservations are required, so check the
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Food-and-Nutrition/Community-Cafes" rel="nofollow noopener" target="_blank">county’s schedule</a>. The county also runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program.
+  </p>
+  <p>
+    Saugerties Public Library, a 1915 Carnegie library at 91 Washington Avenue, is another place to look for free programs. I teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Saugerties</h2>
+  <p>
+    I meet by phone or Zoom, which is handy if you live out past the village. We start with your doctors, your hospital and your medications. Then I compare what each
+    option would cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you
+    already have Medicare, <a href="/does-your-coverage-still-make-sense">check whether your plan still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Saugerties ZIP codes start with 124, so you fall in the Mid-Hudson price region, the same as Kingston and New Paltz. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

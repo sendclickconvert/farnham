@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pleasantville in?',
+    a: 'Pleasantville ZIP code 10570 starts with 105, which puts you in the state’s Westchester region. That region covers ZIP codes starting with 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Pleasantville?',
+    a: 'I did not find a hospital inside the village. Westchester Medical Center is at 100 Woods Road in Valhalla. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the hospital and your doctors by name in the plan’s network.',
+  },
+  {
+    q: 'Does the village have a senior center?',
+    a: 'Yes. The Clinton Street Senior Center is at 1A Clinton Street, and Westchester County lists it as Pleasantville Senior Services. The village program serves residents 60 and over.',
+  },
+  {
+    q: 'Is the village library different from the town library?',
+    a: 'The Mount Pleasant Public Library is one library for both. It is a joint library of the Town of Mount Pleasant and the Village of Pleasantville, and its main location is on Bedford Road in the village.',
+  },
+];
+---
+
+<TownPage
+  name="Pleasantville"
+  slug="pleasantville"
+  county="westchester"
+  seoTitle="Medicare Help in Pleasantville, NY | Farnham Senior Health"
+  description="Medicare help for Pleasantville, NY: Medigap, Part D and Medicare Advantage, Westchester prices and the Clinton Street Senior Center. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Pleasantville."
+  wikiPath="Pleasantville,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10570)"
+  mapQuery="Pleasantville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Pleasant', slug: 'mount-pleasant' }, { name: 'Briarcliff Manor', slug: 'briarcliff-manor' }, { name: 'New Castle', slug: 'new-castle' }, { name: 'Mount Kisco', slug: 'mount-kisco' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pleasantville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Pleasantville. The village runs
+    its own senior center on Clinton Street. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pleasantville compare Medicare Supplement, Part D and Medicare Advantage plans. The village has its own senior program, and the hospital I list for the area is in Valhalla.
+  </Fragment>
+
+  <h2>The village and the town</h2>
+  <p>
+    Village Hall is at 80 Wheeler Avenue, ZIP code 10570. The village sits inside the Town of Mount Pleasant. The two share one library, so some local services come from the village and some from the town.
+    My page on <a href="/service-areas/mount-pleasant">Mount Pleasant</a> covers the town side.
+  </p>
+
+  <h2>The Clinton Street Senior Center</h2>
+  <p>
+    The village’s senior program is at 1A Clinton Street. Westchester County’s directory of senior clubs and centers lists it as Pleasantville Senior Services at that address.
+    The village describes the program as recreation, education and support for residents 60 and over.
+    Call the center for current hours and activities, because schedules change.
+  </p>
+
+  <h2>Library and parks</h2>
+  <p>
+    The Mount Pleasant Public Library is a joint library of the Town of Mount Pleasant and the Village of Pleasantville. The main library is at 350 Bedford Road, and a branch is at the town recreation center on Lozza Drive.
+    The village names Roselle Park, Soldiers &amp; Sailors Park and Parkway as village parks. I do not know of a Medicare program at the library, so use it for local events and reading, not plan advice.
+  </p>
+
+  <h2>Where people go for hospital care</h2>
+  <p>
+    I did not find a hospital inside the village. Westchester Medical Center is at 100 Woods Road in Valhalla, and New York State lists it at that address. Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> has the full comparison. If you take regular medications, see <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free county help, and how I work with you</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services teaches a free
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare Basics 101 workshop</a>
+    at the County Office Building in Mount Vernon. Its Medicare Information Line is (914) 813-6100.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pleasantville’s ZIP code, 10570, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

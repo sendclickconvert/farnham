@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Irvington in?',
+    a: 'Irvington ZIP code 10533 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for it.',
+  },
+  {
+    q: 'Is there a hospital in Irvington?',
+    a: 'I did not find one inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in Dobbs Ferry, the next village south. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where is the Irvington senior center?',
+    a: 'The village lists its Senior Center at 29 Bridge Street, in Scenic Hudson Park. The Recreation and Parks Department is at the I.K. Benjamin Community Center, 71 Main Street, phone 914-591-7736. Call before you visit, because the village site lists a Facilities Planning Project.',
+  },
+  {
+    q: 'Does it matter that Irvington is a village inside the Town of Greenburgh?',
+    a: 'Not for Medicare. Your plans depend on your ZIP code, not on which local government you live under. I meet by phone or Zoom screen-share, so it does not matter where you live.',
+  },
+];
+---
+
+<TownPage
+  name="Irvington"
+  slug="irvington"
+  county="westchester"
+  seoTitle="Medicare Help in Irvington, NY | Farnham Senior Health"
+  description="Local Medicare help for the Village of Irvington, NY: Medigap, Part D and Medicare Advantage, Westchester prices, the village Senior Center and counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Irvington, inside the Town of Greenburgh."
+  wikiPath="Irvington,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10533)"
+  mapQuery="Irvington, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Dobbs Ferry', slug: 'dobbs-ferry' }, { name: 'Tarrytown', slug: 'tarrytown' }, { name: 'Hastings-on-Hudson', slug: 'hastings-on-hudson' }, { name: 'Ardsley', slug: 'ardsley' }, { name: 'Greenburgh', slug: 'greenburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Irvington, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Irvington. The village runs its
+    own Senior Center at 29 Bridge Street. The hospital campus I confirmed is in Dobbs Ferry. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Irvington compare Medicare Supplement, Part D and Medicare Advantage plans. The village has run senior programs since 1965, according to its own history page.
+  </Fragment>
+
+  <h2>Irvington, a village inside Greenburgh</h2>
+  <p>
+    Irvington is a village in the Town of Greenburgh. Village offices are at 85 Main Street, and the ZIP code is 10533. The National Park Service lists Irvington Town Hall at that
+    address. It calls the building Colonial Revival, with significant years of 1901 and 1902. It also lists the Irvington Historic District, which takes in streets such as Astor,
+    Broadway and Bridge Street. For the wider town, see Medicare help in <a href="/service-areas/greenburgh">Greenburgh</a>.
+  </p>
+
+  <h2>The Senior Center and village recreation</h2>
+  <p>
+    The village’s Senior Center is at 29 Bridge Street, in Scenic Hudson Park. It is a 4,800-square-foot building. The village history page says senior activities began on
+    November 4, 1965. It says the age limit was later lowered from 60 to 55. In 1977 seniors raised money for a mini-bus for shopping trips and medical visits.
+  </p>
+  <p>
+    The Recreation and Parks Department is at the I.K. Benjamin Community Center, 71 Main Street. It lists Scenic Hudson Park, Memorial Park, Matthiessen Park, Halsey Pond Park and
+    the Irvington Woods among its parks. The village website also shows a Facilities Planning Project, so confirm addresses by phone before you visit.
+  </p>
+
+  <h2>Irvington Public Library</h2>
+  <p>
+    The library is at 12 South Astor Street and belongs to the Westchester Library System. Its website lists computer access, printing, scanning and copying. Those services are useful when
+    you need a copy of a Medicare document.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in Dobbs Ferry, and its site lists emergency services there. It
+    helps to know how each kind of plan treats that hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I work</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at 914-813-6100. Its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare Basics sessions. I
+    also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Irvington’s ZIP code, 10533, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

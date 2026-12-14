@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Greenville in?',
+    a: 'Greenville Town Hall is on Route 6 with ZIP code 12771. It starts with 127, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your own ZIP code, so check your mailing address.',
+  },
+  {
+    q: 'Is there a hospital in Greenville?',
+    a: 'The state’s list of Orange County hospitals shows none in Greenville. It lists Port Jervis Community Hospital at 160 East Main Street in Port Jervis. It also lists Garnet Health Medical Center at 707 East Main Street in Middletown. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan needs the hospital in its network.',
+  },
+  {
+    q: 'Does Greenville have a senior club?',
+    a: 'Yes. The Greenville Senior Leisure Club is for people 55 and older and meets Thursdays at 1:00 PM at Town Hall. Dues are $2.50 a month.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Greenville?',
+    a: 'The Orange County Office for the Aging runs HIICAP, New York’s free Medicare counseling program. Call (845) 862-5315. I also teach no-cost Medicare 101 classes by Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Greenville"
+  slug="greenville"
+  county="orange"
+  seoTitle="Medicare Help in Greenville, NY | Farnham Senior Health"
+  description="Local Medicare help for Greenville, Orange County, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, a town senior club and free counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Greenville in Orange County."
+  wikiPath="Greenville,_Orange_County,_New_York"
+  region="midHudson"
+  zipPrefixes="127 (for example 12771)"
+  mapQuery="Greenville, Orange County, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Minisink', slug: 'minisink' }, { name: 'Mount Hope', slug: 'mount-hope' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Greenville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Greenville in Orange County.
+    The town runs a senior club for people 55 and older. Its Town Hall uses a Port Jervis ZIP code. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Greenville compare Medicare Supplement, Part D and Medicare Advantage plans. This is Greenville in Orange County, not the town of the same name in Greene County.
+  </Fragment>
+
+  <h2>A town created in 1854</h2>
+  <p>
+    The town’s website says the Orange County Board of Supervisors created Greenville on December 2, 1854. It was part of the Town of Minisink before that. Town
+    Hall is at 1537 Route 6, with a Port Jervis mailing address, and the phone number is (845) 856-5064. Town Hall is open Monday through Thursday, 8 am to 4 pm. On Fridays it is open from 7 am to 3 pm. The town also has a historian, who can be reached through Town Hall.
+  </p>
+
+  <h2>The senior club and the Resource Center</h2>
+  <p>
+    The Greenville Senior Leisure Club is for people 55 and older. It meets every Thursday at 1:00 PM at Town Hall, with refreshments, and dues are $2.50 a month. The town’s Senior
+    Center is open to town residents only. The Greenville Resource Center at 1539 Route 6 fills the role of a library. The town has no official library. It lends
+    books, videos, DVDs and audio books, and it offers internet access. On Thursdays from 12 pm to 2 pm it holds a children’s story time and craft. Its phone number is (845) 856-7172.
+  </p>
+
+  <h2>Town Park</h2>
+  <p>
+    The park has two pavilions, a new playground, pickleball courts, easy nature trails and a Little Library book exchange. Town residents reserve a pavilion at no
+    charge by emailing Town Hall. The town also lists a Summer Festival on its website, with the 2026 festival marked as the third annual one.
+  </p>
+
+  <h2>Ambulance and hospitals</h2>
+  <p>
+    Greenville Volunteer Ambulance, at 1495 Greenville Turnpike, has served Greenville residents since 1974. It also serves the Town of Mount Hope and provides basic life support. The
+    state’s list of Orange County hospitals shows none in Greenville. It does list Port Jervis Community Hospital, a member of WMCHealth, at 160 East Main Street in Port Jervis. It
+    also lists Garnet Health Medical Center at 707 East Main Street in Middletown. Here is how each plan treats hospitals like these.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program, at (845) 862-5315. For home-delivered meals, call NY Connects at 845-615-3710 for a referral. I teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Greenville</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to leave home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light
+    year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">See when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Greenville’s Town Hall ZIP code, 12771, starts with 127. That puts you in the Mid-Hudson price region, like Kingston and Newburgh. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists
+      for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is the Town of Rochester in?',
+    a: 'Accord ZIP code 12404 and Kerhonkson ZIP code 12446 both start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Rochester?',
+    a: 'I could not confirm a hospital inside the town. Ellenville Regional Hospital, 10 Healthy Way in Ellenville, is one I could confirm. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'What senior help does the Town of Rochester offer?',
+    a: 'The town runs a neighbor-helping-neighbor Elder Care Program for residents who need help in an emergency. It also hosts senior programs at the Harold Lipton Community Center, 15 Tobacco Road in Accord. Call Town Hall at (845) 626-7384 to join.',
+  },
+  {
+    q: 'Do you help people in Kerhonkson as well as Accord?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so I can help in either hamlet and anywhere else in the town.',
+  },
+];
+---
+
+<TownPage
+  name="Rochester"
+  slug="rochester"
+  county="ulster"
+  seoTitle="Medicare Help in Rochester, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Rochester, NY, including Accord and Kerhonkson: Medigap, Part D and Medicare Advantage, Mid-Hudson prices. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Rochester in Ulster County, including Accord and Kerhonkson."
+  wikiPath="Rochester,_Ulster_County,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12404, 12446)"
+  mapQuery="Accord, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Marbletown', slug: 'marbletown' }, { name: 'Gardiner', slug: 'gardiner' }, { name: 'Ellenville', slug: 'ellenville' }, { name: 'Rosendale', slug: 'rosendale' }, { name: 'New Paltz', slug: 'new-paltz' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Rochester, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Accord, Kerhonkson and
+    the rest of the town. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Rochester in Ulster County compare Medicare plans. The town has two main hamlets, Accord and Kerhonkson, and no hospital that I could confirm inside it.
+  </Fragment>
+
+  <h2>Accord and Kerhonkson</h2>
+  <p>
+    The town’s website calls Accord and Kerhonkson its two largest hamlets. Town Hall is at 50 Scenic Road in Accord, 12404, and it is open weekdays from 8 a.m. to noon and 1 p.m.
+    to 4 p.m. The number is (845) 626-7384. The Municipal Court is at 140 Samsonville Road in Kerhonkson, 12446.
+  </p>
+  <p>
+    The Harold Lipton Community Center is at 15 Tobacco Road in Accord. The town renovated it in 2020. It houses the recreation, code enforcement and planning offices, and the
+    town says senior and youth programs meet there each week. The independent Rochester Food Pantry also operates from the building.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital inside the town. Ellenville Regional Hospital is at 10 Healthy Way in Ellenville. HealthAlliance Hospital is at 105 Mary’s Avenue in Kingston.
+    Your choice of plan decides how freely you can use either one.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior help close to home</h2>
+  <p>
+    The town runs an Elder Care Program built on a neighbor-helping-neighbor idea. It is open to residents who need help in an emergency or have special concerns. You can email
+    eldercare@townofrochester.ny.gov or call Town Hall.
+  </p>
+  <p>
+    The Ulster County Office for the Aging lists a Community Café in Ellenville for people 60 and older. It meets Mondays and Wednesdays at 11:30 a.m. in the Trudy Resnick Farber
+    Building, 50 Center Street. The county asks you to reserve at (845) 443-8836. Confirm days and times before you go, because they can change.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The county office also runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The office is at 1003 Development Court in Kingston, and the number is (845) 340-3456. You may use HIICAP, me, or both.
+  </p>
+
+  <h2>How I work with people in Rochester</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Accord and Kerhonkson ZIP codes start with 124, so you fall in the Mid-Hudson price region, the same as Kingston and New Paltz. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

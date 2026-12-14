@@ -1,0 +1,95 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Tivoli in?',
+    a: 'Tivoli ZIP code 12583 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Tivoli?',
+    a: 'The county’s hospital list shows none in Tivoli. It lists Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works with any hospital that accepts Medicare, while a Medicare Advantage plan uses a network.',
+  },
+  {
+    q: 'Does the county have a senior center in Tivoli?',
+    a: 'The county’s list of Senior Friendship Centers shows no site in Tivoli. The Red Hook center is at the Red Hook Community Center, 59 Fisk Street, and is open Monday to Friday, 10 am to 2 pm.',
+  },
+  {
+    q: 'Can you help if I live in the village or out in the Town of Red Hook?',
+    a: 'Yes. The village and the town are separate governments, but your Medicare benefits are the same in both. I meet by phone or Zoom, so it does not matter where you live.',
+  },
+];
+---
+
+<TownPage
+  name="Tivoli"
+  slug="tivoli"
+  county="dutchess"
+  seoTitle="Medicare Help in Tivoli, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Tivoli, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Tivoli, inside the Town of Red Hook."
+  wikiPath="Tivoli,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12583)"
+  mapQuery="Village of Tivoli, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Red Hook', slug: 'red-hook' }, { name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'Saugerties', slug: 'saugerties' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Tivoli, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Tivoli. The village library is open until 7 pm on Tuesdays and Thursdays. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Tivoli compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits inside the Town of Red Hook on the Hudson River and is priced in the state’s Mid-Hudson region.
+  </Fragment>
+
+  <h2>One building for village business</h2>
+  <p>
+    The village offices are in Watts dePeyster Hall at 86 Broadway, Tivoli, NY 12583. The same building holds the village court and the Tivoli Free Library, and a meeting hall on the
+    third floor. The National Park Service lists Watts de Peyster Fireman’s Hall, at 86 Broadway and Pine Street, on the National Register of Historic Places. The village asks you to mail
+    letters to P.O. Box 397, because it does not receive mail at the street address. The Town of Red Hook has its own Town Hall at 7340 South Broadway. My page on
+    <a href="/service-areas/red-hook">Red Hook</a> covers the wider town.
+  </p>
+
+  <h2>The library and the river</h2>
+  <p>
+    Tivoli Free Library is at 86 Broadway and stays open until 7 pm on Tuesdays and Thursdays. It is open Saturdays from 10 am to 2 pm. It lists museum passes, a Library of Things
+    and online resources through the Mid-Hudson Libraries system. Tivoli Bays Wildlife Management Area, in the Town of Red Hook, runs two miles along the Hudson between Tivoli and Barrytown. The state lists hiking trails there and a canoe launch off Kidd Lane.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list shows none in Tivoli. It lists Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in
+    Poughkeepsie. Here is how each plan type treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program. Tivoli has no Friendship Center on the county’s list. The Red Hook center is at 59 Fisk Street.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Tivoli</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Tivoli ZIP code 12583 starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

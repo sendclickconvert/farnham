@@ -1,0 +1,107 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is the Village of Florida in?',
+    a: 'Florida, NY ZIP code 10921 starts with 109, which puts you in the state’s Westchester region, even though you live in Orange County. The state sets your region by the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Village of Florida?',
+    a: 'I could not confirm a hospital in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where do seniors meet in the village?',
+    a: 'The village lists three senior groups that meet at the Seward Senior Center on Cohen Circle. The Seward Seniors, the Golden Floridians and the Flor-Wick Friends each have their own schedule. The groups are for people 55 and older.',
+  },
+  {
+    q: 'Is Florida, NY the same as Florida the state?',
+    a: 'No. This page is about the village in Orange County, New York. I help people in Orange County and nearby New York counties with Medicare, by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Florida"
+  slug="florida"
+  county="orange"
+  seoTitle="Medicare Help in Florida, NY | Farnham Senior Health"
+  description="Medicare help in Florida, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, village senior groups and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Florida, in the Town of Warwick, Orange County."
+  wikiPath="Florida,_Orange_County,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10921)"
+  mapQuery="Village of Florida, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Warwick', slug: 'warwick' }, { name: 'Goshen', slug: 'goshen' }, { name: 'Chester', slug: 'chester' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Village of Florida, NY, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the village. Florida
+    is in the Town of Warwick, and the village website lists a public library and three senior groups. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Florida, New York, compare Medicare Supplement, Part D and Medicare Advantage plans. This is the Orange County village, not the state.
+    The village has a public library and three senior groups on Cohen Circle.
+  </Fragment>
+
+  <h2>The Village of Florida and the Town of Warwick</h2>
+  <p>
+    The village’s own website says it sits in the <a href="/service-areas/warwick">Town of Warwick</a>. Two northern portions are in the Town of Goshen. Village Hall is at
+    33 South Main Street, and the ZIP code is 10921. The village keeps its own police, public works, water and parks departments. The Florida Union Free School District
+    is a separate district, and its schools include Golden Hill Elementary and S. S. Seward Institute.
+  </p>
+  <p>
+    The village website also lists the Seward Homestead Restoration group. It collects and displays items tied to the early life of William Henry Seward. The Florida Historical Society
+    meets at the Senior Center on the third Thursday of each month.
+  </p>
+
+  <h2>Senior groups and the library on Cohen Circle</h2>
+  <p>
+    The Seward Senior Center is on Cohen Circle, and so is the Florida Public Library at 4 Cohen Circle. The library’s phone is 845-651-7659. It is open from 10:00 AM to 8:00 PM on
+    Monday, Tuesday and Thursday.
+  </p>
+  <p>
+    Three groups meet at the Seward Senior Center, according to the village website.
+  </p>
+  <ul>
+    <li><strong>The Seward Seniors</strong> meet on the second Tuesday at 12:30 PM. Village of Florida and Warwick residents 55 and older can join.</li>
+    <li><strong>The Golden Floridians</strong> meet every other Wednesday at 12:30 PM for refreshments. Seniors 55 and older are welcome, and Warwick residents can join.</li>
+    <li><strong>The Flor-Wick Friends</strong> meet on the first and third Thursday at 1:00 PM. The group is for residents 55 and over in the Town of Warwick.</li>
+  </ul>
+  <p>
+    The village also lists Memorial Park at the end of Bridge Street and Jarocki Park on Edward J. Lempka Drive. Both are open dawn to dusk.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital inside the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I help</h2>
+  <p>
+    New York’s <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> program offers free
+    Medicare counseling. The state helpline is 1-800-701-0501, and callers say which county they live in. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The Village of Florida’s ZIP code, 10921, starts with 109, so you fall in the Westchester price region. Orange County is split between two regions, so a neighbor with a
+      125 ZIP code may see different prices. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

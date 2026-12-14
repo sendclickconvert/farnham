@@ -1,0 +1,105 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Lewisboro in?',
+    a: 'South Salem’s ZIP code, 10590, starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your own ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Lewisboro?',
+    a: 'I found no hospital in town. The state lists Northern Westchester Hospital in Mount Kisco and Putnam Hospital in Carmel. Medigap lets you use any hospital that accepts Medicare, and Medicare Advantage uses a network you check by name.',
+  },
+  {
+    q: 'Which Lewisboro hamlets do you help?',
+    a: 'I help people in Cross River, Goldens Bridge, South Salem, Vista and Waccabuc. I meet by phone or Zoom, so your hamlet does not change how I work.',
+  },
+  {
+    q: 'Who can I call for senior services in Lewisboro?',
+    a: 'The county’s 2026 directory lists Lewisboro senior services at (914) 232-6162. That line covers home-delivered meals, programs and transportation. For Medicare questions, the county’s Medicare Information Line is (914) 813-6100.',
+  },
+];
+---
+
+<TownPage
+  name="Lewisboro"
+  slug="lewisboro"
+  county="westchester"
+  seoTitle="Medicare Help in Lewisboro, NY | Farnham Senior Health"
+  description="Medicare help for Lewisboro, NY, from South Salem to Cross River: Medigap, Part D, Medicare Advantage, Westchester prices. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Lewisboro and its hamlets, by phone or Zoom."
+  wikiPath="Lewisboro,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10590)"
+  mapQuery="Lewisboro, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Pound Ridge', slug: 'pound-ridge' }, { name: 'North Salem', slug: 'north-salem' }, { name: 'Bedford', slug: 'bedford' }, { name: 'Mount Kisco', slug: 'mount-kisco' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Lewisboro, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across Lewisboro, from South Salem to
+    Waccabuc. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people across the Town of Lewisboro compare Medicare Supplement, Part D and Medicare Advantage plans. I serve each hamlet the same way, by phone or Zoom.
+  </Fragment>
+
+  <h2>Lewisboro’s hamlets</h2>
+  <p>
+    Westchester County’s 2026 services directory sends Cross River, Goldens Bridge, South Salem, Vista and Waccabuc to Lewisboro. It lists Katonah under both Bedford and
+    Lewisboro. South Salem’s ZIP code is 10590, which appears on the library’s address.
+  </p>
+
+  <h2>Senior services in South Salem</h2>
+  <p>
+    The county directory lists Lewisboro senior services at South Salem Presbyterian Church, 111 Spring Street. The number is (914) 232-6162. It covers home-delivered meals,
+    programs and activities, and transportation. The directory is a county document, so call before you go to confirm the current schedule.
+  </p>
+  <p>
+    The county also runs a Medicare Information Line at (914) 813-6100. HIICAP volunteers and counselors help by phone or at sites around the county. The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare 101 classes.
+    I hold no-cost Medicare 101 classes of my own. See the <a href="/events">classes page</a>.
+  </p>
+
+  <h2>The library on Main Street</h2>
+  <p>
+    Lewisboro Library is at 15 Main Street in South Salem. It was organized in 1798 as the Salem Library. That makes it one of the oldest chartered voluntary libraries in New York
+    State. The South Salem Library later met in a one-room building at 110 Spring Street. In 2008 it took the name Lewisboro Library to show that it serves the whole
+    town. Its adult services include homebound services and technology coaching. The phone is 914-875-9004.
+  </p>
+
+  <h2>Parks and preserves</h2>
+  <p>
+    Ward Pound Ridge Reservation, the county’s largest park at 4,315 acres, uses a Cross River address. The Lewisboro Land Trust has worked since 1994. Its site lists an
+    educational nature trail and the Leon Levy Native Plant Garden.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside Lewisboro. New York State’s facility list shows Northern Westchester Hospital at 400 East Main Street in Mount Kisco. It also shows Putnam
+    Hospital at 670 Stoneleigh Avenue in Carmel, in Putnam County.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in either county.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Working with me from Lewisboro</h2>
+  <p>
+    I meet by phone or Zoom. I check your doctors, your hospital and your medications against each plan. Then I show you the cost in a quiet year and in a heavy-care year. If you
+    are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      South Salem’s ZIP code, 10590, starts with 105, so you fall in the Westchester price region. The state sets your region from the first three digits of your own ZIP code. A
+      <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> costs less each month than a standard Plan G, and it has a yearly deductible. Here is what
+      the state lists for the region.
+    </p>
+  </Fragment>
+</TownPage>

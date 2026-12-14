@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Yonkers in?',
+    a: 'Yonkers ZIP codes start with 107, such as 10701 and 10710. That puts you in the state’s Westchester price region, which covers ZIP codes starting 105 to 109. The table above shows the range the state lists.',
+  },
+  {
+    q: 'Is there a hospital in Yonkers?',
+    a: 'Saint Joseph’s Medical Center is at 127 South Broadway. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check whether Saint Joseph’s and your own doctors are in the network before you enroll.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Yonkers?',
+    a: 'The county lists walk-in counseling at the Grinton I. Will Library, 1500 Central Park Avenue, on the first Thursday of each month. You can also call the county Medicare Information Line at (914) 813-6100.',
+  },
+  {
+    q: 'Does the county teach Medicare classes I can attend?',
+    a: 'The county’s Department of Senior Programs and Services lists free in-person Medicare Basics workshops at the County Office Building, 9 South First Avenue, Mount Vernon. Call (914) 813-6100 to register. I also teach no-cost classes by Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Yonkers"
+  slug="yonkers"
+  county="westchester"
+  seoTitle="Medicare Help in Yonkers, NY | Farnham Senior Health"
+  description="Medicare help for Yonkers, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Saint Joseph’s hospital and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the City of Yonkers."
+  wikiPath="Yonkers,_New_York"
+  region="westchester"
+  zipPrefixes="107 (for example 10701 and 10710)"
+  mapQuery="Yonkers, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Vernon', slug: 'mount-vernon' }, { name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Eastchester', slug: 'eastchester' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Yonkers, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across the City of Yonkers. The city has
+    its own hospital and a long list of county-listed senior clubs. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Yonkers compare Medicare Supplement, Part D and Medicare Advantage plans. Yonkers has a hospital on South Broadway and is priced in the
+    Westchester state region.
+  </Fragment>
+
+  <h2>One city, many neighborhoods</h2>
+  <p>
+    The Westchester County Department of Senior Programs and Services lists 20 senior clubs and centers in Yonkers. They sit in ZIP codes 10701, 10703, 10704, 10705, 10707 and
+    10710. Examples are the Peter Chema Seniors Community Center at 435 Riverdale Avenue and the Coyne Park Senior Center at 777 McLean Avenue. Another is the Charles A. Cola
+    Community Center at 945 North Broadway. The county list also includes church halls, a YWCA and the Runyon Heights Community Center. Call a club before you visit, since
+    schedules change.
+  </p>
+
+  <h2>Saint Joseph’s Medical Center</h2>
+  <p>
+    Saint Joseph’s Medical Center is at 127 South Broadway, Yonkers, NY 10701. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether Saint Joseph’s and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling close to home</h2>
+  <p>
+    The county runs free Medicare help through its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a>. The Medicare Information Line is
+    (914) 813-6100. The county also lists walk-in counseling at the Grinton I. Will Library, 1500 Central Park Avenue, on the first Thursday of each month. The library’s
+    Riverfront branch is at One Larkin Center, and the Yonkers Public Library main line is (914) 337-1500.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Places worth knowing</h2>
+  <p>
+    Philipse Manor Hall State Historic Site is at 29 Warburton Avenue. The state says it dates to the 1680s and later served as Yonkers Village Hall and then City Hall.
+    Tibbetts Brook Park, a 161-acre county park, is at 355 Midland Avenue. Untermyer Gardens is a public garden at 945 North Broadway, with a conservancy that tends it.
+  </p>
+
+  <h2>How I work with people in Yonkers</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to travel. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a
+    light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Yonkers ZIP codes, such as 10701 and 10710, start with 107, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Wappingers Falls in?',
+    a: 'Wappingers Falls ZIP code 12590 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Wappingers Falls?',
+    a: 'The VA Castle Point hospital is at 41 Castle Point Road. The county also lists MidHudson Regional Hospital and Vassar Brothers Medical Center in Poughkeepsie. A Medigap plan works at any hospital that accepts Medicare. With Medicare Advantage, check the network by name.',
+  },
+  {
+    q: 'Does the Town of Wappinger have a senior center?',
+    a: 'Yes. The Town Senior Center is at 20 Middlebush Road. It serves Town of Wappinger residents age 60 and older, and it asks for proof of age and residence.',
+  },
+  {
+    q: 'Does the village or town I live in change my plan options?',
+    a: 'The village and the town are separate governments. For Medigap, your price region comes from your ZIP code. Town Hall and Village Hall both use 12590. I meet by phone or Zoom either way.',
+  },
+];
+---
+
+<TownPage
+  name="Wappinger"
+  slug="wappinger"
+  county="dutchess"
+  seoTitle="Medicare Help in Wappinger, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Wappinger and Wappingers Falls, NY: Medigap, Part D, Medicare Advantage, Mid-Hudson prices and the Town Senior Center."
+  subtitle="Plain-English Medicare guidance for the Town of Wappinger and the Village of Wappingers Falls."
+  wikiPath="Wappinger,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12590)"
+  mapQuery="Wappingers Falls, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'Fishkill', slug: 'fishkill' }, { name: 'East Fishkill', slug: 'east-fishkill' }, { name: 'Beacon', slug: 'beacon' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Wappinger, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the town and the village. The town runs its own Senior Center, and a VA hospital sits on Castle Point Road. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Wappinger and Wappingers Falls compare Medicare Supplement, Part D and Medicare Advantage plans. Wappingers Falls uses ZIP code 12590 and sits in the state’s Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Medicare in the Town of Wappinger and Wappingers Falls</h2>
+  <p>
+    The town spells its name Wappinger, and the village spells it Wappingers Falls. Town Hall is at 20 Middlebush Road. Village Hall is at 2582 South Avenue. The town’s list of
+    historic sites includes places in the hamlets of Chelsea and Hughsonville. Wikipedia says the town formed in 1875 from part of the Town of Fishkill.
+  </p>
+
+  <h2>The Town Senior Center</h2>
+  <p>
+    The Town Senior Center is at 20 Middlebush Road, and it is open weekdays from 8:30 a.m. to 4 p.m. The phone number is 845-297-3670. The town says it offers classes, events
+    and activities for older residents. You must be 60 or older and a Town of Wappinger resident, with proof of age and residence. The center’s page does not mention Medicare, so ask
+    the staff what is on the calendar.
+  </p>
+
+  <h2>A VA hospital and two Poughkeepsie hospitals</h2>
+  <p>
+    The VA Castle Point hospital is at 41 Castle Point Road in Wappingers Falls. The VA runs it, and I do not speak for the VA. Ask the VA how its care works alongside a Medicare
+    plan. The county’s hospital list also names two in Poughkeepsie. They are MidHudson Regional Hospital, 241 North Road, and Vassar Brothers Medical Center, 45 Reade Place.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Places in the village</h2>
+  <p>
+    Grinnell Library is at 2642 East Main Street, and the town describes the building as Swiss-Alps-inspired. The Mesier Homestead in Mesier Park, at 2 Spring Street, was built in
+    1741. The Wappingers Historical Society keeps it as a museum. Free tours run on the second Sunday of each month, from 1 to 4 p.m. Carnwath Farms, at 81 Carnwath Farms Lane, is a
+    town park overlooking the Hudson River.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The HIICAP hotline is 845-486-2566. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Wappinger</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The Wappingers Falls ZIP code, 12590, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Sleepy Hollow in?',
+    a: 'Sleepy Hollow ZIP code 10591 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Sleepy Hollow?',
+    a: 'Phelps Hospital is at 701 North Broadway in Sleepy Hollow. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether Phelps and your own doctors are in the plan’s network.',
+  },
+  {
+    q: 'Does Sleepy Hollow have a senior van?',
+    a: 'Yes. The village lists a free senior van to doctor’s appointments and local services, plus a Wednesday morning grocery run. Call the Recreation Department at 914-366-5109 before 3 pm the day before you need a ride.',
+  },
+  {
+    q: 'Sleepy Hollow and Tarrytown share a ZIP code. Do they share a plan price?',
+    a: 'Both use ZIP code 10591, so both fall in the same state price region. They are still separate villages, each with its own village hall and senior programs.',
+  },
+];
+---
+
+<TownPage
+  name="Sleepy Hollow"
+  slug="sleepy-hollow"
+  county="westchester"
+  seoTitle="Medicare Help in Sleepy Hollow, NY | Farnham Senior Health"
+  description="Medicare help for Sleepy Hollow, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Phelps Hospital and the senior van. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Sleepy Hollow."
+  wikiPath="Sleepy_Hollow,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10591)"
+  mapQuery="Sleepy Hollow, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Tarrytown', slug: 'tarrytown' }, { name: 'Mount Pleasant', slug: 'mount-pleasant' }, { name: 'Ossining', slug: 'ossining' }, { name: 'Greenburgh', slug: 'greenburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Sleepy Hollow, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Sleepy Hollow. Phelps
+    Hospital is in the village, and the village runs a free senior van. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Sleepy Hollow compare Medicare Supplement, Part D and Medicare Advantage plans. The village has a hospital inside its borders and is priced in the state’s
+    Westchester region.
+  </Fragment>
+
+  <h2>A hospital inside the village</h2>
+  <p>
+    Phelps Hospital is at 701 North Broadway. Having a hospital in the village is worth knowing about, and each kind of plan treats it differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including Phelps.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check Phelps and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior services run by the village</h2>
+  <p>
+    Village Hall is at 28 Beekman Avenue. The Recreation Department runs the senior van and the senior programs, which include yoga, pickle ball and ceramics. Most take
+    place at the James F. Galgano Senior Center. Westchester County also lists Sleepy Hollow Seniors at the Village Recreation Center, 55 Elm Street. Homebound village residents
+    can sign up for weekday hot lunch delivery by calling 914-366-5109.
+  </p>
+  <p>
+    The Neighborhood House, at 43 Wildey Street in Tarrytown, serves both villages. The village lists chair yoga, memoir writing, an art workshop, movies and a bridge and card club there.
+  </p>
+
+  <h2>Free Medicare counseling nearby</h2>
+  <p>
+    The county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. The Westchester Library System lists walk-in help from
+    <a href="https://seniors.westchesterlibraries.org/senior-benefits/" rel="nofollow noopener" target="_blank">HIICAP-certified counselors</a>
+    at several libraries, including the Greenburgh Public Library at 300 Tarrytown Road in Elmsford. Its list had no site in Sleepy Hollow, so check the page for current dates and places.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Around the village</h2>
+  <p>
+    Sleepy Hollow Cemetery, at 540 North Broadway, says it has operated since 1849. The village lists Kingsland Point Park, Horan’s Landing at 57 River Street, and Barnhardt
+    Park at 25 Andrews Lane.
+  </p>
+
+  <h2>How I work with people in Sleepy Hollow</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Sleepy Hollow’s ZIP code, 10591, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,102 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Eastchester in?',
+    a: 'Eastchester ZIP codes 10707, 10708 and 10709 start with 107, which puts you in the state’s Westchester region. The same goes for Tuckahoe and Bronxville. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Eastchester?',
+    a: 'NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether that hospital and your doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Does the town help with Medicare questions?',
+    a: 'The town’s Senior Programs and Services page says Medicare counseling is offered. Call 914-771-3340 for senior program information. I can also meet by phone or Zoom.',
+  },
+  {
+    q: 'I live in Tuckahoe or Bronxville. Do you cover me?',
+    a: 'Yes. Both villages sit inside the Town of Eastchester and share its ZIP code region. I meet by phone or Zoom screen-share, so it does not matter which village you live in.',
+  },
+];
+---
+
+<TownPage
+  name="Eastchester"
+  slug="eastchester"
+  county="westchester"
+  seoTitle="Medicare Help in Eastchester, NY | Farnham Senior Health"
+  description="Medicare help in Eastchester, NY, including Tuckahoe and Bronxville: Medigap, Part D, Medicare Advantage and Westchester prices. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Eastchester, Tuckahoe and Bronxville."
+  wikiPath="Eastchester,_New_York"
+  region="westchester"
+  zipPrefixes="107 (for example 10709)"
+  mapQuery="Eastchester, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Scarsdale', slug: 'scarsdale' }, { name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Mount Vernon', slug: 'mount-vernon' }, { name: 'Yonkers', slug: 'yonkers' }, { name: 'Pelham', slug: 'pelham' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Eastchester, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Eastchester and its two villages,
+    Tuckahoe and Bronxville. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Eastchester compare Medicare Supplement, Part D and Medicare Advantage plans. The town has its own senior programs office, and a hospital sits in Bronxville.
+  </Fragment>
+
+  <h2>A town with two villages</h2>
+  <p>
+    Town Hall is at 40 Mill Road in Eastchester, ZIP 10709. The town’s history page says Bronxville became a village in 1898 and Tuckahoe in 1903. Bronxville’s Village Hall is at
+    200 Pondfield Road, ZIP 10708. The Tuckahoe ZIP code is 10707, which the county lists for the Tuckahoe Community Center at 71 Columbus Avenue.
+  </p>
+  <p>
+    Whichever village you live in, you share one Medigap price region. What differs from one household to the next is your doctors, your medications and your budget.
+  </p>
+
+  <h2>The hospital in Bronxville</h2>
+  <p>
+    NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>What the town offers older residents</h2>
+  <p>
+    The Town of Eastchester has a Senior Programs and Services department at 40 Mill Road. Its page lists two senior centers, Lake Isle and Garth Road. It also lists medical and shopping
+    transportation, home-delivered meals, a nutrition program and Medicare counseling. Call 914-771-3340 for program information. The nutrition program’s mailing address is 660 White Plains Road.
+  </p>
+  <p>
+    The county’s free Medicare help is separate. Westchester County runs a Medicare Information Line at (914) 813-6100, and its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> explains the free sessions.
+    Eastchester Public Library is at 11 Oakridge Place, and Bronxville Public Library is at 201 Pondfield Road. Ask either one what senior programs they have this season.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Some of Eastchester’s history</h2>
+  <p>
+    The town’s history page says settlement began in 1664, and that settlers adopted a covenant with 26 provisions in 1665. The Marble Schoolhouse, a one-room school built in 1835, stands on California Road.
+    Saint Paul’s Church National Historic Site, at 897 South Columbus Avenue in Mount Vernon, is run by the National Park Service and tied to the town’s early years. Eastchester has its own
+    volunteer ambulance corps, too.
+  </p>
+
+  <h2>How I work with people in Eastchester</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Eastchester’s ZIP codes, 10707, 10708 and 10709, start with 107, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

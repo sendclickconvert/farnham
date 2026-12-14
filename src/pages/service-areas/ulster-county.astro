@@ -1,4 +1,5 @@
 ---
+import PlacesList from '../../components/PlacesList.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
@@ -100,6 +101,14 @@ const schema = { '@context': 'https://schema.org', '@graph': [
         for someone in the western towns it can be the difference between local care and a long drive. We’d talk through how your
         location and travel habits factor in.
       </p>
+
+      <h2>Places in Ulster County I serve</h2>
+      <p>
+        Every place below has its own page, with the state price region, local senior services and answers for that town. For the plans themselves, see <a href="/services/medicare-supplement">Medicare Supplement</a>,
+        <a href="/services/prescription-drug-plans">Part D drug plans</a> and <a href="/services/medicare-advantage">Medicare Advantage</a>.
+      </p>
+      <PlacesList county="ulster" />
+      
 
       <h2>How we meet</h2>
       <p>

@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Maybrook in?',
+    a: 'Maybrook ZIP codes start with 125, which puts you in the state’s Mid-Hudson region. Many other Orange County ZIP codes start with 109 and fall in the Westchester region. The state sets your region by the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Maybrook?',
+    a: 'I could not confirm a hospital in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. Montefiore St. Luke’s Cornwall has a campus at 70 Dubois Street in Newburgh. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Where does the Maybrook senior club meet?',
+    a: 'The Maybrook Golden Links Senior Citizen Club meets at the Maybrook Senior Center on Schipps Lane. Anyone over 55 can join. Call the Village Clerk at (845) 427-2717 to ask about the current schedule.',
+  },
+  {
+    q: 'Does the village or the town handle senior services?',
+    a: 'Both play a part. The village hosts the senior center, and the Town of Montgomery lists a senior bus and other services. The Orange County Office for the Aging is at (845) 615-3700.',
+  },
+];
+---
+
+<TownPage
+  name="Maybrook"
+  slug="maybrook"
+  county="orange"
+  seoTitle="Medicare Help in Maybrook, NY | Farnham Senior Health"
+  description="Medicare help in Maybrook, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the village senior center and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Maybrook, in the Town of Montgomery."
+  wikiPath="Maybrook,_New_York"
+  region="midHudson"
+  zipPrefixes="125"
+  mapQuery="Maybrook, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Montgomery', slug: 'montgomery' }, { name: 'Walden', slug: 'walden' }, { name: 'Crawford', slug: 'crawford' }, { name: 'Hamptonburgh', slug: 'hamptonburgh' }, { name: 'Newburgh', slug: 'newburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Maybrook, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Maybrook. The village has a
+    senior center and no hospital that I could confirm. Its ZIP codes are in the Mid-Hudson price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Maybrook compare Medicare Supplement, Part D and Medicare Advantage plans. The village has a railroad museum and a senior center, and it sits in the Town of Montgomery.
+  </Fragment>
+
+  <h2>A railroad village</h2>
+  <p>
+    The village’s own history page says Maybrook became a village in 1925 or 1926. Railroad housing built for workers formed its core. Plans in 1908 described the rail terminal as
+    the largest switching terminal east of the Mississippi. The page says it peaked in the World War II era with about 1,500 employees. A fire in 1974 destroyed about 300 feet of the
+    Poughkeepsie bridge, and the yard declined.
+  </p>
+  <p>
+    The village’s Railroad Museum is at the side entrance of the Government Center at 111 Schipps Lane. The village page lists weekend hours of 1 to 4 PM. It gives no year, so call
+    the Village Clerk at (845) 427-2717 before you go.
+  </p>
+
+  <h2>Senior life in the village</h2>
+  <p>
+    The Maybrook Senior Center and Community Center was dedicated on March 7, 2008. It is on Schipps Lane. The Maybrook Golden Links Senior Citizen Club meets there. The village says the
+    club has over 100 members, and anyone over 55 can join. The club began in 1977 as the Coldenham-Maybrook Golden Links Club.
+  </p>
+  <p>
+    Maybrook is in the <a href="/service-areas/montgomery">Town of Montgomery</a>. The town lists a senior bus, a nutrition program, AARP tax help and a friendly-visitor program. The
+    Orange County Office for the Aging number on the town’s page is (845) 615-3700.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital in the village. Two I did confirm are Garnet Health Medical Center, at 707 East Main Street in Middletown, and Montefiore
+    St. Luke’s Cornwall, Newburgh campus, at 70 Dubois Street.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I help</h2>
+  <p>
+    New York’s <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> program offers free
+    Medicare counseling. The state helpline is 1-800-701-0501, and callers say which county they live in. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Maybrook ZIP codes start with 125, so you fall in the Mid-Hudson price region. Some Orange County villages, such as Florida and Washingtonville, start with 109 and fall in the
+      Westchester region instead. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

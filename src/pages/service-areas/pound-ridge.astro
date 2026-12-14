@@ -1,0 +1,109 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pound Ridge in?',
+    a: 'Pound Ridge ZIP code 10576 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Pound Ridge?',
+    a: 'I found no hospital in town. The state lists Northern Westchester Hospital at 400 East Main Street in Mount Kisco. Medigap lets you use any hospital that accepts Medicare, and Medicare Advantage uses a network you check by name.',
+  },
+  {
+    q: 'What senior programs does the Town of Pound Ridge run?',
+    a: 'Pound Ridge Senior Programs serve residents 62 and older from the Town House, 179 Westchester Avenue. Call (914) 764-5511 or write prseniors@townofpoundridge.gov. The town’s senior pages do not list Medicare help, so I cover that part.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Westchester?',
+    a: 'The county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. Certified HIICAP counselors help by phone or at sites around the county.',
+  },
+];
+---
+
+<TownPage
+  name="Pound Ridge"
+  slug="pound-ridge"
+  county="westchester"
+  seoTitle="Medicare Help in Pound Ridge, NY | Farnham Senior Health"
+  description="Medicare help for Pound Ridge, NY: Medigap, Part D and Medicare Advantage, Westchester prices, town senior programs and county help. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Pound Ridge, by phone or Zoom."
+  wikiPath="Pound_Ridge,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10576)"
+  mapQuery="Pound Ridge, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Bedford', slug: 'bedford' }, { name: 'Lewisboro', slug: 'lewisboro' }, { name: 'North Salem', slug: 'north-salem' }, { name: 'Mount Kisco', slug: 'mount-kisco' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pound Ridge, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Pound Ridge, ZIP code 10576.
+    The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pound Ridge compare Medicare Supplement, Part D and Medicare Advantage plans. The town runs its own programs for residents 62 and older. I help with the
+    insurance side.
+  </Fragment>
+
+  <h2>Pound Ridge at a glance</h2>
+  <p>
+    Pound Ridge covers 23.2 square miles, about 19 miles northeast of White Plains. It was incorporated in 1788. The Mianus River and Gorge form the western border.
+    The 4,315-acre Ward Pound Ridge Reservation, the county’s largest park, lies to the north. In 1959 the town set a three-acre minimum lot size on 11,600 acres. In 1969 it
+    adopted New York’s first local wetlands protection law.
+  </p>
+  <p>
+    Town business happens at the Town House, 179 Westchester Avenue, open weekdays from 9:00 a.m. to 4:30 p.m.
+  </p>
+
+  <h2>Senior programs run by the town</h2>
+  <p>
+    Pound Ridge Senior Programs serve residents 62 and older from the Town House. The list includes Cafe Conant, Chair Yoga, Chair Zumba, trips and lunches. Neighbor to Neighbor
+    adds Meals on Wheels, grocery shopping, medical equipment loans and daily check-in calls. The Community Bus, a white van marked Pound Ridge Neighbor to Neighbor, takes
+    people grocery shopping.
+  </p>
+  <p>
+    The county’s 2026 services directory lists Conant Hall, 257 Westchester Avenue, for Pound Ridge senior programs. It gives (914) 764-8201 for home-delivered meals, programs
+    and transportation. None of the town’s senior pages that I read mention Medicare help.
+  </p>
+
+  <h2>The library and free Medicare counseling</h2>
+  <p>
+    Pound Ridge Library is at 271 Westchester Avenue. It fills a one-room schoolhouse that Hiram Halle’s estate trustees donated to the library association, and it opened in
+    1952. In fall 2026, the Westchester Library System listed free walk-in Medicare counseling there on four Mondays in November. The listing named
+    HIICAP-certified counselors.
+  </p>
+  <p>
+    The county also runs a Medicare Information Line at (914) 813-6100. Its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare 101 classes.
+    I teach no-cost Medicare 101 classes of my own. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside Pound Ridge. New York State’s facility list shows Northern Westchester Hospital at 400 East Main Street in Mount Kisco. How your plan treats
+    that hospital matters more than the distance.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and each of your doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Working with me from Pound Ridge</h2>
+  <p>
+    I meet by phone or Zoom. Bring your Medicare card and a list of your medications. I check your doctors and your hospital against each plan. Then I show you the cost in a
+    quiet year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pound Ridge’s ZIP code, 10576, starts with 105, so you fall in the Westchester price region. A
+      <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> costs less each month than a standard Plan G, and it has a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

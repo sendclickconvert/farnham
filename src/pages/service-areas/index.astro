@@ -1,4 +1,5 @@
 ---
+import PlacesList from '../../components/PlacesList.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
@@ -205,6 +206,17 @@ const schema = {
         <p class="text-white/70 text-sm mb-4 m-0">No pressure, no obligation — I'll walk through your specific situation with you.</p>
         <a href={`tel:${BUSINESS.phoneClean}`} class="btn-accent text-base px-7 py-3">Call {BUSINESS.phone}</a>
       </div>
+
+      <h2>Places I serve</h2>
+      <p>Each place has its own page, with the state price region, local detail and answers for that town.</p>
+      <h3 class="text-xl mt-6"><a href="/service-areas/ulster-county">Ulster County</a></h3>
+      <PlacesList county="ulster" />
+      <h3 class="text-xl mt-6"><a href="/service-areas/dutchess-county">Dutchess County</a></h3>
+      <PlacesList county="dutchess" />
+      <h3 class="text-xl mt-6"><a href="/service-areas/orange-county">Orange County</a></h3>
+      <PlacesList county="orange" />
+      <h3 class="text-xl mt-6"><a href="/service-areas/westchester-county">Westchester County</a></h3>
+      <PlacesList county="westchester" />
 
       <h2>Frequently asked questions</h2>
       {faqs.map((f) => (

@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Minisink in?',
+    a: 'Minisink ZIP codes are Westtown 10998, Unionville 10988 and Johnson 10933. They start with 109, which puts you in the state’s Westchester region, not Mid-Hudson. Your region comes from the first three digits of your own ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Minisink?',
+    a: 'The state’s list of Orange County hospitals shows none in Minisink. The list includes Port Jervis Community Hospital at 160 East Main Street in Port Jervis. It also includes Garnet Health Medical Center at 707 East Main Street in Middletown. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan needs the hospital in its network.',
+  },
+  {
+    q: 'Can you help if I live in Westtown, Johnson or Unionville?',
+    a: 'Yes. Westtown and Johnson are hamlets and Unionville is a village, but they are all in the Town of Minisink. your Medicare benefits are the same in both, and I meet by phone or Zoom.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Minisink?',
+    a: 'The Orange County Office for the Aging runs HIICAP, New York’s free Medicare counseling program. Call (845) 862-5315. I also teach no-cost Medicare 101 classes by Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Minisink"
+  slug="minisink"
+  county="orange"
+  seoTitle="Medicare Help in Minisink, NY | Farnham Senior Health"
+  description="Local Medicare help for Minisink, NY, including Westtown, Unionville and Johnson: Medigap, Part D, Medicare Advantage, Westchester-region prices."
+  subtitle="Plain-English Medicare guidance for the Town of Minisink, including Westtown, Johnson and Unionville."
+  wikiPath="Minisink,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10998, 10988, 10933)"
+  mapQuery="Town of Minisink, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Greenville', slug: 'greenville' }, { name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Mount Hope', slug: 'mount-hope' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Minisink, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across the Town of Minisink, from Westtown to Unionville. Minisink has no hospital of its own, and its ZIP codes put it in the state’s Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Minisink compare Medicare Supplement, Part D and Medicare Advantage plans. Your ZIP code decides your price region, and Minisink’s start with 109.
+  </Fragment>
+
+  <h2>Two hamlets and a village</h2>
+  <p>
+    The town’s website says Minisink was incorporated in 1788 and covers 23.1 square miles. It has two hamlets, Johnson (10933) and Westtown (10998), and one village, Unionville
+    (10988). The Town Hall is in Westtown, and the phone number is 845-726-3700. The Town Clerk handles birth and death certificates, dog licenses, E-ZPass, hunting and fishing licenses, notary and voter registration.
+  </p>
+
+  <h2>Library cards through Pennsylvania and New Jersey</h2>
+  <p>
+    The town’s home page says Minisink residents now have two options for library service. The town contracts with the Pike County Library
+    at 119 East Harford Road in Milford, Pennsylvania. Get proof of residency at Town Hall first. Or you can get a card at the Sussex County Library at 69 County Route 639 in
+    Wantage, New Jersey. The card costs $100. Bring the receipt to Town Hall for reimbursement.
+  </p>
+
+  <h2>Local history and local responders</h2>
+  <p>
+    The Minisink Heritage Museum and Research Center offers tours and research on Tuesdays by appointment only. The number is 845-726-4148. For emergencies, dial 911. The town lists
+    Lenape Volunteer Ambulance Co., Rutgers Engine Co. #1 and Minisink Hose Co. #1. The town’s website also posts a list of food pantry needs.
+  </p>
+
+  <h2>Hospitals for Minisink residents</h2>
+  <p>
+    The state’s list of Orange County hospitals shows none in Minisink. It does list Port Jervis Community Hospital, a member of WMCHealth, at 160 East Main Street in Port Jervis. It
+    also lists Garnet Health Medical Center at 707 East Main Street in Middletown. Here is how each plan treats a hospital like these.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program, at (845) 862-5315. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Minisink</h2>
+  <p>
+    I meet by phone or Zoom, so you do not have to drive anywhere to talk. I start with your doctors, your hospital and your medications. Then I compare what each option
+    would cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">See when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Minisink ZIP codes start with 109, so you fall in the state’s Westchester price region. That is a different region from Port Jervis and Deerpark, which start with 127. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible.
+      Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,92 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is White Plains in?',
+    a: 'White Plains ZIP codes start with 106, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Can I use White Plains Hospital with Medicare?',
+    a: 'With a Medigap plan, yes. You can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether White Plains Hospital and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Where can I get free Medicare help in Westchester?',
+    a: 'The Westchester County Department of Senior Programs and Services, at 9 South First Avenue in Mount Vernon, has a Medicare page and an information line. New York also runs a statewide HIICAP helpline at 1-800-701-0501 that routes you to local counseling. I can compare specific plans and prices for you by phone or Zoom.',
+  },
+  {
+    q: 'Can you help if I live in White Plains but work somewhere else?',
+    a: 'Yes. I meet by phone or Zoom, so you can talk from home. Your price region comes from the ZIP code where you live.',
+  },
+];
+---
+
+<TownPage
+  name="White Plains"
+  slug="white-plains"
+  county="westchester"
+  seoTitle="Medicare Help in White Plains, NY | Farnham Senior Health"
+  description="Local Medicare help for White Plains, NY: Medigap, Part D and Medicare Advantage, Westchester prices, hospitals and county senior services. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for people in White Plains and Westchester County."
+  wikiPath="White_Plains,_New_York"
+  region="westchester"
+  zipPrefixes="106 (for example 10601)"
+  mapQuery="White Plains, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Middletown', slug: 'middletown' }, { name: 'Newburgh', slug: 'newburgh' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in White Plains, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in White Plains. White Plains is in the Westchester price region, where the top of the range is higher than in the Mid-Hudson region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in White Plains compare Medicare Supplement, Part D and Medicare Advantage plans. White Plains is the Westchester County seat, and the state prices it in its Westchester
+    region.
+  </Fragment>
+
+  <h2>Medicare in White Plains</h2>
+  <p>
+    White Plains has been the county seat since 1778, and City Hall is at 255 Main Street. The Census Bureau’s 2020 to 2024 American Community Survey estimates put the city at about
+    60,700 people, and about 20 percent of them are 65 or older. That is around 12,000 neighbors making the same Medicare choices. The city says it grows to roughly 150,000
+    people during the workday, and it has two Metro-North stations, White Plains and North White Plains.
+  </p>
+
+  <h2>Hospitals in White Plains</h2>
+  <p>
+    White Plains Hospital describes itself as a member of Montefiore Einstein. Burke Rehabilitation Hospital is at 785 Mamaroneck Avenue. Your plan decides how you use them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Look up the hospital and each doctor you see by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The city’s Senior Community Center is inside the White Plains Community Center at 65 Mitchell Place, and the Recreation and Parks department runs it. The Westchester County
+    Department of Senior Programs and Services keeps a
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> and has held Medicare Basics 101 sessions at the County
+    Office Building in Mount Vernon. Check that page for new dates. New York’s statewide
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> program also offers free counseling.
+  </p>
+  <p>
+    White Plains Public Library is at 100 Martine Avenue. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in White Plains</h2>
+  <p>
+    I meet by phone or Zoom, which suits a city full of busy schedules. We start with your doctors, your hospital and your medications. Then I compare what each option would
+    cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you have a plan today,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      White Plains ZIP codes start with 106, so the state prices you in the Westchester region. That range is wider and runs higher at the top than the Mid-Hudson region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible.
+      Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,94 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Harrison in?',
+    a: 'Harrison and Purchase ZIP codes start with 105 or 106, such as 10577 in Purchase. That puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Harrison?',
+    a: 'Two hospitals serving Westchester are Westchester Medical Center at 100 Woods Road in Valhalla and NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville. Medigap works at any hospital that accepts Medicare, while Medicare Advantage depends on the plan’s network.',
+  },
+  {
+    q: 'Where are the senior centers in Harrison?',
+    a: 'The county’s senior directory lists the Harrison Community Center at 216 Halstead Avenue and the West Harrison Senior Citizens at 251 Underhill Avenue. Call ahead to confirm hours and programs.',
+  },
+  {
+    q: 'I live in West Harrison or Purchase. Do you cover me?',
+    a: 'Yes. Both are part of Harrison. I meet by phone or Zoom screen-share, so it does not matter which part of town you live in.',
+  },
+];
+---
+
+<TownPage
+  name="Harrison"
+  slug="harrison"
+  county="westchester"
+  seoTitle="Medicare Help in Harrison, NY | Farnham Senior Health"
+  description="Medicare help in Harrison, NY, including West Harrison and Purchase: Medigap, Part D, Medicare Advantage and Westchester prices. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Harrison, including West Harrison and Purchase."
+  wikiPath="Harrison,_New_York"
+  region="westchester"
+  zipPrefixes="105 and 106 (for example 10577 in Purchase)"
+  mapQuery="Harrison, NY"
+  faqs={faqs}
+  nearby={[{ name: 'White Plains', slug: 'white-plains' }, { name: 'Scarsdale', slug: 'scarsdale' }, { name: 'Rye', slug: 'rye' }, { name: 'Port Chester', slug: 'port-chester' }, { name: 'Mamaroneck', slug: 'mamaroneck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Harrison, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Harrison, including West
+    Harrison and Purchase. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Harrison compare Medicare Supplement, Part D and Medicare Advantage plans. The county lists senior programs on Halstead Avenue and in West Harrison.
+  </Fragment>
+
+  <h2>Harrison, West Harrison and Purchase</h2>
+  <p>
+    Harrison is a town and a village with the same boundaries, according to Wikipedia. Purchase and West Harrison are hamlets in the northern part of it.
+    Wikipedia places Purchase College and Manhattanville University in Purchase. Purchase College lists its address as 735 Anderson Hill Road, Purchase, NY 10577. Manhattanville lists
+    2900 Purchase Street, Purchase, NY 10577.
+  </p>
+  <p>
+    That ZIP code, 10577, starts with 105. Your ZIP code sets your Medigap price range, so it matters more to your coverage than the name of your hamlet.
+  </p>
+
+  <h2>Senior programs in Harrison</h2>
+  <p>
+    Westchester County’s senior directory lists the Harrison Community Center at 216 Halstead Avenue and the Veterans Memorial Building at 210 Halstead Avenue. It also lists the West Harrison
+    Senior Citizens at 251 Underhill Avenue. Hours and programs change, so call before you go.
+  </p>
+  <p>
+    For Medicare questions, the county runs a Medicare Information Line at (914) 813-6100. Its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> describes free information sessions.
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    Two hospitals serving Westchester are Westchester Medical Center at 100 Woods Road in Valhalla and NewYork-Presbyterian Westchester at 55 Palmer Avenue in Bronxville.
+    How you reach them depends on your plan.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    The full comparison is in <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a>. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>How I work with people in Harrison</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Harrison’s ZIP codes start with 105 or 106, such as 10577 in Purchase, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

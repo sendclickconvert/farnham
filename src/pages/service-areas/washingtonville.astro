@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Washingtonville in?',
+    a: 'Washingtonville ZIP code 10992 starts with 109, which puts you in the state’s Westchester region, even though you live in Orange County. The state sets your region by the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Washingtonville?',
+    a: 'I could not confirm a hospital inside the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Who runs senior transportation for Washingtonville residents?',
+    a: 'The Town of Blooming Grove runs a senior bus for residents over 60, including people in the Village of Washingtonville. Rides need 24 hours’ notice, and the number is (845) 496-4411.',
+  },
+  {
+    q: 'Do I need to live in the village for you to help me?',
+    a: 'No. I meet by phone or Zoom screen-share, so I can help wherever you live. The village and the Town of Blooming Grove are separate governments, but Medicare treats you the same either way.',
+  },
+];
+---
+
+<TownPage
+  name="Washingtonville"
+  slug="washingtonville"
+  county="orange"
+  seoTitle="Medicare Help in Washingtonville, NY | Farnham Senior Health"
+  description="Medicare help in Washingtonville, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, the town senior bus and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Washingtonville, in the Town of Blooming Grove."
+  wikiPath="Washingtonville,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10992)"
+  mapQuery="Washingtonville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Blooming Grove', slug: 'blooming-grove' }, { name: 'South Blooming Grove', slug: 'south-blooming-grove' }, { name: 'New Windsor', slug: 'new-windsor' }, { name: 'Chester', slug: 'chester' }, { name: 'Newburgh', slug: 'newburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Washingtonville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Washingtonville.
+    The village has no hospital that I could confirm, and its ZIP code puts you in the Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Washingtonville compare Medicare Supplement, Part D and Medicare Advantage plans. Village Hall and Moffat Library are both in the village, and the Town of Blooming Grove runs the senior bus.
+  </Fragment>
+
+  <h2>A village inside the Town of Blooming Grove</h2>
+  <p>
+    The Village of Washingtonville sits inside the <a href="/service-areas/blooming-grove">Town of Blooming Grove</a>, so two local governments serve you. Village Hall is at 9 Fairlawn Drive,
+    and the ZIP code is 10992. Two places in the village appear in the National Park Service’s National Register of Historic Places database. One is Moffat Library, on West Main Street.
+    The other is Brotherhood Winery, on Brotherhood Plaza.
+  </p>
+
+  <h2>Local places and services</h2>
+  <p>
+    The Moffat Library of Washingtonville is at 6 West Main Street, and its phone is (845) 496-5483. Its website lists home delivery and drive-thru pickup. It also lists the Talking Book and
+    Braille Library. That can matter if reading plan booklets is hard for you.
+  </p>
+  <p>
+    The town runs the senior bus and the Senior/Nutrition Center. The Blooming Grove Senior Bus serves residents over 60, including people in the Village of Washingtonville. Rides need 24 hours’ notice.
+    Call (845) 496-4411, Monday through Friday. Seniors are asked to donate $1.00 each way. The town’s Senior/Nutrition Center is at 49 Station Road in Salisbury Mills. It is open weekdays
+    from 7:00 AM to 3:00 PM and serves lunch to people who reserve ahead.
+  </p>
+
+  <h2>Hospitals near Washingtonville</h2>
+  <p>
+    I could not confirm a hospital inside the village. Two I did confirm are Garnet Health Medical Center, at 707 East Main Street in Middletown, and Montefiore
+    St. Luke’s Cornwall, Newburgh campus, at 70 Dubois Street. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in either city.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York’s <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> program offers free
+    Medicare counseling. The state helpline is 1-800-701-0501. Callers say which county they live in, and the call goes to the local program. I teach no-cost Medicare 101 classes by Zoom.
+    See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Washingtonville</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Washingtonville’s ZIP code, 10992, starts with 109, so you fall in the Westchester price region. Orange County is split between two regions, so a neighbor with a 125 ZIP code may
+      see different prices. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

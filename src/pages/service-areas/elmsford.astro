@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Elmsford in?',
+    a: 'Elmsford ZIP code 10523 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for it.',
+  },
+  {
+    q: 'Is there a hospital in Elmsford?',
+    a: 'I did not find one inside the village. Westchester Medical Center is at 100 Woods Road in Valhalla. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where do Elmsford seniors meet?',
+    a: 'Seniors 55 and older meet on Wednesdays at 12:30 at the Senior/Community Center, 10 North Stone Avenue. The village senior line is 914-920-2266. Check the monthly calendar on the village website before you go.',
+  },
+  {
+    q: 'Is Elmsford part of Greenburgh?',
+    a: 'Yes. The Village of Elmsford sits inside the Town of Greenburgh. Medicare does not treat the two differently. I meet by phone or Zoom, so it does not matter which part of Elmsford you live in.',
+  },
+];
+---
+
+<TownPage
+  name="Elmsford"
+  slug="elmsford"
+  county="westchester"
+  seoTitle="Medicare Help in Elmsford, NY | Farnham Senior Health"
+  description="Local Medicare help for the Village of Elmsford, NY: Medigap, Part D and Medicare Advantage, Westchester prices, the village senior center and counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Elmsford, inside the Town of Greenburgh."
+  wikiPath="Elmsford,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10523)"
+  mapQuery="Elmsford, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Ardsley', slug: 'ardsley' }, { name: 'Tarrytown', slug: 'tarrytown' }, { name: 'White Plains', slug: 'white-plains' }, { name: 'Mount Pleasant', slug: 'mount-pleasant' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Elmsford, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Elmsford. The village runs a
+    senior center on North Stone Avenue. The Westchester Library System lists free Medicare counseling at the Greenburgh Public Library in Elmsford. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Elmsford compare Medicare Supplement, Part D and Medicare Advantage plans. Elmsford has a village senior center and a library that hosts free counseling. Both are
+    worth knowing about.
+  </Fragment>
+
+  <h2>Elmsford, a village inside Greenburgh</h2>
+  <p>
+    Elmsford is an incorporated village in the Town of Greenburgh. Village Hall is at 15 South Stone Avenue, and the ZIP code is 10523. The village website places the village’s
+    establishment in the 1910s. Elmsford Reformed Church and Cemetery is at 30 South Central Avenue. It is on the National Register of Historic Places, with a 1983 date in the National Park
+    Service record. The village has its own Historical Committee. For the wider town, see Medicare help in <a href="/service-areas/greenburgh">Greenburgh</a>.
+  </p>
+
+  <h2>The village senior center</h2>
+  <p>
+    The village runs a senior program at the Senior/Community Center, 10 North Stone Avenue. Seniors 55 and older meet there every Wednesday at 12:30. The program offers fitness
+    classes, educational seminars and social events. The village’s Seniors page lists a new phone number, 914-920-2266, and posts a monthly calendar.
+  </p>
+  <p>
+    The village Recreation Department is at Village Hall. Elmsford residents also qualify for a card at the Ardsley Public Library, in the neighboring
+    <a href="/service-areas/ardsley">Village of Ardsley</a>.
+  </p>
+
+  <h2>Counseling at the Greenburgh Public Library</h2>
+  <p>
+    The Greenburgh Public Library is at 300 Tarrytown Road in Elmsford. The Westchester Library System listed walk-in Senior Benefits counseling there on Wednesdays during fall 2026
+    open enrollment. HIICAP-certified counselors staff those sessions, and they are free. Dates change each year, so call the Medicare Information Line at 914-813-6100 to ask about
+    the next round.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside the village. Westchester Medical Center is at 100 Woods Road in Valhalla. It helps to know how each kind of plan treats a hospital that
+    sits outside your own village.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>How I help in Elmsford</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. The Westchester Library System’s
+    <a href="https://seniors.westchesterlibraries.org/senior-benefits/" rel="nofollow noopener" target="_blank">Senior Benefits counseling page</a> gives the library schedule and
+    helpline. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Elmsford’s ZIP code, 10523, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

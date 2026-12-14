@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Red Hook in?',
+    a: 'Red Hook ZIP code 12571, Tivoli ZIP code 12583 and Annandale-on-Hudson ZIP code 12504 all start with 125. That puts you in the state’s Mid-Hudson region, which comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Red Hook or Tivoli?',
+    a: 'The county’s hospital list shows none in either village. It lists Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan depends on its network.',
+  },
+  {
+    q: 'Where is the Friendship Center in Red Hook?',
+    a: 'The county lists it at the Red Hook Community Center, 59 Fisk Street, with the phone number 845-475-1129. The county shows weekday hours from 10 a.m. to 2 p.m. Call ahead to confirm.',
+  },
+  {
+    q: 'Do you help people in Tivoli, Barrytown and Annandale?',
+    a: 'Yes. They are in the Town of Red Hook, and I meet by phone or Zoom screen-share. Where you live inside the town does not change how I compare plans.',
+  },
+];
+---
+
+<TownPage
+  name="Red Hook"
+  slug="red-hook"
+  county="dutchess"
+  seoTitle="Medicare Help in Red Hook, NY | Farnham Senior Health"
+  description="Medicare help for Red Hook and Tivoli, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, a Friendship Center and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Red Hook and the villages of Red Hook and Tivoli."
+  wikiPath="Red_Hook,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12571, 12583 and 12504)"
+  mapQuery="Red Hook, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'Hyde Park', slug: 'hyde-park' }, { name: 'Kingston', slug: 'kingston' }, { name: 'Saugerties', slug: 'saugerties' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Red Hook and Tivoli, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across the Town of Red Hook.
+    The county runs a Friendship Center at the Red Hook Community Center, and the county lists a hospital next door in Rhinebeck. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Red Hook, Tivoli, Barrytown and Annandale-on-Hudson compare Medicare Supplement, Part D and Medicare Advantage plans. Red Hook has no hospital of its own,
+    so the type of plan you pick affects where you can go.
+  </Fragment>
+
+  <h2>One town, two villages</h2>
+  <p>
+    According to the town’s history page, Red Hook became a separate township on June 2, 1812. Tivoli was incorporated as a village in 1872. The Dutchess County Historical Society says voters approved
+    incorporating the Village of Red Hook on July 17, 1894. Town Hall is at 7340 South Broadway, and Red Hook Village Hall is at 7467 South Broadway. The town’s history page also lists Barrytown as a hamlet, and
+    Bard College’s mailing address is in Annandale-on-Hudson, ZIP code 12504.
+  </p>
+  <p>
+    The town’s trail committee describes a marked route called the V2V trail, which links the two villages. It also lists Poet’s Walk Park, which Scenic Hudson runs, and Tivoli Bays, which the state manages as
+    a wildlife area. The state Department of Environmental Conservation says Tivoli Bays covers 1,722 acres. The Red Hook Public Library is at 7444 South Broadway, and the Tivoli Free Library is at 86 Broadway.
+  </p>
+
+  <h2>Where the hospital is</h2>
+  <p>
+    The county’s hospital list names none in Red Hook or Tivoli. Northern Dutchess Hospital is at 6511 Springbrook Avenue in Rhinebeck. The county also lists two hospitals in
+    Poughkeepsie. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The county’s Red Hook Friendship Center is at 59 Fisk Street, in the Red Hook Community Center. Counseling explains your options. I am a licensed agent, so I can also compare
+    specific plans and prices for your doctors and medications.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Red Hook and Tivoli</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Red Hook ZIP codes 12571, 12583 and 12504 start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

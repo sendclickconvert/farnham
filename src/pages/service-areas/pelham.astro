@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pelham in?',
+    a: 'Pelham and Pelham Manor share ZIP code 10803, which starts with 108. That puts you in the state’s Westchester price region, which covers ZIP codes starting 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Pelham?',
+    a: 'I could not confirm a hospital in Pelham. Montefiore New Rochelle Hospital is at 101 Glover Johnson Place in New Rochelle. Montefiore Mount Vernon Hospital is at 12 North 7th Avenue in Mount Vernon. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Does the town help seniors get to medical appointments?',
+    a: 'The Town of Pelham lists a senior medical van that takes seniors to doctors, dentists, clinics and hospitals. It runs Monday to Wednesday for non-emergency trips, and service areas are limited. Call (914) 864-1155 to ask.',
+  },
+  {
+    q: 'I live in Pelham Manor. Can you still help me?',
+    a: 'Yes. The Town of Pelham includes the Village of Pelham and the Village of Pelham Manor, and both use ZIP code 10803. I meet by phone or Zoom, so your address does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Pelham"
+  slug="pelham"
+  county="westchester"
+  seoTitle="Medicare Help in Pelham, NY | Farnham Senior Health"
+  description="Medicare help for Pelham and Pelham Manor, NY: Medigap, Part D and Medicare Advantage, Westchester prices, town senior programs. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Pelham and the Villages of Pelham and Pelham Manor."
+  wikiPath="Pelham_(town),_New_York"
+  region="westchester"
+  zipPrefixes="108 (for example 10803)"
+  mapQuery="Pelham, NY"
+  faqs={faqs}
+  nearby={[{ name: 'New Rochelle', slug: 'new-rochelle' }, { name: 'Mount Vernon', slug: 'mount-vernon' }, { name: 'Eastchester', slug: 'eastchester' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pelham, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Pelham, including both villages.
+    The town runs its own senior programs and a senior medical van. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pelham and Pelham Manor compare Medicare Supplement, Part D and Medicare Advantage plans. The town runs a senior program at the Daronco Town House and is
+    priced in the Westchester state region.
+  </Fragment>
+
+  <h2>One town, two villages</h2>
+  <p>
+    The Town of Pelham contains the Village of Pelham Manor, incorporated in 1891, and the Village of Pelham, incorporated in 1896. Both use ZIP code 10803. Town Hall is at 34
+    Fifth Avenue, and the Pelham Manor Village Hall is at 4 Penfield Place. Eastchester Volunteer Ambulance Corps staffs the town’s ambulance and EMS fly-car. Defibrillators are
+    kept at Town Hall, the Daronco Town House and the Pelham Public Library.
+  </p>
+
+  <h2>Senior programs at the Daronco Town House</h2>
+  <p>
+    The Daronco Town House, at 20 Fifth Avenue, hosts senior programs for residents 55 and older. The town lists exercise, cards, yoga and summer concerts. The Senior Club
+    meets Mondays from 1 to 4 p.m. for a small monthly fee. The Senior Advocate’s number is (914) 738-5004. The town’s page does not mention Medicare help, so call to ask.
+  </p>
+  <p>
+    The town also lists a senior medical van for non-emergency trips to doctors, dentists, clinics and hospitals. It runs Monday through Wednesday, and service areas are
+    limited. The number is (914) 864-1155.
+  </p>
+
+  <h2>Where the nearest hospitals are</h2>
+  <p>
+    I could not confirm a hospital inside Pelham. I did confirm two hospitals in neighboring cities. Montefiore New Rochelle Hospital is at 101 Glover Johnson Place in New Rochelle.
+    Montefiore Mount Vernon Hospital is at 12 North 7th Avenue in Mount Vernon. Plan type decides how each one works for you.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free workshops and the
+    Medicare Information Line at (914) 813-6100. The Town of Pelham Public Library is at 530 Colonial Avenue. I teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Pelham</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pelham’s ZIP code, 10803, starts with 108, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

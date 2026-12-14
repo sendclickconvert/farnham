@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Highland in?',
+    a: 'Highland ZIP code 12528 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Highland?',
+    a: 'I could not confirm a hospital in Highland. Across the river, Dutchess County lists MidHudson Regional Hospital at 241 North Road and Vassar Brothers Medical Center at 45 Reade Place, both in Poughkeepsie. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Where can I get help with a phone or computer in Highland?',
+    a: 'Highland Public Library, at 14 Elting Place, offers computer, cell phone and application help. Call the library at 845-691-2275 for the current schedule.',
+  },
+  {
+    q: 'Does the Town of Lloyd mean more than the hamlet of Highland?',
+    a: 'Yes. Highland is a hamlet inside the Town of Lloyd, and the town runs the offices on Church Street. I help people across the whole town, by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Highland"
+  slug="highland"
+  county="ulster"
+  seoTitle="Medicare Help in Highland, NY | Farnham Senior Health"
+  description="Medicare help for Highland and the Town of Lloyd, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and hospitals across the river. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for Highland and the Town of Lloyd, at the Ulster end of the Walkway Over the Hudson."
+  wikiPath="Lloyd,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12528)"
+  mapQuery="Highland, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Marlborough', slug: 'marlborough' }, { name: 'Esopus', slug: 'esopus' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Highland, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Highland and the Town of Lloyd. The
+    hospitals I could confirm are across the Hudson in Poughkeepsie, so a plan’s hospital rules matter. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Highland compare Medicare Supplement, Part D and Medicare Advantage plans. You live in Ulster County, but the hospitals I could confirm are in Dutchess
+    County. That makes the plan type an important choice.
+  </Fragment>
+
+  <h2>Highland sits across the river from Poughkeepsie</h2>
+  <p>
+    The Walkway Over the Hudson State Historic Park reaches Highland. It is 6,768 feet long and stands 212 feet above the river. It opened in October 2009. New York State Parks
+    lists the Highland access point at the Welcome Center, 87 Haviland Road. The Poughkeepsie end is at 61 Parker Avenue.
+  </p>
+  <p>
+    I could not confirm a hospital inside Highland. Dutchess County lists MidHudson Regional Hospital at 241 North
+    Road and Vassar Brothers Medical Center at 45 Reade Place. Both are in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, on either side of the river.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and your doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The Town of Lloyd and its parks</h2>
+  <p>
+    Town Hall is at 12 Church Street, open weekdays from 8:00 to 4:00. The Highland Fire District and the town police are at 25 Milton Avenue. The town lists several parks,
+    including Berean Park, Tony Williams Field, Highland Landing Park, Johnson-Iorio Park and Veterans Park. It also lists a Hudson Valley Rail Trail pavilion.
+  </p>
+
+  <h2>Library, schools and senior help</h2>
+  <p>
+    Highland Public Library is at 14 Elting Place. It is open Monday through Saturday and offers computer, cell phone and application help. The Highland Central School District
+    is at 320 Pancake Hollow Road.
+  </p>
+  <p>
+    The Ulster County Community Café list does not include Highland. Call the Office for the Aging at (845) 340-3456 to ask about meals. It also lists rides for
+    people 60 and older, including volunteer drivers to medical visits. Its
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP program</a>
+    gives free Medicare counseling at 1003 Development Court in Kingston. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a>.
+  </p>
+
+  <h2>How I work with people in Highland</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Highland’s ZIP code, 12528, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

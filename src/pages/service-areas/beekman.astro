@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Beekman in?',
+    a: 'Beekman’s ZIP codes, including 12570 in Poughquag and 12533 in Hopewell Junction, start with 125. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Beekman?',
+    a: 'The state’s hospital directory lists none in Beekman. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check each hospital and doctor by name in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Where do I get free Medicare counseling near Beekman?',
+    a: 'The Dutchess County Office for the Aging runs HIICAP, and the hotline is 845-486-2566. The county lists a Friendship Center at 890 Route 82 in Hopewell Junction.',
+  },
+  {
+    q: 'Does the town run senior programs?',
+    a: 'Beekman Recreation & Parks lists a Senior Center program on its sign-up site but gives no details there. Call the Recreation office at 845-227-5783 to ask what is offered.',
+  },
+];
+---
+
+<TownPage
+  name="Beekman"
+  slug="beekman"
+  county="dutchess"
+  seoTitle="Medicare Help in Beekman, NY | Farnham Senior Health"
+  description="Local Medicare help for Beekman, NY, including Poughquag: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Beekman, including Poughquag."
+  wikiPath="Beekman,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12570 and 12533)"
+  mapQuery="Beekman, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Union Vale', slug: 'union-vale' }, { name: 'Pawling', slug: 'pawling' }, { name: 'East Fishkill', slug: 'east-fishkill' }, { name: 'LaGrange', slug: 'lagrange' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Beekman, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Beekman, including Poughquag. The
+    town has no hospital of its own, so I start with the hospitals and doctors you want to keep. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Beekman compare Medicare Supplement, Part D and Medicare Advantage plans. Beekman addresses use two ZIP codes, 12570 and 12533, and both are in the same state price region.
+  </Fragment>
+
+  <h2>Medicare in Beekman</h2>
+  <p>
+    Beekman Town Hall is at 4 Main Street in Poughquag, ZIP code 12570. It is open Monday through Thursday, 8:00 a.m. to 4:45 p.m., and closed Fridays. The town historian’s page says Beekman
+    was once farm country, with more than 50 farms on the 1940 tax roll. The last working dairy farm was Green Haven Farm on Route 216. Some of the town’s public places have Hopewell Junction
+    addresses, ZIP code 12533, so check the ZIP code before you compare plans.
+  </p>
+
+  <h2>Library, parks and the recreation office</h2>
+  <p>
+    Beekman Library is at 11 Town Center Boulevard in Hopewell Junction. It is open Monday through Saturday, and until 7 p.m. Tuesday through Thursday. The town’s parks include
+    Doherty Park at 839 Beekman Road, Recreation Park on Recreation Center Road and Town Center Park at 71 Town Center Boulevard. The Recreation office is in the Gatehouse at Recreation Park,
+    29 Recreation Center Road, and its number is 845-227-5783. The Beekman Fire District headquarters is at 316 Beekman Poughquag Road.
+  </p>
+
+  <h2>Hospitals when you live in Beekman</h2>
+  <p>
+    The New York State Department of Health directory lists no hospital in Beekman. It lists Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie and the Mid-Hudson Valley Division
+    of Westchester Medical Center at 241 North Road in Poughkeepsie. It also lists Putnam Hospital at 670 Stoneleigh Avenue in Carmel.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program. The HIICAP
+    hotline is 845-486-2566. The county lists Friendship Centers at the East Fishkill Community Center, 890 Route 82 in Hopewell Junction, and at the Town Hall Annex in Pawling.
+    Beekman’s town website also links to the county’s public transit page.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Beekman</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in
+    a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Beekman’s ZIP codes, 12570 and 12533, start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

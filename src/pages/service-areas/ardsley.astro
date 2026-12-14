@@ -1,0 +1,104 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Ardsley in?',
+    a: 'Ardsley ZIP code 10502 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for it.',
+  },
+  {
+    q: 'Is there a hospital in Ardsley?',
+    a: 'I did not find one inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in neighboring Dobbs Ferry. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'What does the village offer seniors?',
+    a: 'Senior meetings are held weekly at the Ardsley Community Center, 18 Center Street. The village also provides rides to shopping areas within six miles of Village Hall. Call the Village Clerk at 914-693-1550 about transportation coupons.',
+  },
+  {
+    q: 'Does it matter that Ardsley is a village inside the Town of Greenburgh?',
+    a: 'Not for Medicare. Your plans depend on your ZIP code and the plans sold there, not on which local government you live under. I meet by phone or Zoom screen-share, so it does not matter where in the village you live.',
+  },
+];
+---
+
+<TownPage
+  name="Ardsley"
+  slug="ardsley"
+  county="westchester"
+  seoTitle="Medicare Help in Ardsley, NY | Farnham Senior Health"
+  description="Local Medicare help for the Village of Ardsley, NY: Medigap, Part D and Medicare Advantage, Westchester prices, village senior programs and counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Ardsley, inside the Town of Greenburgh."
+  wikiPath="Ardsley,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10502)"
+  mapQuery="Ardsley, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Dobbs Ferry', slug: 'dobbs-ferry' }, { name: 'Elmsford', slug: 'elmsford' }, { name: 'Hastings-on-Hudson', slug: 'hastings-on-hudson' }, { name: 'Irvington', slug: 'irvington' }, { name: 'Greenburgh', slug: 'greenburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Ardsley, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Ardsley. The village runs
+    weekly senior meetings at its Community Center. The hospital campus I confirmed is in neighboring Dobbs Ferry. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Ardsley compare Medicare Supplement, Part D and Medicare Advantage plans. Ardsley is a small village, about 1.3 square miles, and its senior services come from
+    the village itself.
+  </Fragment>
+
+  <h2>Ardsley, a village inside Greenburgh</h2>
+  <p>
+    Ardsley is an incorporated village in the Town of Greenburgh. Village Hall is at 507 Ashford Avenue, and the ZIP code is 10502. The village was incorporated in 1896. It was
+    first called Ashford. The name changed to Ardsley in 1883, because New York already had an Ashford post office. A fire in 1914 destroyed the village center. The village’s own
+    welcome booklet says the Thruway, built in the late 1950s, cut the village in two. For the wider town, see Medicare help in
+    <a href="/service-areas/greenburgh">Greenburgh</a>.
+  </p>
+
+  <h2>What the village runs for seniors</h2>
+  <p>
+    The Ardsley Community Center, at 18 Center Street, hosts senior citizen programs and village events. Senior meetings are held there weekly. The village also schedules trips and
+    theater outings from time to time. The Recreation Department takes questions at 914-693-8012.
+  </p>
+  <p>
+    The village provides transportation for seniors to shopping areas within six miles of Village Hall. Ask the Village Clerk at 914-693-1550 for transportation coupons. The county
+    senior club directory also lists a Multi Purpose Center at Anthony F. Veteran Park, on Olympic Lane. Call before you go, because listings change.
+  </p>
+
+  <h2>The library and the historical society</h2>
+  <p>
+    The Ardsley Public Library is at 9 American Legion Drive. It was established in 1923 and belongs to the Westchester Library System. The Ardsley Historical Society is based on the library’s
+    second floor. Residents of Ardsley and of the Village of <a href="/service-areas/elmsford">Elmsford</a> qualify for an Ardsley library card.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in Dobbs Ferry, and its site lists emergency services there. It
+    helps to know how each kind of plan treats a hospital like this one.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at 914-813-6100. The department’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> also lists its free Medicare Basics
+    sessions. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Ardsley</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Ardsley’s ZIP code, 10502, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

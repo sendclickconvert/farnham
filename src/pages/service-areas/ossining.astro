@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Ossining in?',
+    a: 'Ossining ZIP code 10562 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Ossining?',
+    a: 'I could not confirm a hospital in Ossining from an official source. Phelps Hospital, at 701 North Broadway in Sleepy Hollow, is one Westchester hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Where is the Ossining Senior Center?',
+    a: 'Westchester County lists the Ossining Senior Center and the Golden Age Club at the Joseph J. Caputo Community Center, 95 Broadway. The phone number is (914) 762-1350.',
+  },
+  {
+    q: 'Can you help if I live in the village or in the town outside it?',
+    a: 'Yes. The village and the town are separate governments, but Medicare treats every address the same. I meet by phone or Zoom, so I can help wherever you live.',
+  },
+];
+---
+
+<TownPage
+  name="Ossining"
+  slug="ossining"
+  county="westchester"
+  seoTitle="Medicare Help in Ossining, NY | Farnham Senior Health"
+  description="Medicare help for Ossining, NY: Medigap, Part D and Medicare Advantage, Westchester prices, the Caputo Center senior program and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Ossining."
+  wikiPath="Ossining,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10562)"
+  mapQuery="Ossining, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Croton-on-Hudson', slug: 'croton-on-hudson' }, { name: 'Sleepy Hollow', slug: 'sleepy-hollow' }, { name: 'Mount Pleasant', slug: 'mount-pleasant' }, { name: 'New Castle', slug: 'new-castle' }, { name: 'Cortlandt', slug: 'cortlandt' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Ossining, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Ossining. The county
+    lists the Ossining Senior Center at the Caputo Community Center on Broadway. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Ossining compare Medicare Supplement, Part D and Medicare Advantage plans. Ossining ZIP code 10562 is in the state’s Westchester price region.
+  </Fragment>
+
+  <h2>The Caputo Center on Broadway</h2>
+  <p>
+    Westchester County lists both the Ossining Senior Center and the Golden Age Club at the Joseph J. Caputo Community Center, 95 Broadway, phone (914) 762-1350. New York State says
+    the Double Arch of the Old Croton Aqueduct is across from that building. The same state page points to the nearby Sing Sing Kill Greenway, an ADA-accessible path. The
+    aqueduct trail was named a National Historic Landmark in 1992 and is free to use.
+  </p>
+
+  <h2>Library, museum and the rest of the village</h2>
+  <p>
+    Ossining Public Library is at 53 Croton Avenue, phone (914) 941-2416. The Sing Sing Prison Museum has its office at 30 State Street. It says it plans to open a visitor center
+    in the historic Olive Opera House in 2027. The Town of Ossining includes the Village of Ossining, and the town is bounded on the north by the Croton River.
+  </p>
+
+  <h2>The hospital question</h2>
+  <p>
+    I could not confirm a hospital in Ossining from an official source, so I will not guess. Phelps Hospital, at 701 North Broadway in Sleepy Hollow, is one Westchester
+    hospital I verified. Here is how each plan type treats any hospital you use.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. The Westchester Library System lists walk-in help from
+    <a href="https://seniors.westchesterlibraries.org/senior-benefits/" rel="nofollow noopener" target="_blank">HIICAP-certified counselors</a>
+    at several libraries. Its list included the John C. Hart Memorial Library at 1130 East Main Street in Shrub Oak, and no site in Ossining. Check the page for current dates and places.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Ossining</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Ossining’s ZIP code, 10562, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Bronxville in?',
+    a: 'Bronxville ZIP code 10708 starts with 107, which puts you in the state’s Westchester region. That region covers ZIP codes starting with 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Bronxville?',
+    a: 'Yes. NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville. With a Medigap plan you can use any hospital that accepts Medicare, including this one. With a Medicare Advantage plan, check that hospital and your doctors by name in the plan’s network.',
+  },
+  {
+    q: 'Did Lawrence Hospital change its name?',
+    a: 'Yes. NewYork-Presbyterian Lawrence Hospital announced the new name NewYork-Presbyterian Westchester on September 6, 2022. It is the hospital at 55 Palmer Avenue. Check which name your plan’s network list uses.',
+  },
+  {
+    q: 'Where do Bronxville seniors meet?',
+    a: 'Bronxville Senior Citizens meet Tuesdays and Thursdays at the Reformed Church of Bronxville, 180 Pondfield Road. The village also lists Gramatan Village, a nonprofit at 85 Pondfield Road that supports aging at home.',
+  },
+];
+---
+
+<TownPage
+  name="Bronxville"
+  slug="bronxville"
+  county="westchester"
+  seoTitle="Medicare Help in Bronxville, NY | Farnham Senior Health"
+  description="Medicare help for Bronxville, NY: Medigap, Part D and Medicare Advantage, Westchester prices and NewYork-Presbyterian Westchester. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Bronxville."
+  wikiPath="Bronxville,_New_York"
+  region="westchester"
+  zipPrefixes="107 (for example 10708)"
+  mapQuery="Bronxville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Eastchester', slug: 'eastchester' }, { name: 'Tuckahoe', slug: 'tuckahoe' }, { name: 'Scarsdale', slug: 'scarsdale' }, { name: 'Yonkers', slug: 'yonkers' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Bronxville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Bronxville. The village has a
+    hospital on Palmer Avenue and its own seniors group. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Bronxville compare Medicare Supplement, Part D and Medicare Advantage plans. The village has a hospital inside it, so how each plan treats that hospital is the first thing to check.
+  </Fragment>
+
+  <h2>The hospital on Palmer Avenue</h2>
+  <p>
+    NewYork-Presbyterian Westchester is at 55 Palmer Avenue, with its main entrance on Pondfield Road West. It was named NewYork-Presbyterian Lawrence Hospital until 2022.
+    The hospital lists Emergency Medicine among its services. Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name, under both the old and new hospital names.</li>
+  </ul>
+  <p>
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> has the full comparison. If you take regular medications, see <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>A village inside the Town of Eastchester</h2>
+  <p>
+    Village Hall is at 200 Pondfield Road, ZIP code 10708. Bronxville is in the Town of Eastchester, and village seniors can use the town’s Senior Programs and Services.
+    The village also lists The Center at Lake Isle, at 660 White Plains Road in Eastchester. It serves lunch daily and offers transportation to residents of Eastchester, Tuckahoe and Bronxville.
+    My page on <a href="/service-areas/eastchester">Eastchester</a> covers the town side.
+  </p>
+
+  <h2>Seniors groups in the village</h2>
+  <p>
+    Bronxville Senior Citizens meet Tuesdays and Thursdays at the Reformed Church of Bronxville, 180 Pondfield Road. Members do bridge, art classes, mahjong, exercise and line dancing.
+    Gramatan Village, at 85 Pondfield Road, is a nonprofit that supports people who want to age in their own homes and neighborhood. The village’s seniors page does not mention Medicare help.
+  </p>
+
+  <h2>Library and local history</h2>
+  <p>
+    The Bronxville Public Library is at 201 Pondfield Road. The Bronxville History Center is in its lower level, open to researchers by appointment with the Village Historian.
+    The Bronxville Historical Conservancy was founded in 1998. The Lawrence Park Historic District, which the National Park Service lists in its National Register records, is inside the village.
+  </p>
+
+  <h2>Free county help, and how I work with you</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services teaches a free
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare Basics 101 workshop</a>
+    at the County Office Building in Mount Vernon. Its Medicare Information Line is (914) 813-6100.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>, or read
+    <a href="/does-your-coverage-still-make-sense">does your coverage still make sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Bronxville’s ZIP code, 10708, starts with 107, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

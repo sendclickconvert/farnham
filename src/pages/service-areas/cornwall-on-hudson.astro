@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Cornwall-on-Hudson in?',
+    a: 'The village’s ZIP code is 12520, which starts with 125. That puts you in the state’s Mid-Hudson region, the same region as Newburgh and Kingston. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Where is the hospital for Cornwall-on-Hudson?',
+    a: 'Montefiore St. Luke’s Cornwall has a Cornwall campus at 19 Laurel Avenue and a Newburgh campus at 70 Dubois Street. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the hospital and your doctors by name in the network.',
+  },
+  {
+    q: 'Does the village have a senior program?',
+    a: 'The village police run the Safe Seniors Program for village residents who are 75 or older and live alone. The Town of Cornwall runs the Munger Cottage Senior Center at 40 Munger Drive. For plan questions, you can call me or ask about HIICAP counseling at Munger Cottage.',
+  },
+  {
+    q: 'I live in the village. Do I use the village or the town for Medicare?',
+    a: 'Medicare does not care which local government you live in. Your ZIP code decides your Medigap price region, and the plans you can buy depend on where you live. I meet by phone or Zoom, so I can help from anywhere.',
+  },
+];
+---
+
+<TownPage
+  name="Cornwall-on-Hudson"
+  slug="cornwall-on-hudson"
+  county="orange"
+  seoTitle="Medicare Help in Cornwall-on-Hudson, NY | Farnham"
+  description="Medicare help for Cornwall-on-Hudson, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, local hospitals and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Cornwall-on-Hudson, in the Town of Cornwall."
+  wikiPath="Cornwall-on-Hudson,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12520)"
+  mapQuery="Cornwall-on-Hudson, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Cornwall', slug: 'cornwall' }, { name: 'New Windsor', slug: 'new-windsor' }, { name: 'Newburgh', slug: 'newburgh' }, { name: 'Highland Falls', slug: 'highland-falls' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Cornwall-on-Hudson, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the village. Cornwall-on-Hudson
+    sits inside the Town of Cornwall, and the county senior dining site is at Munger Cottage. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Cornwall-on-Hudson compare Medicare Supplement, Part D and Medicare Advantage plans. The village has its own hall, riverfront park and police
+    program for seniors. Its ZIP code puts it in the Mid-Hudson price region.
+  </Fragment>
+
+  <h2>The village on the Hudson</h2>
+  <p>
+    Village Hall is at 325 Hudson Street, ZIP code 12520. The village history page says residents voted to incorporate in December 1884. Donahue Memorial Park, at 99 Shore Road,
+    sits on the Hudson River where Cornwall Landing once stood. It has a gazebo, a pavilion and a boat launch. The village bandstand dates to 1885 and still hosts summer
+    concerts. Cherry Croft, at 258 Mountain Road, was the home of the author Amelia Barr. The village lists it on the National Register of Historic Places. The village is part of
+    the Town of Cornwall. See my <a href="/service-areas/cornwall">Cornwall page</a> for the town as a whole.
+  </p>
+
+  <h2>Senior programs close to home</h2>
+  <p>
+    The Cornwall-on-Hudson Police Department runs the Safe Seniors Program for village residents who are 75 or older and live alone. Officers visit each month and offer
+    referrals to other services. Applications are available at the Police Department or Village Hall.
+  </p>
+  <p>
+    The Town of Cornwall runs the Munger Cottage Senior Center at 40 Munger Drive for people age 60 and older. The Orange County Office for the Aging serves a noon meal there on
+    Monday, Thursday and Friday. The town’s page says Medicare counseling is offered there by appointment. Cornwall Public Library is at 395 Hudson Street and has a homebound
+    delivery service.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    Montefiore St. Luke’s Cornwall lists a Cornwall campus at 19 Laurel Avenue and a Newburgh campus at 70 Dubois Street. The hospital’s directions page ties the Emergency
+    Department to the Newburgh campus. Each plan type treats a hospital differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The county lists its HIICAP line as 845-862-5315. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Cornwall-on-Hudson</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The village’s ZIP code, 12520, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

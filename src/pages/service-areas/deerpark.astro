@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Deerpark in?',
+    a: 'Deerpark ZIP codes such as 12746 in Huguenot, 12729 in Cuddebackville and 12780 in Sparrowbush start with 127. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your own ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Deerpark?',
+    a: 'The state’s list of Orange County hospitals shows none in Deerpark. Port Jervis Community Hospital is at 160 East Main Street in the City of Port Jervis. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check it by name.',
+  },
+  {
+    q: 'Does Deerpark have a senior center?',
+    a: 'Yes. The Deerpark Town Senior Center is at 410 Route 209 in Huguenot. Call Town Hall at (845) 856-2210 to ask what is offered there.',
+  },
+  {
+    q: 'I live in Cuddebackville, Rio or Westbrookville. Can you still help?',
+    a: 'Yes. All seven hamlets are in the Town of Deerpark, and Your Medicare benefits are the same in both. I meet by phone or Zoom, so where you live in the town does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Deerpark"
+  slug="deerpark"
+  county="orange"
+  seoTitle="Medicare Help in Deerpark, NY | Farnham Senior Health"
+  description="Local Medicare help for Deerpark, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, Port Jervis hospital access and free county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Deerpark, including Huguenot and Cuddebackville."
+  wikiPath="Deerpark,_New_York"
+  region="midHudson"
+  zipPrefixes="127 (for example 12746, 12729, 12780)"
+  mapQuery="Deerpark, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Mount Hope', slug: 'mount-hope' }, { name: 'Greenville', slug: 'greenville' }, { name: 'Minisink', slug: 'minisink' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Deerpark, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people across the Town of Deerpark, from Huguenot to Cuddebackville. The town has its own senior center. The hospital I have confirmed for this area is in neighboring Port Jervis. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Deerpark compare Medicare Supplement, Part D and Medicare Advantage plans. The town sits in the southwestern corner of Orange County and is priced in the
+    Mid-Hudson region.
+  </Fragment>
+
+  <h2>Seven hamlets, one town</h2>
+  <p>
+    The town’s own website calls Deerpark the second largest township in Orange County. It is made up of seven hamlets: Cahoonzie, Cuddebackville, Godeffroy, Huguenot, Rio,
+    Sparrowbush and Westbrookville. Town Hall is at 420 Route 209 in Huguenot, and the town runs its own police department. The town lists three fire departments. Cuddebackville has one on Route 211. Huguenot has a fire district on Route 209. Sparrowbush has one on Main Street.
+  </p>
+
+  <h2>The canal and the old schoolhouse</h2>
+  <p>
+    The Delaware and Hudson Canal ran through the town from 1828 to 1898. Orange County now runs the D&H Canal Park at 58 Hoag Road in Cuddebackville. The county calls it a National Historic Landmark. It holds a one-mile section of the canal, trails and the Neversink Valley Museum. The town also restored an 1863 brick schoolhouse on Grange Road for
+    community use. The Museum Committee meets there. New York has marked Route 97 and the Hawk’s Nest as a scenic byway along the Delaware River.
+  </p>
+
+  <h2>Where Deerpark residents get hospital care</h2>
+  <p>
+    The state’s list of Orange County hospitals shows none in Deerpark. Port Jervis Community Hospital, a member of
+    WMCHealth, is at 160 East Main Street in neighboring Port Jervis. How each plan treats it matters.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, wherever it is.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Port Jervis also runs a Dial-a-Bus that is open to the public. It covers the city and three miles into Deerpark, and seniors pay 50 cents. The number is 845-856-7999. Read
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see <a href="/services/prescription-drug-plans">Part D drug plans</a> if you
+    take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Deerpark Town Senior Center is at 410 Route 209 in Huguenot. The town opened it as a cooling station on hot days, and the Zoning Board meets there. The Orange County Office
+    for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program, at (845) 862-5315. For home-delivered meals, call NY Connects at 845-615-3710 for a referral.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Deerpark</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to drive to Port Jervis or Middletown. I start with your doctors, your hospital and your medications. Then I compare what each
+    option would cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">See when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Deerpark ZIP codes, such as 12746 in Huguenot, start with 127. That puts you in the Mid-Hudson price region, like Kingston and Newburgh. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state
+      lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

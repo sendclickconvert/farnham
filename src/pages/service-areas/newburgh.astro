@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Newburgh in?',
+    a: 'Newburgh ZIP codes start with 125, which puts you in the state’s Mid-Hudson region. That is the same region as Kingston and Poughkeepsie, even though Newburgh is in Orange County. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Can I use the Newburgh hospital with Medicare?',
+    a: 'Montefiore St. Luke’s Cornwall has a campus at 70 Dubois Street in Newburgh. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether that hospital and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Is there free Medicare counseling in Orange County?',
+    a: 'Yes. The Orange County Office for the Aging in Goshen runs HIICAP, New York’s free Medicare counseling program. I am a licensed agent, so I can also compare specific plans and prices for you by phone or Zoom.',
+  },
+  {
+    q: 'Do you help people in the Town of Newburgh as well as the city?',
+    a: 'Yes. The city and the town are separate governments, but your Medicare benefits are the same in both. I work with people in both by phone or Zoom, and your price region comes from your ZIP code.',
+  },
+];
+---
+
+<TownPage
+  name="Newburgh"
+  slug="newburgh"
+  county="orange"
+  seoTitle="Medicare Help in Newburgh, NY | Farnham Senior Health"
+  description="Local Medicare help for Newburgh, NY: Medigap, Part D and Medicare Advantage, the Newburgh hospital campus, Mid-Hudson prices and free county counseling."
+  subtitle="Plain-English Medicare guidance for the City and Town of Newburgh."
+  wikiPath="Newburgh,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12550)"
+  mapQuery="Newburgh, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Middletown', slug: 'middletown' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Newburgh, from a local agent.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City and Town of
+    Newburgh, by phone or Zoom. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Newburgh compare Medicare Supplement, Part D and Medicare Advantage plans. Newburgh is in Orange County but sits in the same state price region as
+    Ulster and Dutchess, and the town and the city have different age profiles. Here is what that means for you.
+  </Fragment>
+
+  <h2>Medicare in Newburgh</h2>
+  <p>
+    The City of Newburgh sits on the Hudson River, and the waterfront drove its early growth. Washington’s Headquarters State Historic Site, at 84 Liberty Street,
+    opened in 1850 as the first publicly owned historic site in the country. City Hall is at 83 Broadway.
+  </p>
+  <p>
+    The Town of Newburgh is a separate government next to the city. The Census Bureau’s 2020 to 2024 American Community Survey estimates put the city at about
+    28,500 people, and about 14 percent of them are 65 or older. The town has about 31,900 people, and about 18 percent are 65 or older. More older residents in the town
+    means more neighbors facing the same Medicare choices.
+  </p>
+
+  <h2>Hospital care in Newburgh</h2>
+  <p>
+    Montefiore St. Luke’s Cornwall has a Newburgh campus at 70 Dubois Street. The hospital says it partnered with the Montefiore Health System in January 2016. Here is how
+    your plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check this hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Not sure which route fits? Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a>, then look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Orange County Office for the Aging, at 40 Matthews Street in Goshen, runs the county’s
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a> counseling.
+    That is New York’s free Medicare counseling program. In the Town of Newburgh, a volunteer program called Friends of Seniors gives rides and visits. The town runs it with
+    the county Office for the Aging and Jewish Family Service of Orange County.
+  </p>
+  <p>
+    You can learn on your own schedule, too. Newburgh Free Library’s main branch is at 124 Grand Street, and SUNY Orange has a Newburgh campus at 1 Washington Center. I teach
+    no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Newburgh</h2>
+  <p>
+    I meet by phone or Zoom, so you do not need to cross the river or drive to an office. We start with your doctors, your hospital and your medications. Then I compare the
+    cost of each option in a light year and in a heavy-care year. If you are about to turn 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>.
+    If you already have a plan, <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Newburgh ZIP codes start with 125, so the state prices you in the Mid-Hudson region, not in a separate Orange County region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

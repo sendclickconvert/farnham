@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Greenwood Lake in?',
+    a: 'The village’s ZIP code is 10925, which starts with 109. That puts you in the state’s Westchester region, not the Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Greenwood Lake?',
+    a: 'I did not find a hospital listed in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. A Medigap plan works with any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Where is the Greenwood Lake Senior Center?',
+    a: 'It is at 132 Windermere Avenue. The Orange County Office for the Aging serves a lunch there on Wednesday and Friday. Call the center at 845-477-8482 for program dates and times.',
+  },
+  {
+    q: 'The lake is half in New Jersey. Does that change my Medicare?',
+    a: 'Medicare follows where you live, and your New York ZIP code sets your Medigap price region. A Medigap plan works with any provider that accepts Medicare, including one in New Jersey. A Medicare Advantage plan has a network, so check each provider by name.',
+  },
+];
+---
+
+<TownPage
+  name="Greenwood Lake"
+  slug="greenwood-lake"
+  county="orange"
+  seoTitle="Medicare Help in Greenwood Lake, NY | Farnham Senior Health"
+  description="Medicare help for Greenwood Lake, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, senior center and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Greenwood Lake, in the Town of Warwick."
+  wikiPath="Greenwood_Lake,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10925)"
+  mapQuery="Greenwood Lake, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Warwick', slug: 'warwick' }, { name: 'Florida', slug: 'florida' }, { name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Monroe', slug: 'monroe' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Greenwood Lake, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the village. Greenwood Lake has its
+    own senior center on Windermere Avenue, and its ZIP code is priced in the Westchester region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Greenwood Lake compare Medicare Supplement, Part D and Medicare Advantage plans. The village is in the Town of Warwick. Its 109 ZIP code
+    sets a different Medigap price region than Kingston or Newburgh.
+  </Fragment>
+
+  <h2>The village at the lake</h2>
+  <p>
+    Greenwood Lake is Orange County’s largest lake. The village describes it as nine miles long, with half of it in New York and half in New Jersey. Village Hall is at 18 Church
+    Street, and the library is at 79 Waterstone Road. The Thomas P. Morahan Waterfront Park beach sits at the foot of Windermere Avenue. The village sells a senior season pass for
+    ages 60 and up. Beach passes are limited to Town of Warwick residents, guests of local lodging and Greenwood Lake school district staff.
+    For the town as a whole, see my <a href="/service-areas/warwick">Warwick page</a>.
+  </p>
+
+  <h2>The senior center and the library</h2>
+  <p>
+    The Greenwood Lake Senior Center is at 132 Windermere Avenue. The village lists it as open Tuesday through Friday, 10:30 a.m. to 2:30 p.m. It offers yoga, Zumba and blood
+    pressure checks presented by the Office for the Aging. The county serves a noon meal there on Wednesday and Friday. Reservations are required 24 hours ahead, at 845-477-8482.
+    Transit Orange Dial-A-Bus rides to and from the center are available, so call the center to ask.
+  </p>
+  <p>
+    The Greenwood Lake Public Library lists a Digital Navigator service and notary services. The village says the library holds a monthly help session for phones, computers and
+    tablets. That is useful when you need to open an online Medicare account.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital listed in the village. Garnet Health Medical Center is at 707 East Main Street in Middletown. Because the lake runs along the state line, you may
+    also see providers in New Jersey. Each plan type treats this differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in either state.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether each hospital and doctor is in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The county lists its HIICAP line as 845-862-5315. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Greenwood Lake</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a
+    light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The village’s ZIP code, 10925, starts with 109, so you fall in the state’s Westchester price region. That is different from Newburgh and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

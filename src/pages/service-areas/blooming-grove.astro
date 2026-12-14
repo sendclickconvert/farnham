@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Blooming Grove in?',
+    a: 'It depends on your ZIP code. Blooming Grove 10914 and Washingtonville 10992 start with 109, the state’s Westchester region. Salisbury Mills 12577 starts with 125, the Mid-Hudson region.',
+  },
+  {
+    q: 'Is there a hospital in Blooming Grove?',
+    a: 'I could not confirm a hospital in the town. Montefiore St. Luke’s Cornwall Hospital has its Newburgh campus at 70 Dubois Street, Newburgh. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Does the town have a senior bus?',
+    a: 'Yes. The town’s Senior Bus is open to Blooming Grove seniors and serves doctor appointments on some weekdays. Call 845-496-4411 between 9 a.m. and 1 p.m., Monday through Friday, to reserve.',
+  },
+  {
+    q: 'Do I have to travel to meet with you?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can review plans from home.',
+  },
+];
+---
+
+<TownPage
+  name="Blooming Grove"
+  slug="blooming-grove"
+  county="orange"
+  seoTitle="Medicare Help in Blooming Grove, NY | Farnham Senior Health"
+  description="Local Medicare help for Blooming Grove, Washingtonville and Salisbury Mills, NY: Medigap, Part D and Medicare Advantage, town senior bus and nutrition center."
+  subtitle="Plain-English Medicare guidance for the Town of Blooming Grove, including Washingtonville and Salisbury Mills."
+  wikiPath="Blooming_Grove,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10914 and 10992). Salisbury Mills 12577 starts with 125."
+  mapQuery="Blooming Grove, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Cornwall', slug: 'cornwall' }, { name: 'New Windsor', slug: 'new-windsor' }, { name: 'Monroe', slug: 'monroe' }, { name: 'Chester', slug: 'chester' }, { name: 'Montgomery', slug: 'montgomery' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Blooming Grove, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Blooming Grove, including
+    Washingtonville and Salisbury Mills. Your ZIP code decides your Medigap price region, so I start there. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Blooming Grove compare Medicare Supplement, Part D and Medicare Advantage plans. The town has its own senior bus and nutrition center, and its ZIP codes fall in two
+    different Medigap price regions.
+  </Fragment>
+
+  <h2>Three ZIP codes, two price regions</h2>
+  <p>
+    Town Hall is at 6 Horton Road, Blooming Grove, NY 10914, and its phone is (845) 496-5223. Moffat Library is at 6 West Main Street, Washingtonville, NY 10992. The senior and nutrition
+    center is at 49 Station Road, Salisbury Mills, NY 12577. New York sets Medigap price regions by the first three digits of your ZIP code. The first two ZIP codes start with 109. The
+    third starts with 125. Where you live inside the town can change the range the state lists for you.
+  </p>
+
+  <h2>Getting hospital care</h2>
+  <p>
+    I could not confirm a hospital inside the town. Montefiore St. Luke’s Cornwall Hospital lists its Newburgh campus at 70 Dubois Street in Newburgh, and its Cornwall campus at 19
+    Laurel Avenue in Cornwall. The town’s Senior Bus page lists doctor trips to Newburgh, Montefiore, Cornwall, Crystal Run and Middletown. Here is how each plan type treats your choice.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The Senior Bus and the nutrition center</h2>
+  <p>
+    The town’s Senior Bus is open to Blooming Grove seniors. The town suggests a $1.00 donation each way for riders 60 and older. Call 845-496-4411, Monday through Friday from 9 a.m. to
+    1 p.m., and give 24 hours’ notice. On Wednesdays the bus goes to Monroe, Harriman and Woodbury Commons. On Thursdays it goes to doctor appointments, to shopping in Vails Gate and
+    Newburgh, and to the senior center and Moffat Library. The page also lists Friday trips to Middletown from June 2026.
+  </p>
+  <p>
+    The Senior/Nutrition Center serves a congregate lunch at noon on Tuesday, Thursday and Friday for people 60 and older. Call to reserve. The town suggests a $3.50 voluntary
+    contribution per meal. The center’s phone is (845) 496-4411.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York offers free Medicare counseling through
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Call the helpline at
+    1-800-701-0501 and say Orange County when asked. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Blooming Grove</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and in a heavy-care year. If you
+    are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Blooming Grove’s main ZIP codes, 10914 and 10992, start with 109, so the table below shows the state’s Westchester price region. If you live in Salisbury Mills, your ZIP code,
+      12577, starts with 125 and falls in the Mid-Hudson region instead. Tell me your ZIP code and I will use the right range. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible.
+    </p>
+  </Fragment>
+</TownPage>

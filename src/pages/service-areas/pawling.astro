@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pawling in?',
+    a: 'Pawling ZIP code 12564 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Pawling?',
+    a: 'The state’s hospital directory lists none in Pawling. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check each hospital and doctor by name in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Does Pawling have a county senior center?',
+    a: 'Yes. The Dutchess County Office for the Aging lists a Pawling Friendship Center at the Town Hall Annex, 154 Charles Colman Boulevard. The phone number is 845-855-9308.',
+  },
+  {
+    q: 'Do you serve the village and the hamlets in the town?',
+    a: 'Yes. Medicare treats the Village of Pawling and the rest of the Town of Pawling the same way. I meet by phone or Zoom screen-share, so where you live in town does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Pawling"
+  slug="pawling"
+  county="dutchess"
+  seoTitle="Medicare Help in Pawling, NY | Farnham Senior Health"
+  description="Local Medicare help for Pawling, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the Friendship Center and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Pawling."
+  wikiPath="Pawling_(town),_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12564)"
+  mapQuery="Pawling, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Dover', slug: 'dover' }, { name: 'Beekman', slug: 'beekman' }, { name: 'East Fishkill', slug: 'east-fishkill' }, { name: 'Amenia', slug: 'amenia' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pawling, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Pawling. The
+    county runs a Friendship Center at the Town Hall Annex. The first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pawling compare Medicare Supplement, Part D and Medicare Advantage plans. The state lists no hospital in Pawling, so how a plan treats hospitals is a
+    real question here.
+  </Fragment>
+
+  <h2>Medicare in Pawling</h2>
+  <p>
+    Pawling Town Hall is at 160 Charles Colman Boulevard, ZIP code 12564. It is open Monday through Friday, 8:30 a.m. to 4:00 p.m. The Town of Pawling’s own website lists the Great Swamp,
+    the Appalachian Trail, the Empire Rail Trail and two Metro-North train stops. It also lists Lakeside Park, Murrow Park, Holmes Park and Dutcher Golf Course, which the town calls
+    the oldest municipally owned golf course in America. The town historian keeps office hours at Town Hall by appointment.
+  </p>
+
+  <h2>Libraries and history</h2>
+  <p>
+    Pawling Free Library is at 11 Broad Street. The town’s site says it was founded in 1921 and now uses two buildings. Up on Quaker Hill, Akin Free Library at 97 Quaker Hill Road is
+    listed on the National Register of Historic Places. The Pawling Historical Society says the Oblong Friends Meeting House served as a hospital for George Washington’s troops in 1778.
+  </p>
+
+  <h2>Hospitals when you live in Pawling</h2>
+  <p>
+    The New York State Department of Health directory lists no hospital in Pawling. It lists Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie, Northern Dutchess Hospital at 6511
+    Springbrook Avenue in Rhinebeck, and Putnam Hospital at 670 Stoneleigh Avenue in Carmel. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The county’s Pawling Friendship Center is at the Town Hall Annex, 154 Charles Colman Boulevard. The county lists it as open Tuesday through Thursday, 10:00 a.m. to 2:00 p.m.
+    The Dutchess County Office for the Aging also runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program. The
+    HIICAP hotline is 845-486-2566. The county also holds Navigating Medicare workshops from time to time.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Pawling</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in
+    a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pawling’s ZIP code, 12564, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

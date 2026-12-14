@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Scarsdale in?',
+    a: 'Scarsdale ZIP code 10583 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Scarsdale?',
+    a: 'Two hospitals serving Westchester are Westchester Medical Center at 100 Woods Road in Valhalla and NewYork-Presbyterian Westchester at 55 Palmer Avenue in Bronxville. Medigap works at any hospital that accepts Medicare, while Medicare Advantage depends on the plan’s network.',
+  },
+  {
+    q: 'Who in Scarsdale helps older adults stay at home?',
+    a: 'The Village lists Aging in Place in Scarsdale, a program of Scarsdale Edgemont Family Counseling Services. The coordinator’s number on the Village page is 914-723-3281.',
+  },
+  {
+    q: 'Does the Town of Scarsdale differ from the Village?',
+    a: 'For Medicare, no. The Village’s website lists a Town/Village Assessor, and the Village Hall ZIP code is 10583. I help you the same way whichever name appears on your tax bill.',
+  },
+];
+---
+
+<TownPage
+  name="Scarsdale"
+  slug="scarsdale"
+  county="westchester"
+  seoTitle="Medicare Help in Scarsdale, NY | Farnham Senior Health"
+  description="Medicare help in Scarsdale, NY: Medigap, Part D and Medicare Advantage, Westchester prices, local aging-in-place support and hospitals. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Scarsdale."
+  wikiPath="Scarsdale,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10583)"
+  mapQuery="Scarsdale, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Eastchester', slug: 'eastchester' }, { name: 'White Plains', slug: 'white-plains' }, { name: 'Harrison', slug: 'harrison' }, { name: 'Mamaroneck', slug: 'mamaroneck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Scarsdale, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Scarsdale. The Village
+    points older residents to an aging-in-place program, and the first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Scarsdale compare Medicare Supplement, Part D and Medicare Advantage plans. Scarsdale is both a town and a village, and its ZIP code is 10583.
+  </Fragment>
+
+  <h2>Medicare in Scarsdale</h2>
+  <p>
+    Village Hall is at 1001 Post Road, and the Village’s website lists a Town/Village Assessor, since Scarsdale is both a town and a village. Scarsdale Public Library is at 54 Olmsted Road.
+    The Parks, Recreation and Conservation department is at 244 Heathcote Road. The Village’s website also links to Scarsdale Public Schools.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    Two hospitals serving Westchester are Westchester Medical Center at 100 Woods Road in Valhalla and NewYork-Presbyterian Westchester at 55 Palmer Avenue in Bronxville.
+    Which hospitals you can use depends on the plan.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    The full comparison is in <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a>. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Support for staying in your home</h2>
+  <p>
+    The Village’s Aging in Place page describes a program of Scarsdale Edgemont Family Counseling Services. It lists outreach, in-home assessments, referrals, friendly visiting and help with
+    transportation. The page also names a Senior Advisory Council, a community paramedicine program run by the Scarsdale Volunteer Ambulance Corps, and a police hotline called eCARE.
+    I do not run those programs. They are useful to know about when you plan your care.
+  </p>
+  <p>
+    Scarsdale Public Library has a Resources for Seniors section on its site and lists events for seniors, such as chair yoga on Zoom.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The Village pages I read do not list Medicare counseling. Westchester County does. Its Medicare Information Line is (914) 813-6100, and its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> describes free information sessions.
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Scarsdale</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Scarsdale’s ZIP code, 10583, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Middletown in?',
+    a: 'Middletown ZIP codes start with 109, which the state prices in its Westchester region, not in the Mid-Hudson region. Orange County ZIP codes fall in two regions, and yours comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Can I use Garnet Health Medical Center in Middletown with Medicare?',
+    a: 'With a Medigap plan, yes. You can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether Garnet Health Medical Center and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'What does the Mulberry House Senior Center offer?',
+    a: 'Mulberry House Senior Center is run by City of Middletown Senior Services at 62 to 70 West Main Street. The city also runs a Senior Shuttle Bus for residents 60 and older. The city’s page says help is available with health insurance problems, so ask there as well.',
+  },
+  {
+    q: 'Do I have to come to Middletown to meet with you?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can stay home. Many people like Zoom because we can review the prices together on screen.',
+  },
+];
+---
+
+<TownPage
+  name="Middletown"
+  slug="middletown"
+  county="orange"
+  seoTitle="Medicare Help in Middletown, NY | Farnham Senior Health"
+  description="Local Medicare help for Middletown, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, Garnet Health and the Mulberry House Senior Center."
+  subtitle="Plain-English Medicare guidance for people in Middletown and nearby Orange County."
+  wikiPath="Middletown,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10940)"
+  mapQuery="Middletown, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Newburgh', slug: 'newburgh' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Middletown, from a local agent.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Middletown, by phone or Zoom.
+    Orange County ZIP codes fall in two state price regions, so the numbers are worth checking for your ZIP code.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Middletown compare Medicare Supplement, Part D and Medicare Advantage plans. Middletown has a hospital, a city senior center and an unusual
+    detail in how New York prices Medigap here.
+  </Fragment>
+
+  <h2>Medicare in Middletown</h2>
+  <p>
+    Middletown is a city in Orange County. The Census Bureau’s 2020 to 2024 American Community Survey estimates put it at about 30,300 people, and about 14 percent of them are 65 or
+    older. City Hall is at 16 James Street. The library, Thrall Library, sits at 11 Depot Street in the former Erie Railroad station, where it opened in 1995.
+  </p>
+
+  <h2>Why Middletown prices differently</h2>
+  <p>
+    New York sets Medigap prices by region, and the region comes from the first three digits of your ZIP code. Middletown’s ZIP code, 10940, starts with 109. The state
+    groups ZIP codes 105 to 109 in its Westchester region. A neighbor in Newburgh, with a 125 ZIP code, is in the Mid-Hudson region. The two regions have different ranges.
+    Look at the table below, and ask me to look up your ZIP code so you compare the right numbers.
+  </p>
+
+  <h2>Hospital and care in Middletown</h2>
+  <p>
+    Garnet Health Medical Center is at 707 East Main Street. It was formerly Orange Regional Medical Center, and Garnet Health, a non-profit system, runs it. Your plan decides
+    how you use it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    Mulberry House Senior Center, run by City of Middletown Senior Services, is at 62 to 70 West Main Street. The city also operates a door-to-door Senior Shuttle Bus for
+    residents 60 and older. The Orange County Office for the Aging runs the county’s
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a> counseling.
+    That is New York’s free Medicare counseling program.
+  </p>
+  <p>
+    SUNY Orange has a Middletown campus at 115 South Street. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Middletown</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. Turning 65 soon? Read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. Already enrolled? See
+    <a href="/does-your-coverage-still-make-sense">whether your coverage still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Middletown ZIP codes start with 109, so the state prices you in the Westchester region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

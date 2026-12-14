@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Millbrook in?',
+    a: 'Millbrook ZIP code 12545 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Millbrook?',
+    a: 'The county’s list of Dutchess hospitals has none in Millbrook. It does list Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works at any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Does the Town of Washington have a senior program?',
+    a: 'The Town of Washington Senior Center runs an adults 60+ program Tuesday through Thursday, 10 am to 2 pm, at the Turletes Building, 3744 Route 44. Check the calendar of events before you go, because schedules change.',
+  },
+  {
+    q: 'I have a Millbrook address but live outside the village. Can you still help?',
+    a: 'Yes. The village says many people with a Millbrook mailing address live in the Town of Washington or the Town of Union Vale. I help people in both by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Washington"
+  slug="washington"
+  county="dutchess"
+  seoTitle="Medicare Help in Washington, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Washington and Village of Millbrook, NY: Medigap, Part D and Medicare Advantage by phone or Zoom, Mid-Hudson prices."
+  subtitle="Plain-English Medicare guidance for the Town of Washington and the Village of Millbrook."
+  wikiPath="Washington,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12545)"
+  mapQuery="Millbrook, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Stanford', slug: 'stanford' }, { name: 'Clinton', slug: 'clinton' }, { name: 'Union Vale', slug: 'union-vale' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }, { name: 'Amenia', slug: 'amenia' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Millbrook and the Town of Washington, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of
+    Millbrook and across the town. The town runs its own senior program, and the county’s hospitals are in Rhinebeck and Poughkeepsie, not in Millbrook. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Millbrook and the Town of Washington compare Medicare Supplement, Part D and Medicare Advantage plans. Your ZIP code, 12545, puts you in the Mid-Hudson
+    price region.
+  </Fragment>
+
+  <h2>Two governments, one Millbrook address</h2>
+  <p>
+    The Village of Millbrook sits inside the Town of Washington, and each has its own hall. Town Hall is at 10 Reservoir Drive. Village Hall is at 35 Merritt Avenue. The village
+    notes that many people with a Millbrook mailing address live outside the village, in the Town of Washington or the Town of Union Vale. Your Medicare benefits are the same in both. Your ZIP code sets your Medigap price region, and your county sets your Medicare Advantage options.
+  </p>
+
+  <h2>Hospitals and doctors</h2>
+  <p>
+    The Dutchess County list of hospitals shows none in Millbrook. Two it does list are Northern Dutchess Hospital, at 6511 Springbrook Avenue in Rhinebeck, and Vassar Brothers
+    Medical Center, at 45 Reade Place in Poughkeepsie. How a plan treats them depends on the plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior help close to home</h2>
+  <p>
+    The Town of Washington Senior Center runs an adults 60+ program Tuesday through Thursday, 10 am to 2 pm, at the Turletes Building in the Town Park, 3744 Route 44. The
+    village lists Lunch at Lyall at 30 Maple Avenue on the second and fourth Thursday of each month, served at 11:30 am. The Millbrook Free Library, at 3 Friendly Lane, lists a
+    homebound delivery service. The county’s Friendship Centers are in other towns, and none is in Millbrook.
+  </p>
+  <p>
+    For free counseling, the Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s Medicare counseling program.
+    Its hotline is 845-486-2566. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Around Millbrook</h2>
+  <p>
+    The Cary Institute of Ecosystem Studies is at 2801 Sharon Turnpike and lists trail hours from April 1 through October 31, sunrise to sunset. Innisfree Garden is at 362 Tyrrel
+    Road. National Park Service records list the Thorne Memorial School, at Maple and Franklin Avenues, and the Nine Partners Meeting House and Cemetery on Route 343, both in Millbrook.
+  </p>
+
+  <h2>How I work with people in Washington and Millbrook</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Millbrook’s ZIP code, 12545, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

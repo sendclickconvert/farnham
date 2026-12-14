@@ -1,0 +1,105 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Plattekill in?',
+    a: 'Plattekill ZIP codes, such as 12548 in Modena and 12515 in Clintondale, start with 125. That puts you in the state’s Mid-Hudson region, the same as Kingston. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Plattekill?',
+    a: 'The town’s directory lists none. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is the Ulster County hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare, while a Medicare Advantage plan uses a network.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Modena or Clintondale?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, the state’s free counseling program, from 1003 Development Court in Kingston. Call (845) 340-3456 to book. I can also compare specific plans by phone or Zoom.',
+  },
+  {
+    q: 'Do I have to live in Modena to work with you?',
+    a: 'No. I help people in Modena, Clintondale and the hamlet of Plattekill the same way. I meet by phone or Zoom screen-share, so you can stay home.',
+  },
+];
+---
+
+<TownPage
+  name="Plattekill"
+  slug="plattekill"
+  county="ulster"
+  seoTitle="Medicare Help in Plattekill, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Plattekill, NY, including Modena and Clintondale: Medigap, Part D, Medicare Advantage, Mid-Hudson prices. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Plattekill, including Modena and Clintondale."
+  wikiPath="Plattekill,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12548 and 12515)"
+  mapQuery="Plattekill, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Shawangunk', slug: 'shawangunk' }, { name: 'Gardiner', slug: 'gardiner' }, { name: 'Marlborough', slug: 'marlborough' }, { name: 'Newburgh', slug: 'newburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Plattekill, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Modena, Clintondale and the rest
+    of the Town of Plattekill. The town has its own library, but no hospital in its directory. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Plattekill compare Medicare Supplement, Part D and Medicare Advantage plans. The town’s own directory lists a library, three fire
+    departments and three post offices, and I explain how your plan fits with where you get care.
+  </Fragment>
+
+  <h2>One town, three post offices</h2>
+  <p>
+    The Town of Plattekill runs its government from Town Hall at 1915 Route 44/55 in Modena. The town’s own directory lists post offices in Modena, Clintondale and the hamlet
+    of Plattekill. Modena’s ZIP code is 12548 and Clintondale’s is 12515, so both start with 125. The directory also lists three fire departments: Modena Fire &amp; Rescue
+    at 1953 Route 44 55, Clintondale at 1063 Route 44 55, and Plattekill at 50 Old Fire House Road. The town has a police department, a recreation department and a town
+    historian.
+  </p>
+
+  <h2>The library on Route 32</h2>
+  <p>
+    The Plattekill Public Library is at 2047 Route 32 in Modena. It sits about 1,000 feet south of the traffic light at Route 44-55. It is open Monday from noon to 6 PM,
+    Tuesday through Thursday from 10 AM to 8 PM, Friday from 10 AM to 6 PM, and Saturday from 10 AM to 3 PM. The number is (845) 883-7286.
+  </p>
+  <p>
+    The library’s history page says the building dates to 1927 and was first a primary school. The Wallkill School District closed it in June 1973. A reading center moved
+    in, and the district deeded the property to the town in 1982. Residents voted in 2002 to make the library a public library under town control.
+  </p>
+
+  <h2>Which hospital, and how each plan treats it</h2>
+  <p>
+    The town’s directory lists no hospital. The Ulster County hospital I verified is HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston. Where you get care is your
+    choice, and the plan you pick decides how much freedom you keep.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Look up your hospital and each doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s
+    free Medicare counseling program. Counselors meet people one-on-one at 1003 Development Court in Kingston, and the office can also arrange visits in the community.
+    Call (845) 340-3456 to learn more.
+  </p>
+  <p>
+    The county’s Senior Café list has no site in Plattekill. It does list one in Wallkill, at Wallkill Reformed Church, 45 Bridge Street, on Tuesdays at noon.
+    Reservations are required. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Plattekill</h2>
+  <p>
+    I meet by phone or Zoom, so you do not drive to Kingston to compare plans. We start with your doctors, your hospital and your medications. Then I compare what each
+    option would cost in a light year and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>.
+    If you already have a plan, <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Plattekill ZIP codes, including 12548 in Modena and 12515 in Clintondale, start with 125. You fall in the Mid-Hudson price region, the same as Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible.
+      Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

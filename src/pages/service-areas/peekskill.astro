@@ -1,0 +1,104 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Peekskill in?',
+    a: 'Peekskill ZIP code 10566 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Peekskill?',
+    a: 'NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Does Peekskill have a senior center?',
+    a: 'Yes. The city runs its Nutrition and Senior Services program at 4 Nelson Avenue, phone 914-734-4250. The city says Peekskill seniors age 60 and older are welcome.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Peekskill?',
+    a: 'Westchester County runs a Medicare Information Line at 914-813-6100. It connects you with counselors certified in HIICAP, New York’s free counseling program.',
+  },
+];
+---
+
+<TownPage
+  name="Peekskill"
+  slug="peekskill"
+  county="westchester"
+  seoTitle="Medicare Help in Peekskill, NY | Farnham Senior Health"
+  description="Local Medicare help for Peekskill, NY: Medigap, Part D, Medicare Advantage, Westchester prices, the city senior center and county counseling."
+  subtitle="Plain-English Medicare guidance for the City of Peekskill."
+  wikiPath="Peekskill,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10566)"
+  mapQuery="Peekskill, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Cortlandt', slug: 'cortlandt' }, { name: 'Yorktown', slug: 'yorktown' }, { name: 'Croton-on-Hudson', slug: 'croton-on-hudson' }, { name: 'Ossining', slug: 'ossining' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Peekskill, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of Peekskill. The city runs its
+    own senior nutrition center on Nelson Avenue, and the hospital I verified is in Cortlandt Manor. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Peekskill compare Medicare Supplement, Part D and Medicare Advantage plans. The city has a senior center of its own. The hospital I verified is in
+    Cortlandt Manor, in the Town of Cortlandt.
+  </Fragment>
+
+  <h2>The senior center on Nelson Avenue</h2>
+  <p>
+    The City of Peekskill runs its Nutrition and Senior Services program at 4 Nelson Avenue, phone 914-734-4250. The county directory lists the site as the Peekskill
+    Neighborhood Center. The city says seniors age 60 and older are welcome. Hot lunch is served Monday to Friday. The dining room opens at 11 a.m., lunch is at noon, and
+    you reserve a day ahead.
+  </p>
+  <p>
+    The city also provides rides to and from the center for senior activities and lunch. A homebound program delivers meals to eligible seniors. The city posts a monthly
+    senior shopping calendar. Its Senior Citizen Advisory Council meets on the first Tuesday of each month. Drum Hill Senior Living, at 90 Ringgold Street in a former
+    school, has 120 units of senior rental housing.
+  </p>
+
+  <h2>Where the hospital is</h2>
+  <p>
+    NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. The hospital says it has 128 beds and is open 24 hours a day, seven
+    days a week. It also says it began in Peekskill. In 2019 the city and the hospital started a free cooking class for seniors. It meets in the hospital’s teaching kitchen. Here is how each kind of plan treats a hospital like this one.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether this hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Downtown, the river and the market</h2>
+  <p>
+    The National Park Service lists the Peekskill Downtown Historic District on the National Register of Historic Places. The Peekskill Freight Depot, at 41 South Water Street,
+    and St. Peter’s Episcopal Church, at 137 North Division Street, are also listed. Riverfront Green Park sits on Hudson Avenue. The Peekskill Farmers Market meets on Saturdays
+    on Bank Street, from June to the Saturday before Thanksgiving. The Field Library downtown serves Peekskill and the Town of Cortlandt.
+  </p>
+
+  <h2>Free Medicare counseling for Peekskill residents</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at 914-813-6100. It connects you with counselors certified in
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. In fall 2026 the library system listed walk-in counseling days in Yorktown Heights, Shrub Oak and a few other towns. It listed none in Peekskill. Start with the
+    helpline.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Peekskill</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Peekskill’s ZIP code, 10566, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

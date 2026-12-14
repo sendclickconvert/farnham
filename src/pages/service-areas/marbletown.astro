@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Marbletown in?',
+    a: 'Addresses in the town use ZIP codes 12484 (Stone Ridge), 12440 (High Falls) and 12419 (Cottekill). All start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Marbletown?',
+    a: 'I could not confirm one. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is a hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Marbletown?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free counseling program. Call (845) 340-3456. Counselors meet clients in Kingston and can also arrange community appointments.',
+  },
+  {
+    q: 'Can you help me if I live out past Stone Ridge or High Falls?',
+    a: 'Yes. I meet by phone or Zoom, so the distance from town does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Marbletown"
+  slug="marbletown"
+  county="ulster"
+  seoTitle="Medicare Help in Marbletown, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Marbletown, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free county counseling. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Marbletown, including Stone Ridge and High Falls."
+  wikiPath="Marbletown,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12484)"
+  mapQuery="Marbletown, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rosendale', slug: 'rosendale' }, { name: 'Hurley', slug: 'hurley' }, { name: 'Kingston', slug: 'kingston' }, { name: 'Olive', slug: 'olive' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Marbletown, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Marbletown, including Stone
+    Ridge and High Falls. I could not confirm a hospital in town, so how a plan treats hospitals matters. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Marbletown compare Medicare Supplement, Part D and Medicare Advantage plans. The town has no hospital that I could confirm, so I start with where you get
+    your care.
+  </Fragment>
+
+  <h2>Medicare in the Town of Marbletown</h2>
+  <p>
+    The Town of Marbletown includes the hamlets of Stone Ridge and High Falls, according to Wikipedia. Marbletown Town Hall is the Rondout Municipal Center at 1925 Lucas
+    Avenue in Cottekill. The Ulster County Office for the Aging has used that building’s gymnasium for senior programs. A Lunch and Learn on fall prevention was held there on
+    September 16, 2026.
+  </p>
+
+  <h2>Getting care from Marbletown</h2>
+  <p>
+    I could not confirm a hospital inside the Town of Marbletown. HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston, is one I verified. Your doctors and hospital
+    decide which plan fits.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network and has a yearly limit. Check your hospital and doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local and county help</h2>
+  <p>
+    Stone Ridge Library is at 3700 Main Street. Its site lists adult programs such as book groups and Zumba Gold, and printable museum passes. The D&amp;H Canal Historical
+    Society in High Falls lists its museum as open Fridays through Mondays, 10 a.m. to 4 p.m. Call ahead, because it also lists winter hours.
+  </p>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The county also runs a Community Café lunch for people 60 and older at the Rosendale Recreation Center, 1055 Route 32.
+    It lists Neighbor to Neighbor volunteer drivers and limited medical trips for people 60 and older as well.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Marbletown</h2>
+  <p>
+    I meet by phone or Zoom. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Marbletown ZIP codes such as 12484 start with 124, so you fall in the Mid-Hudson price region, the same as Kingston and Rosendale. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state
+      lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

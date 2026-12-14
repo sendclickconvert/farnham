@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is the Town of Clinton in?',
+    a: 'Clinton ZIP codes such as 12514 and 12572 start with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Clinton?',
+    a: 'The county’s list of Dutchess hospitals has none in Clinton. It does list Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck. A Medigap plan works at any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Is there a county senior center in Clinton?',
+    a: 'The Dutchess County Office for the Aging lists no Friendship Center in Clinton. It lists one in Red Hook at 59 Fisk Street, open Monday through Friday, 10 am to 2 pm.',
+  },
+  {
+    q: 'Do you help in Clinton Corners and Salt Point?',
+    a: 'Yes. I help people in Clinton Corners, Salt Point and nearby hamlets by phone or Zoom. Your ZIP code sets your Medigap price region.',
+  },
+];
+---
+
+<TownPage
+  name="Clinton"
+  slug="clinton"
+  county="dutchess"
+  seoTitle="Medicare Help in Clinton, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Clinton, NY (Clinton Corners): Medigap, Part D and Medicare Advantage by phone or Zoom. Mid-Hudson prices."
+  subtitle="Plain-English Medicare guidance for the Town of Clinton, including Clinton Corners."
+  wikiPath="Clinton,_Dutchess_County,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12514, 12572)"
+  mapQuery="Clinton Corners, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'Hyde Park', slug: 'hyde-park' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }, { name: 'Washington', slug: 'washington' }, { name: 'Stanford', slug: 'stanford' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Clinton, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Clinton Corners, Schultzville
+    and the rest of the town. The county’s hospital list has none in Clinton. It lists one in Rhinebeck, and Clinton’s Town Hall has a Rhinebeck mailing address. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Clinton compare Medicare Supplement, Part D and Medicare Advantage plans. Clinton is in the Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Town Hall and the library</h2>
+  <p>
+    Clinton Town Hall is at 1215 Centre Road, County Route 18. Its mailing address says Rhinebeck, ZIP 12572, even though it is the Town of Clinton’s hall. The Clinton Community
+    Library is part of the same complex and sits about half a mile north of the four corners of Schultzville. The library’s history page says the town had no library before 1965.
+    A reading room opened that year in the Town Hall loft, and a new building was dedicated on May 1, 1976. The library received a permanent charter in 2018. Its phone is
+    845-495-0655.
+  </p>
+
+  <h2>Hospitals and doctors</h2>
+  <p>
+    The Dutchess County list of hospitals shows none in Clinton. It does list Northern Dutchess Hospital, at 6511 Springbrook Avenue in Rhinebeck, and Vassar Brothers Medical
+    Center, at 45 Reade Place in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program.
+    Its hotline is 845-486-2566. Clinton has no county Friendship Center. The one in Red Hook is at 59 Fisk Street. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Open land and local groups</h2>
+  <p>
+    The town’s site highlights open space and farmland protection and the Norene Coller Nature Trail. Its Recreation department rents pavilions and runs a summer camp. The town
+    site also links to the Clinton Historical Society.
+  </p>
+
+  <h2>How I work with people in Clinton</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Clinton ZIP codes, such as 12514 and 12572, start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

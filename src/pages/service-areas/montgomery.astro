@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Montgomery in?',
+    a: 'Montgomery ZIP code 12549 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Montgomery?',
+    a: 'The hospital I can confirm for this part of Orange County is Garnet Health Medical Center, at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether it and your doctors are in the network.',
+  },
+  {
+    q: 'Is there a senior center in Montgomery?',
+    a: 'The Village of Montgomery lists a Senior Center at 36 Bridge Street. It posts a weekly schedule and a monthly dining menu. Call the village at 845-457-9661 to confirm times before you go.',
+  },
+  {
+    q: 'Does it matter if I live in the village or the town?',
+    a: 'No. The Village of Montgomery sits inside the Town of Montgomery, and Medicare treats you the same either way. I meet by phone or Zoom, so I can help from wherever you live.',
+  },
+];
+---
+
+<TownPage
+  name="Montgomery"
+  slug="montgomery"
+  county="orange"
+  seoTitle="Medicare Help in Montgomery, NY | Farnham Senior Health"
+  description="Medicare help for the Village and Town of Montgomery, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village and Town of Montgomery."
+  wikiPath="Montgomery,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12549)"
+  mapQuery="Montgomery, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Walden', slug: 'walden' }, { name: 'Crawford', slug: 'crawford' }, { name: 'Hamptonburgh', slug: 'hamptonburgh' }, { name: 'Newburgh', slug: 'newburgh' }, { name: 'New Windsor', slug: 'new-windsor' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Montgomery, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village and Town of Montgomery.
+    The village runs its own senior center on Bridge Street. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Montgomery compare Medicare Supplement, Part D and Medicare Advantage plans. Your ZIP code, 12549, falls in the state’s Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Two governments, one Medicare</h2>
+  <p>
+    The Village of Montgomery sits inside the Town of Montgomery and is surrounded by it. Each has its own hall. Town Hall is at 110 Bracken Road, and Village Hall is at 133 Clinton Street.
+    The town also includes the Village of Walden and most of the Village of Maybrook. Medicare does not care which one you live in. Your plan depends on your ZIP code and your doctors.
+  </p>
+
+  <h2>The village senior center</h2>
+  <p>
+    The village lists a Senior Center at 36 Bridge Street, and most activities there are free. The posted schedule includes group exercise, bingo, mahjong, line dancing, tai chi and chair yoga.
+    The village also posts a monthly senior dining menu on its website. I teach no-cost Medicare 101 classes by Zoom, so you can learn at home and then visit the center for company.
+    See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Where you can get care</h2>
+  <p>
+    The hospital I can confirm for this part of Orange County is Garnet Health Medical Center, at 707 East Main Street in Middletown. Check where your own doctors practice too.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. Take a look at
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Local places worth knowing</h2>
+  <p>
+    You can reach the Montgomery Free Library at 845-457-5616. The village has a Village Museum at 142 Clinton Street. It has listed a free Historic Montgomery Walking Tour that starts there.
+    The Bridge Street Historic District and the Union Street-Academy Hill Historic District make up the historic core of downtown. The town lists Benedict Farm Park, Berea Park, Riverfront Park,
+    Twin Islands Fishing Park and a rail trail. Its website also links to a Dial-A-Bus service, which is worth asking about if you do not drive.
+  </p>
+
+  <h2>Free counseling and how I help</h2>
+  <p>
+    Orange County’s Office for the Aging is in Goshen. New York’s free Medicare counseling program, <a href="https://aging.ny.gov/location/orange-county-office-aging" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    is available through local offices like it. You can also call the statewide helpline at 1-800-701-0501.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Montgomery’s ZIP code, 12549, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

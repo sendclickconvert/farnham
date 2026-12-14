@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Hastings-on-Hudson in?',
+    a: 'Hastings-on-Hudson ZIP code 10706 starts with 107, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for it.',
+  },
+  {
+    q: 'Is there a hospital in Hastings-on-Hudson?',
+    a: 'I did not find one inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in Dobbs Ferry, the next village north. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Does the village have a senior program?',
+    a: 'Yes. The village Senior Outreach Program serves seniors who live in the village. It works from the James Harmon Community Center, 44 Main Street. Call 914-231-8283.',
+  },
+  {
+    q: 'Can you help if I live in the village, not the wider town?',
+    a: 'Yes. Hastings-on-Hudson is a village inside the Town of Greenburgh, and Medicare treats both the same. I meet by phone or Zoom screen-share, so it does not matter where you live.',
+  },
+];
+---
+
+<TownPage
+  name="Hastings-on-Hudson"
+  slug="hastings-on-hudson"
+  county="westchester"
+  seoTitle="Medicare Help in Hastings-on-Hudson, NY | Farnham"
+  description="Local Medicare help for Hastings-on-Hudson, NY: Medigap, Part D and Medicare Advantage, Westchester prices, village senior outreach and counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Hastings-on-Hudson, inside the Town of Greenburgh."
+  wikiPath="Hastings-on-Hudson,_New_York"
+  region="westchester"
+  zipPrefixes="107 (for example 10706)"
+  mapQuery="Hastings-on-Hudson, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Dobbs Ferry', slug: 'dobbs-ferry' }, { name: 'Irvington', slug: 'irvington' }, { name: 'Yonkers', slug: 'yonkers' }, { name: 'Ardsley', slug: 'ardsley' }, { name: 'Greenburgh', slug: 'greenburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Hastings-on-Hudson, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of
+    Hastings-on-Hudson. The village runs its own Senior Outreach Program. The hospital campus I confirmed is in Dobbs Ferry, the next village north. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Hastings-on-Hudson compare Medicare Supplement, Part D and Medicare Advantage plans. The village runs its own senior program, and I can work alongside what it offers.
+  </Fragment>
+
+  <h2>Hastings-on-Hudson, a village inside Greenburgh</h2>
+  <p>
+    Hastings-on-Hudson is a village in the Town of Greenburgh. The Municipal Building, which houses Village Hall, is at 7 Maple Avenue, and the ZIP code is 10706. Village Hall is open
+    Monday to Friday, 8:30 a.m. to 4 p.m., according to the village site. The Jasper F. Cropsey House and Studio, at 49 Washington Avenue, is on the National Register of Historic
+    Places. For the wider town, see Medicare help in <a href="/service-areas/greenburgh">Greenburgh</a>.
+  </p>
+
+  <h2>The Senior Outreach Program</h2>
+  <p>
+    The village Senior Outreach Program provides assistance and activities for seniors who live in the village. It works from the James Harmon Community Center, 44 Main Street. The
+    center’s listed hours are Monday and Thursday from 9 a.m. to 3 p.m., and Tuesday from 10 a.m. to 3 p.m. The Senior Outreach Worker can be reached at 914-231-8283.
+  </p>
+  <p>
+    The village site lists trips, a movement class for balance, and a Senior Thursday movie at the library. It also links a senior registry form, a fall prevention flyer and a
+    Senior Council. Check the village’s Senior Information page for the current calendar.
+  </p>
+
+  <h2>The library and village facilities</h2>
+  <p>
+    The Hastings-on-Hudson Public Library is also at 7 Maple Avenue and belongs to the Westchester Library System. The village Parks and Recreation Department has its office at
+    44 Main Street. Quarry Park and the Chemka Pool are among the facilities it lists.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside the village. St. John’s Riverside Hospital has a campus at 128 Ashford Avenue in Dobbs Ferry, and its site lists emergency services there. It helps to know how
+    each kind of plan treats that hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I work</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at 914-813-6100. Its
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare Basics sessions. I
+    also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Hastings-on-Hudson’s ZIP code, 10706, starts with 107, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

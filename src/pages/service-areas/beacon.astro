@@ -1,0 +1,90 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Beacon in?',
+    a: 'Beacon’s ZIP code, 12508, starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Beacon?',
+    a: 'Dutchess County’s hospital list names none in Beacon. It names two in Poughkeepsie: MidHudson Regional Hospital and Vassar Brothers Medical Center. A Medigap plan works at any hospital that accepts Medicare. With Medicare Advantage, check the network by name.',
+  },
+  {
+    q: 'Where is the senior center in Beacon?',
+    a: 'The county’s Friendship Center is at One Forrestal Heights. It lists weekday hours of 10 a.m. to 2 p.m. and the phone number 845-838-4871. Call first to confirm what is offered that week.',
+  },
+  {
+    q: 'Do I have to travel to meet you from Beacon?',
+    a: 'I meet by phone or Zoom screen-share, so you can stay home.',
+  },
+];
+---
+
+<TownPage
+  name="Beacon"
+  slug="beacon"
+  county="dutchess"
+  seoTitle="Medicare Help in Beacon, NY | Farnham Senior Health"
+  description="Local Medicare help for Beacon, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the Forrestal Heights senior center and counseling."
+  subtitle="Plain-English Medicare guidance for the City of Beacon."
+  wikiPath="Beacon,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12508)"
+  mapQuery="Beacon, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Fishkill', slug: 'fishkill' }, { name: 'East Fishkill', slug: 'east-fishkill' }, { name: 'Wappinger', slug: 'wappinger' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Beacon, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of Beacon. The county runs a
+    senior Friendship Center at One Forrestal Heights. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Beacon compare Medicare Supplement, Part D and Medicare Advantage plans. Beacon’s ZIP code is 12508, and the city falls in the state’s Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Medicare in the City of Beacon</h2>
+  <p>
+    Beacon is a city, not a town, so it has its own City Hall at One Municipal Plaza. Wikipedia says Beacon became a city in 1913, when the villages of Fishkill Landing and
+    Matteawan merged. The Beacon Historical Society was established in 1976. Madam Brett’s homestead, at 50 Van Nydeck Avenue, is on the National Register of Historic Places.
+    Dia Beacon, at 3 Beekman Street, fills a former Nabisco box-printing factory.
+  </p>
+
+  <h2>Free local help in Beacon</h2>
+  <p>
+    The Dutchess County Office for the Aging runs a Friendship Center at One Forrestal Heights. It lists weekday hours of 10 a.m. to 2 p.m. The phone number is 845-838-4871. The
+    Howland Public Library, at 313 Main Street, is another place to ask about local programs.
+  </p>
+  <p>
+    The Office for the Aging also runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The HIICAP hotline is 845-486-2566. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list names no hospital in Beacon. It does name two in Poughkeepsie. They are MidHudson Regional Hospital at 241 North Road and Vassar Brothers Medical Center at 45 Reade Place. Each kind of plan treats them differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>How I work with people in Beacon</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Beacon’s ZIP code, 12508, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

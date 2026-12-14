@@ -1,0 +1,94 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Port Jervis in?',
+    a: 'Port Jervis ZIP code 12771 starts with 127, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code, so check your own mailing address.',
+  },
+  {
+    q: 'Is there a hospital in Port Jervis?',
+    a: 'Port Jervis Community Hospital, a member of WMCHealth, is at 160 East Main Street. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether that hospital and your doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'How can I get around Port Jervis without a car?',
+    a: 'The city’s Dial-a-Bus is open to the public, and seniors pay 50 cents. It runs Monday to Friday, and you call by noon on the business day before. The number is 845-856-7999.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Port Jervis?',
+    a: 'The Orange County Office for the Aging runs HIICAP, New York’s free Medicare counseling program. Call (845) 862-5315. I also teach no-cost Medicare 101 classes by Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Port Jervis"
+  slug="port-jervis"
+  county="orange"
+  seoTitle="Medicare Help in Port Jervis, NY | Farnham Senior Health"
+  description="Local Medicare help for Port Jervis, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, Port Jervis Community Hospital and free counseling."
+  subtitle="Plain-English Medicare guidance for the City of Port Jervis."
+  wikiPath="Port_Jervis,_New_York"
+  region="midHudson"
+  zipPrefixes="127 (for example 12771)"
+  mapQuery="Port Jervis, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Deerpark', slug: 'deerpark' }, { name: 'Greenville', slug: 'greenville' }, { name: 'Minisink', slug: 'minisink' }, { name: 'Mount Hope', slug: 'mount-hope' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Port Jervis, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of Port Jervis. The city has a
+    hospital on East Main Street, and Orange County runs a free Medicare counseling line. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Port Jervis compare Medicare Supplement, Part D and Medicare Advantage plans. Port Jervis has its own hospital, and it is priced in the Mid-Hudson
+    region with Kingston and New Paltz.
+  </Fragment>
+
+  <h2>Around the city</h2>
+  <p>
+    City Hall is at 20 Hammond Street. The Port Jervis Free Library is a Carnegie library at 138 Pike Street. It belongs to the Ramapo Catskill Library System. The city runs West End Beach on the Delaware River and a Youth Community Center on Pike Street. Its parks include Riverside Park and Farnum Park. The Minisink Valley Historical Society keeps
+    its museum, Fort Decker, on West Main Street.
+  </p>
+
+  <h2>The hospital on East Main Street</h2>
+  <p>
+    Port Jervis Community Hospital, a member of WMCHealth, is at 160 East Main Street. A local news report dated August 18, 2026 says it was formerly Bon Secours Community Hospital. Older letters and bills may use that name. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in Port Jervis or anywhere else.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    The <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> page has the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Getting to your doctors</h2>
+  <p>
+    The city’s Dial-a-Bus is open to the public. It runs inside the city limits and three miles into the Town of Deerpark. Seniors and riders with disabilities pay 50 cents. Call 845-856-7999
+    by noon on the business day before you ride. Metro-North’s Port Jervis Line ends in Port Jervis, and NJ Transit runs it under contract with Metro-North. When you compare plans, think about how you reach each doctor. That shows how much a narrow network would limit you.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. You can reach it at (845) 862-5315. For home-delivered meals, you call NY Connects at 845-615-3710 for a referral. The county’s senior dining page lists no group dining site in Port Jervis. Ask NY Connects what is open to you.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Port Jervis</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in
+    a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have coverage, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">See when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Port Jervis ZIP code 12771 starts with 127, so you fall in the Mid-Hudson price region, like Kingston and Newburgh. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

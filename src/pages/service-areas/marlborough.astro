@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Marlborough in?',
+    a: 'Marlboro ZIP code 12542 and Milton ZIP code 12547 both start with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Marlborough?',
+    a: 'I could not confirm a hospital in the town. Montefiore St. Luke’s Cornwall Hospital lists a Newburgh campus at 70 Dubois Street. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Is there a senior group in Marlborough?',
+    a: 'The town lists a Marlboro/Milton senior citizens group that meets on Thursdays at 1:00 at the Community Center, 1520 Route 9W. The town’s December calendar lists senior events.',
+  },
+  {
+    q: 'I live in Milton or Lattintown. Can you still help me?',
+    a: 'Yes. Marlboro, Milton and Lattintown are all in the Town of Marlborough. I help people across the town by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Marlborough"
+  slug="marlborough"
+  county="ulster"
+  seoTitle="Medicare Help in Marlborough, NY | Farnham Senior Health"
+  description="Medicare help for Marlborough, Marlboro and Milton, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and town senior programs. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Marlborough, including Marlboro, Milton and Lattintown."
+  wikiPath="Marlborough,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12542 and 12547)"
+  mapQuery="Marlboro, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Highland', slug: 'highland' }, { name: 'Newburgh', slug: 'newburgh' }, { name: 'Plattekill', slug: 'plattekill' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Marlborough, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Marlboro, Milton, Lattintown and the
+    rest of the Town of Marlborough. I could not confirm a hospital inside the town, so how a plan treats hospitals matters. The first conversation is no-cost and carries no
+    obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Marlborough compare Medicare Supplement, Part D and Medicare Advantage plans. The town has two hamlet centers, Marlboro and Milton, and each has its own
+    library.
+  </Fragment>
+
+  <h2>Marlboro, Milton and Lattintown</h2>
+  <p>
+    The town’s own history page says Marlborough became a town in 1788. It was named for John Churchill, the Duke of Marlborough. The Hallock family settled in Milton, the
+    DuBois family in Marlboro and the Carpenter family in Lattintown. The page says apples, raspberries and grapes are still the main crops.
+  </p>
+  <p>
+    Town Hall is at 21 Milton Turnpike, Suite 200, in Milton, ZIP code 12547. The town lists Cluett Schantz Memorial Park, Milton Landing Park, the Milton Train Station and the
+    Marlboro Nature Trail. Marlboro Firefighters and Milton Engine Company 1 are the fire departments it names.
+  </p>
+
+  <h2>Two libraries and a senior group</h2>
+  <p>
+    Marlboro Free Library is at 1251 Route 9W. Sarah Hull Hallock Free Library is at 56-58 Main Street in Milton. The town lists a Marlboro/Milton senior citizens group that meets
+    on Thursdays at 1:00 at the Town of Marlborough Community Center, 1520 Route 9W.
+  </p>
+  <p>
+    The Community Center was once the town’s volunteer ambulance building. The town says it was renovated and opened for use in June 2024. The Ulster County Community Café list
+    does not include Marlboro or Milton. Call the Office for the Aging at (845) 340-3456 to ask about meals and rides.
+  </p>
+
+  <h2>Getting care from Marlborough</h2>
+  <p>
+    I could not confirm a hospital inside the town. Montefiore St. Luke’s Cornwall Hospital lists a Newburgh campus at 70 Dubois Street. Across the Hudson, Dutchess County lists
+    MidHudson Regional Hospital at 241 North Road in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and your doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and how I work</h2>
+  <p>
+    The county’s
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP program</a>
+    gives free Medicare counseling at 1003 Development Court in Kingston. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a>.
+  </p>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Marlborough’s ZIP codes, 12542 and 12547, start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

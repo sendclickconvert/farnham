@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Rye in?',
+    a: 'Rye ZIP code 10580 starts with 105, so you are in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Rye?',
+    a: 'A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name first.',
+  },
+  {
+    q: 'Does Rye have its own senior program?',
+    a: 'Westchester County lists a Rye Senior Citizens Program at 281 Midland Avenue, phone (914) 967-2535. It also lists a separate Rye Brook Senior Center at 32 Garibaldi Place. Call first to confirm hours and who may join.',
+  },
+  {
+    q: 'Is the City of Rye the same as the Town of Rye?',
+    a: 'No. They are separate governments, and this page covers the City of Rye. For Medicare it does not matter. Your plan options depend on your ZIP code and your county.',
+  },
+];
+---
+
+<TownPage
+  name="Rye"
+  slug="rye"
+  county="westchester"
+  seoTitle="Medicare Help in Rye, NY | Farnham Senior Health"
+  description="Medicare help for the City of Rye, NY: Medigap, Part D and Medicare Advantage, Westchester prices, local senior program and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the City of Rye, on Long Island Sound."
+  wikiPath="Rye,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10580)"
+  mapQuery="Rye, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Port Chester', slug: 'port-chester' }, { name: 'Mamaroneck', slug: 'mamaroneck' }, { name: 'Harrison', slug: 'harrison' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Rye, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the City of Rye. The county lists a Rye senior program
+    on Midland Avenue, and the first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Rye compare Medicare Supplement, Part D and Medicare Advantage plans. Rye is priced in the Westchester region, and a hospital I can name for this area is in
+    New Rochelle.
+  </Fragment>
+
+  <h2>Rye’s older institutions</h2>
+  <p>
+    The Rye Free Reading Room is at 1061 Boston Post Road. Its own history page says citizens formed the library organization in 1884 and that a brick building opened in 1913. Rye
+    became a city in 1942, so the library is older than the city charter.
+  </p>
+  <p>
+    The Rye Historical Society is at 1 Purchase Street. It runs the Square House Museum, and its website dates the house and tavern to 1730. The Jay Estate is at 210 Boston Post
+    Road. New York State Parks says the 23-acre site is part of the Boston Post Road Historic District, a National Historic Landmark.
+  </p>
+
+  <h2>The senior program on Midland Avenue</h2>
+  <p>
+    Westchester County’s directory lists the Rye Senior Citizens Program at 281 Midland Avenue, phone (914) 967-2535. It lists a Rye Brook Senior Center at 32 Garibaldi Place,
+    phone (914) 939-7904. Call before you go, because the county’s directory does not give hours.
+  </p>
+  <p>
+    For free counseling, Westchester County’s <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a>
+    lists a Medicare Information Line at (914) 813-6100. It also lists free Medicare Basics 101 sessions at the County Office Building in Mount Vernon. I teach no-cost Medicare 101
+    classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>If you need a hospital</h2>
+  <p>
+    A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Outdoors in Rye, and how I work</h2>
+  <p>
+    The Rye Nature Center is at 873 Boston Post Road, and its trails are open daily from sunrise to sunset. Marshlands Conservancy on Route 1 is a 147-acre wildlife sanctuary with
+    three miles of trails, according to Westchester County Parks.  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a
+    plan, see <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Rye’s ZIP code, 10580, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

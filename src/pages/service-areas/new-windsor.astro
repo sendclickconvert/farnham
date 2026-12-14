@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is New Windsor in?',
+    a: 'New Windsor ZIP code 12553, and Vails Gate ZIP code 12584, start with 125. That puts you in the state’s Mid-Hudson region. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in New Windsor?',
+    a: 'I could not confirm a hospital inside the town. Montefiore St. Luke’s Cornwall Hospital has its Newburgh campus at 70 Dubois Street, Newburgh, and its Cornwall campus at 19 Laurel Avenue, Cornwall. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Does New Windsor have a senior center?',
+    a: 'Yes. The Marasco Senior Center at 555 Union Avenue is the town’s center for adults 55 and older. Call the Recreation Department at (845) 565-7750 for current programs.',
+  },
+  {
+    q: 'Do I have to come to an office to meet with you?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can review plans from home.',
+  },
+];
+---
+
+<TownPage
+  name="New Windsor"
+  slug="new-windsor"
+  county="orange"
+  seoTitle="Medicare Help in New Windsor, NY | Farnham Senior Health"
+  description="Local Medicare help for New Windsor, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the Marasco Senior Center and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of New Windsor, including Vails Gate."
+  wikiPath="New_Windsor,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12553 and 12584)"
+  mapQuery="New Windsor, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Newburgh', slug: 'newburgh' }, { name: 'Cornwall', slug: 'cornwall' }, { name: 'Blooming Grove', slug: 'blooming-grove' }, { name: 'Montgomery', slug: 'montgomery' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in New Windsor, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of New Windsor and in Vails Gate.
+    The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in New Windsor compare Medicare Supplement, Part D and Medicare Advantage plans. The town has its own senior center, and its hospital choices sit across the line in
+    Newburgh and Cornwall, so both matter when you pick a plan.
+  </Fragment>
+
+  <h2>Medicare in the Town of New Windsor</h2>
+  <p>
+    Town Hall is at 555 Union Avenue, New Windsor, NY 12553. The phone is (845) 565-8800, and the office is open Monday through Friday. The Recreation Department is at 244 Union
+    Avenue. Vails Gate is a hamlet inside the town, and its ZIP code is 12584. Both ZIP codes start with 125, which decides your Medigap price region.
+  </p>
+
+  <h2>Where New Windsor residents get hospital care</h2>
+  <p>
+    I could not confirm a hospital inside the town. Montefiore St. Luke’s Cornwall Hospital runs two campuses. The Newburgh campus is at 70 Dubois Street in Newburgh, and the
+    hospital lists its emergency department there. The Cornwall campus is at 19 Laurel Avenue in Cornwall. Whether a hospital fits you depends on the plan you choose.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The Marasco Senior Center</h2>
+  <p>
+    The town runs the Marasco Senior Center at 555 Union Avenue, in the Town Hall complex. The center’s own policy sheet says it is open to New Windsor residents 55 and older. It
+    lists classes, trips, special events and drop-in activities. You sign up through the Recreation Department, which you can reach at (845) 565-7750. Registration is also online
+    at nwrecisfun.com.
+  </p>
+
+  <h2>Two Revolutionary War sites in the town</h2>
+  <p>
+    New Windsor Cantonment State Historic Site is at 374 Temple Hill Road. New York State Parks says the Continental Army spent its last winter and spring of the war there.
+    Knox’s Headquarters State Historic Site is at 289 Forge Hill Road in Vails Gate. The state says Henry Knox used its 1754 Georgian-style house as his military headquarters on several occasions.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York offers free Medicare counseling through
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Call the helpline at
+    1-800-701-0501 and say Orange County when asked. The call goes to the county’s local program. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in New Windsor</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      New Windsor’s ZIP code, 12553, and Vails Gate’s ZIP code, 12584, both start with 125. You fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

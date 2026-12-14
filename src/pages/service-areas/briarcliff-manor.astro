@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Briarcliff Manor in?',
+    a: 'Briarcliff Manor ZIP code 10510 starts with 105, which puts you in the state’s Westchester region. That region covers ZIP codes starting with 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Briarcliff Manor?',
+    a: 'I did not find a hospital inside the village. Phelps Hospital is at 701 North Broadway in Sleepy Hollow. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check that hospital and your doctors by name in the plan’s network.',
+  },
+  {
+    q: 'Does the village have its own senior program?',
+    a: 'Yes. The village’s Senior Citizen Services is at 3 Library Road and serves residents 60 and over. Village seniors can also use services from their town, either Ossining or Mount Pleasant.',
+  },
+  {
+    q: 'Which town do I belong to for Medicare help?',
+    a: 'The village lies in two towns, Ossining and Mount Pleasant. Your Medicare options are the same either way. The town matters only for town senior services.',
+  },
+];
+---
+
+<TownPage
+  name="Briarcliff Manor"
+  slug="briarcliff-manor"
+  county="westchester"
+  seoTitle="Medicare Help in Briarcliff Manor NY | Farnham Senior Health"
+  description="Medicare help for Briarcliff Manor, NY: Medigap, Part D and Medicare Advantage, Westchester prices and village senior services. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Briarcliff Manor."
+  wikiPath="Briarcliff_Manor,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10510)"
+  mapQuery="Briarcliff Manor, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Ossining', slug: 'ossining' }, { name: 'Mount Pleasant', slug: 'mount-pleasant' }, { name: 'Pleasantville', slug: 'pleasantville' }, { name: 'Sleepy Hollow', slug: 'sleepy-hollow' }, { name: 'New Castle', slug: 'new-castle' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Briarcliff Manor, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Briarcliff Manor.
+    The village runs its own senior program for residents 60 and over. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Briarcliff Manor choose Medicare Supplement, Part D and Medicare Advantage plans. The village sits in two towns, so I explain which services come from the village and which come from the town.
+  </Fragment>
+
+  <h2>A village inside two towns</h2>
+  <p>
+    The village says Briarcliff Manor “is situated within the Town of Ossining and the Town of Mount Pleasant.” The Village Office is at 1111 Pleasantville Road, ZIP code 10510.
+    The village was incorporated in 1902. Its timeline names Walter Law, who became the largest landowner in Westchester County. The village owns and maintains over 172 acres of parkland.
+    For the town side, see my pages on <a href="/service-areas/ossining">Ossining</a> and <a href="/service-areas/mount-pleasant">Mount Pleasant</a>.
+  </p>
+
+  <h2>Village senior services</h2>
+  <p>
+    Briarcliff Manor Senior Citizen Services is at 3 Library Road, run through the village Recreation Department. It offers seasonal programs, trips and a local transportation program for residents 60 and over.
+    You can join the seniors mailing list through the Recreation Department. The village page also links to Senior Medicare Patrol information on vaccines and fraud protection.
+    Residents can also use their town’s services. The village page links to senior services in the Town of Ossining. It also links to the Office of Elder Americans in the Town of Mount Pleasant.
+  </p>
+  <p>
+    The Westchester County Department of Senior Programs and Services lists the Town of Ossining’s senior center at the Joseph J. Caputo Community Center, 95 Broadway in Ossining.
+  </p>
+
+  <h2>Library and parks</h2>
+  <p>
+    The Briarcliff Manor Public Library is at 1 Library Road. It sits in Law Memorial Park on Pleasantville Road, along with the village pool and the William J. Vescio Community Center.
+    Scarborough Park is next to the Scarborough train station. Chilmark Park is on Macy Road. The library offers outreach by request to cardholders who are homebound.
+    It does not list a Medicare program, so I would not wait on it for plan advice.
+  </p>
+
+  <h2>The hospital question</h2>
+  <p>
+    I did not find a hospital inside the village. Phelps Hospital is at 701 North Broadway in Sleepy Hollow. Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check Phelps Hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> has the full comparison. If you take regular medications, see <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free county help, and how I work with you</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services teaches a free
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare Basics 101 workshop</a>
+    at the County Office Building in Mount Vernon. Its Medicare Information Line is (914) 813-6100.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Briarcliff Manor’s ZIP code, 10510, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

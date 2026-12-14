@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Kingston in?',
+    a: 'Kingston ZIP codes start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Can I use HealthAlliance Hospital in Kingston with Medicare?',
+    a: 'With a Medigap plan, yes, because you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether HealthAlliance Hospital and your own doctors are in the plan’s network. Look up each one by name before you enroll.',
+  },
+  {
+    q: 'Where do I get free Medicare counseling in Kingston?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free Medicare counseling program, from its office at 1003 Development Court in Kingston. Call ahead to book a time. I can also compare specific plans for you by phone or Zoom.',
+  },
+  {
+    q: 'Do I need to come to Kingston to meet?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can stay home. Zoom lets us review the numbers together on screen.',
+  },
+];
+---
+
+<TownPage
+  name="Kingston"
+  slug="kingston"
+  county="ulster"
+  seoTitle="Medicare Help in Kingston, NY | Farnham Senior Health"
+  description="Local Medicare help for Kingston, NY: Medigap, Part D and Medicare Advantage, the hospital in town, Mid-Hudson prices and free county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for Kingston, from Uptown and the Stockade to Rondout."
+  wikiPath="Kingston,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12401)"
+  mapQuery="Kingston, NY"
+  faqs={faqs}
+  nearby={[{ name: 'New Paltz', slug: 'new-paltz' }, { name: 'Saugerties', slug: 'saugerties' }, { name: 'Woodstock', slug: 'woodstock' }, { name: 'Rhinebeck', slug: 'rhinebeck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Kingston, from a local agent.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Kingston, by phone
+    or Zoom. Kingston has its own hospital and the county’s senior services, which changes how you choose. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Kingston compare Medicare Supplement, Part D and Medicare Advantage plans. Kingston has its own hospital and the county’s aging offices, so
+    here is how that shapes your choices.
+  </Fragment>
+
+  <h2>Medicare in Kingston</h2>
+  <p>
+    Kingston became New York’s first capital in 1777. Rondout, once a separate town, is now part of the city and was a freight hub for D&amp;H Canal coal and
+    bluestone. The Stockade District, called Uptown Kingston, is the original Dutch settlement of Wiltwyck. The county seat is here, and so is the county’s
+    Office for the Aging.
+  </p>
+
+  <h2>The hospital in town</h2>
+  <p>
+    HealthAlliance Hospital sits at 105 Mary’s Avenue. The Westchester Medical Center Health Network owns it, and the rebuilt hospital opened on December 14, 2022.
+    Having a hospital in town is a real advantage, and it is worth knowing how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital that accepts Medicare, including this one, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether HealthAlliance Hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    If you live outside the city and might use this hospital, the same question applies. Read
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison.
+  </p>
+
+  <h2>Free local help in Kingston</h2>
+  <p>
+    The Ulster County Office for the Aging is at 1003 Development Court, and it runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The county’s Senior Hub at 5 Development Court serves a community meal on Mondays and Wednesdays. Reservations are
+    required, so check the <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Food-and-Nutrition/Community-Cafes" rel="nofollow noopener" target="_blank">county’s schedule</a>.
+    SUNY Ulster also has a Kingston center at 94 Mary’s Avenue.
+  </p>
+  <p>
+    Counseling explains your options. I am a licensed agent, so I can also compare specific plans and prices for your doctors and medications. If you want to learn
+    first, I teach no-cost Medicare 101 classes. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Kingston</h2>
+  <p>
+    On Zoom we can look at the numbers together. I start with your doctors, your hospital and your medications. Then I compare the
+    cost of each option in a light year and in a heavy-care year. New to Medicare? Read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>.
+    Already enrolled? See <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>, because New York lets you
+    review yours at any time.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Kingston ZIP codes start with 124, which is also part of the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

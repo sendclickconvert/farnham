@@ -1,0 +1,176 @@
+---
+// One page about one place. The writing is unique to each town and is passed in as slots and props;
+// this component only supplies the page frame, the schema, the price table row, the map and the links.
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHero from './PageHero.astro';
+import CTASection from './CTASection.astro';
+import Disclaimer from './Disclaimer.astro';
+import AuthorByline from './AuthorByline.astro';
+import { BUSINESS, AGENT, COUNTIES } from '../data/site';
+import { NY_RATES, money } from '../data/medigap-rates';
+
+export interface Props {
+  name: string;                 // "New Paltz"
+  slug: string;                 // "new-paltz"
+  county: 'ulster' | 'dutchess' | 'orange' | 'westchester';
+  seoTitle: string;             // <= 60 characters
+  description: string;          // 150 to 155 characters
+  subtitle: string;             // hero subtitle
+  wikiPath: string;             // e.g. "New_Paltz,_New_York"
+  region: 'midHudson' | 'westchester';
+  zipPrefixes: string;          // e.g. "125"
+  mapQuery: string;             // e.g. "New Paltz, NY"
+  faqs: { q: string; a: string }[];
+  nearby: { name: string; slug: string }[];
+  isoModified: string;
+}
+
+const { name, slug, county, seoTitle, description, subtitle, wikiPath, region, zipPrefixes, mapQuery, faqs, nearby, isoModified } = Astro.props;
+const countyInfo = COUNTIES[county];
+const r = NY_RATES.regions[region];
+const url = `${BUSINESS.url}/service-areas/${slug}`;
+const title = `Medicare Help in ${name}, NY`;
+const updatedLabel = new Date(`${isoModified}T12:00:00`).toLocaleDateString('en-US', { month: 'long', day: 'numeric', year: 'numeric' });
+
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'Service',
+      name: `Medicare insurance guidance in ${name}, New York`,
+      serviceType: 'Medicare Supplement, Part D and Medicare Advantage guidance',
+      provider: { '@id': `${BUSINESS.url}/#organization` },
+      areaServed: { '@type': 'City', name: `${name}, New York`, sameAs: `https://en.wikipedia.org/wiki/${wikiPath}` },
+      description,
+    },
+    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+    {
+      '@type': 'WebPage',
+      '@id': `${url}#webpage`,
+      name: title,
+      dateModified: isoModified,
+      url,
+      author: { '@id': `${BUSINESS.url}/#agent` },
+      reviewedBy: { '@id': `${BUSINESS.url}/#agent` },
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead'] },
+    },
+  ],
+};
+---
+
+<BaseLayout title={title} seoTitle={seoTitle} description={description} schema={schema}>
+  <PageHero
+    title={title}
+    subtitle={subtitle}
+    breadcrumbs={[{ label: 'Service Areas', href: '/service-areas' }, { label: countyInfo.name, href: `/service-areas/${countyInfo.slug}` }, { label: name }]}
+  />
+
+  <div class="bg-crst-light border-b border-navy-100">
+    <div class="container-wide py-3 flex flex-col sm:flex-row items-center justify-center gap-2 sm:gap-4 text-center">
+      <span class="text-sm font-heading text-navy-700">Questions about Medicare in {name}?</span>
+      <a href={`tel:${BUSINESS.phoneClean}`} class="btn-accent text-sm px-5 py-2">Call or text {BUSINESS.phone}</a>
+    </div>
+  </div>
+
+  <article class="py-14 lg:py-18">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:font-display prose-headings:text-crst-primary prose-a:text-crst-accent">
+
+      <div class="not-prose mb-8 rounded-xl border-l-4 border-crst-gold bg-navy-50 p-5">
+        <p class="text-navy-800 leading-relaxed m-0"><slot name="answer" /></p>
+      </div>
+
+      <p class="lead text-xl text-navy-700"><slot name="lead" /></p>
+      <p class="text-sm text-navy-500 -mt-2">
+        Written by <a href="/about">Jim Farnham, MS, MBA</a>, Licensed Agent / Insurance Broker (NY license {BUSINESS.nyLicense}). Last updated {updatedLabel}.
+      </p>
+
+      <slot />
+
+      <div class="not-prose my-8 rounded-xl bg-crst-primary p-6 text-center">
+        <p class="text-white font-heading text-lg mb-2 m-0">Want the numbers for your exact ZIP code?</p>
+        <p class="text-white/70 text-sm mb-4 m-0">A no-cost, no-pressure comparison across the plans offered where you live.</p>
+        <a href={`tel:${BUSINESS.phoneClean}`} class="btn-accent text-base px-7 py-3">Call or text {BUSINESS.phone}</a>
+      </div>
+
+      <h2>What Medigap costs in {name}</h2>
+      <slot name="cost" />
+      <div class="not-prose my-6 overflow-x-auto rounded-xl border border-navy-100">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-navy-50 text-navy-700">
+            <tr>
+              <th class="px-4 py-3 font-heading font-semibold">{name} ZIP codes start with</th>
+              <th class="px-4 py-3 font-heading font-semibold">State price region</th>
+              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
+              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
+            </tr>
+          </thead>
+          <tbody class="text-navy-700">
+            <tr>
+              <td class="px-4 py-3">{zipPrefixes}</td>
+              <td class="px-4 py-3">{r.name} ({r.zips})</td>
+              <td class="px-4 py-3">{money(r.planG.min)} to {money(r.planG.max)}</td>
+              <td class="px-4 py-3">{money(r.hdG.min)} to {money(r.hdG.max)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-navy-500">
+        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums effective
+        {NY_RATES.effective}, checked {NY_RATES.checked}. These are ranges, not quotes. They are not my prices, and I do not represent every
+        insurer the state lists. The full picture is on the <a href="/services/medicare-supplement">Medicare Supplement page</a>.
+        New York had not posted its final 2027 regional tables when I checked, so 2027 prices may differ.
+      </p>
+      <p>
+        Medigap rules differ by state, and New York allows guaranteed-issue Medigap enrollment all year. For free counseling anywhere in New York, call the
+        state’s <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a> helpline at 1-800-701-0501.
+        I am an independent agent and not a government source. For official Medicare information, visit <a href="https://www.medicare.gov" rel="nofollow noopener" target="_blank">Medicare.gov</a>.
+      </p>
+
+      <h2>Where {name} is on the map</h2>
+      <div class="not-prose my-6 overflow-hidden rounded-xl border border-navy-100">
+        <iframe
+          title={`Map of ${name}, New York`}
+          src={`https://www.google.com/maps?q=${encodeURIComponent(mapQuery)}&z=12&output=embed`}
+          width="100%"
+          height="320"
+          style="border:0"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          allowfullscreen
+        ></iframe>
+      </div>
+
+      <h2>Nearby places I serve</h2>
+      <p>
+        I also help people in
+        {nearby.map((n, i) => (<>{i > 0 && (i === nearby.length - 1 ? ' and ' : ', ')}<a href={`/service-areas/${n.slug}`}>{n.name}</a></>))}.
+        For the wider picture, see <a href={`/service-areas/${countyInfo.slug}`}>Medicare in {countyInfo.name}</a>.
+      </p>
+
+      <h2>Questions people in {name} ask</h2>
+      <div class="not-prose space-y-5">
+        {faqs.map((f) => (
+          <div class="card">
+            <h3 class="font-heading font-semibold text-crst-primary text-lg mb-2">{f.q}</h3>
+            <p class="text-navy-700 leading-relaxed m-0">{f.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2>More on Medicare plans</h2>
+      <ul>
+        <li><a href="/services/medicare-supplement">Medicare Supplement (Medigap)</a></li>
+        <li><a href="/services/high-deductible-medicare-supplement">High-Deductible Medigap</a></li>
+        <li><a href="/services/prescription-drug-plans">Part D drug plans</a></li>
+        <li><a href="/services/medicare-advantage">Medicare Advantage</a></li>
+        <li><a href="/services/dental-vision-hearing">Dental, vision, hearing and hospital coverage</a></li>
+        <li><a href="/events">No-cost Medicare 101 classes</a></li>
+      </ul>
+
+      <AuthorByline />
+      <div class="not-prose mt-8"><Disclaimer variant="tpmo" /></div>
+    </div>
+  </article>
+
+  <CTASection headline={`Let’s find the right Medicare plan in ${name}`} />
+</BaseLayout>

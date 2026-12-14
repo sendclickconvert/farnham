@@ -1,4 +1,5 @@
 ---
+import PlacesList from '../../components/PlacesList.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
@@ -98,6 +99,14 @@ const schema = { '@context': 'https://schema.org', '@graph': [
         any-provider freedom means geography stops being a constraint — you choose the doctor, not the network map. We’d factor in
         where you live and where you actually go for care.
       </p>
+
+      <h2>Places in Orange County I serve</h2>
+      <p>
+        Every place below has its own page, with the state price region, local senior services and answers for that town. For the plans themselves, see <a href="/services/medicare-supplement">Medicare Supplement</a>,
+        <a href="/services/prescription-drug-plans">Part D drug plans</a> and <a href="/services/medicare-advantage">Medicare Advantage</a>.
+      </p>
+      <PlacesList county="orange" />
+      
 
       <h2>How we meet</h2>
       <p>

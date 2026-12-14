@@ -1,0 +1,92 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Rhinebeck in?',
+    a: 'Rhinebeck ZIP code 12572 starts with 125, which puts you in the state’s Mid-Hudson region. That is the same region as Kingston across the river. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Rhinebeck?',
+    a: 'Northern Dutchess Hospital is at 6511 Springbrook Avenue in Rhinebeck. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether that hospital and your own doctors are in the plan’s network before you enroll.',
+  },
+  {
+    q: 'Does the county have a senior center in Rhinebeck?',
+    a: 'The Dutchess County Office for the Aging lists no Friendship Center in Rhinebeck. The nearest one is in Red Hook, at 59 Fisk Street. The Town of Rhinebeck runs a free senior transportation van for resident seniors, so call the town to ask about rides.',
+  },
+  {
+    q: 'Can you help if I live in the village or out in the town?',
+    a: 'Yes. The village and the town are separate governments, but your Medicare benefits are the same in both. I meet by phone or Zoom screen-share, so it does not matter where you live.',
+  },
+];
+---
+
+<TownPage
+  name="Rhinebeck"
+  slug="rhinebeck"
+  county="dutchess"
+  seoTitle="Medicare Help in Rhinebeck, NY | Farnham Senior Health"
+  description="Local Medicare help for Rhinebeck, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, Northern Dutchess Hospital and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village and Town of Rhinebeck."
+  wikiPath="Rhinebeck,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12572)"
+  mapQuery="Rhinebeck, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'Kingston', slug: 'kingston' }, { name: 'Saugerties', slug: 'saugerties' }, { name: 'Woodstock', slug: 'woodstock' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Rhinebeck, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village and Town of Rhinebeck. The
+    town has its own hospital, and the nearest county senior center is in Red Hook. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Rhinebeck compare Medicare Supplement, Part D and Medicare Advantage plans. Rhinebeck has a hospital in town and is priced in the same state region as
+    Kingston across the river.
+  </Fragment>
+
+  <h2>Medicare in Rhinebeck</h2>
+  <p>
+    The Village of Rhinebeck was incorporated in 1834 and covers 1.6 square miles inside the Town of Rhinebeck. Beekman Arms on Mill Street says it has operated continuously since
+    1766. The Rhinebeck Village Historic District is on the National Register of Historic Places. Wilderstein, a house museum on Morton Road, is also near the village.
+    The Kingston-Rhinecliff Bridge joins Dutchess County to Ulster County. The Rhinecliff hamlet has the Amtrak station.
+  </p>
+
+  <h2>The hospital in town</h2>
+  <p>
+    Northern Dutchess Hospital is at 6511 Springbrook Avenue. Having a hospital in town is a real advantage, and it is worth knowing how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether Northern Dutchess Hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison, and see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program, and holds Navigating Medicare workshops. The county’s nearest Friendship Center is in Red Hook at 59 Fisk Street, because Rhinebeck does not have one. The Town of Rhinebeck
+    runs a free senior transportation van for resident seniors, and Rhinebeck At Home is an aging-in-place group that serves the town. Starr Library, at 68 West Market Street, is a
+    good place to look for local programs.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Rhinebeck</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Rhinebeck’s ZIP code, 12572, starts with 125, so you fall in the Mid-Hudson price region, the same as Kingston and New Paltz. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region are Mamaroneck and Larchmont in?',
+    a: 'Mamaroneck ZIP code 10543 and Larchmont ZIP code 10538 both start with 105, so you are in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Mamaroneck or Larchmont?',
+    a: 'A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name first.',
+  },
+  {
+    q: 'Where can I get free Medicare help in Mamaroneck?',
+    a: 'The Mamaroneck Public Library, at 136 Prospect Avenue, lists Senior Benefits Information Centers for people 60 and over. Westchester County also runs a Medicare Information Line at (914) 813-6100.',
+  },
+  {
+    q: 'Does it matter if I live in the village, the town or Larchmont?',
+    a: 'Not for Medicare. The governments are separate, but your plan choices and Medigap price region depend on your ZIP code, not on which municipality you live in. I meet by phone or Zoom either way.',
+  },
+];
+---
+
+<TownPage
+  name="Mamaroneck"
+  slug="mamaroneck"
+  county="westchester"
+  seoTitle="Medicare Help in Mamaroneck, NY | Farnham Senior Health"
+  description="Medicare help for Mamaroneck and Larchmont, NY: Medigap, Part D and Medicare Advantage, Westchester prices and local senior resources. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Mamaroneck, the Village of Mamaroneck and the Village of Larchmont."
+  wikiPath="Mamaroneck_(town),_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10543 and 10538)"
+  mapQuery="Mamaroneck, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rye', slug: 'rye' }, { name: 'New Rochelle', slug: 'new-rochelle' }, { name: 'Harrison', slug: 'harrison' }, { name: 'Scarsdale', slug: 'scarsdale' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Mamaroneck and Larchmont, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Mamaroneck, the
+    Village of Mamaroneck and Larchmont. The Mamaroneck library lists free senior benefits help, and the first conversation with me is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people here compare Medicare Supplement, Part D and Medicare Advantage plans. Mamaroneck and Larchmont share the Westchester price region, and the area has three local
+    governments to keep straight.
+  </Fragment>
+
+  <h2>Two villages inside one town</h2>
+  <p>
+    The Village of Larchmont and the Village of Mamaroneck sit inside the Town of Mamaroneck. The Town Center is at 740 West Boston Post Road, and the Town Board governs the
+    unincorporated area. Larchmont Village Hall is at 120 Larchmont Avenue and was built in 1922. The Village of Mamaroneck’s offices are at 123 Mamaroneck Avenue. These are
+    three separate governments, but Medicare treats all three the same. What matters to your plan is your ZIP code, 10543 or 10538.
+  </p>
+
+  <h2>Senior help already in town</h2>
+  <p>
+    The Mamaroneck Public Library, at 136 Prospect Avenue, lists Senior Benefits Information Centers. It says they help people 60 and over understand Medicare health plans and
+    drug coverage. The library also lists Meals on Wheels for homebound seniors in the town and both villages. It also lists At Home On the Sound. That group is for people 60 and over in
+    Mamaroneck, Rye Neck and Larchmont. The Larchmont Public Library is at 121 Larchmont Avenue.
+  </p>
+  <p>
+    The Town of Mamaroneck Senior Center is at 1288 Boston Post Road, and the town lists its phone as 914-834-8840. Westchester County’s directory files it under Larchmont. Call
+    first for hours and programs.
+  </p>
+  <p>
+    Westchester County’s <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists a Medicare
+    Information Line at (914) 813-6100. It also lists free Medicare Basics 101 sessions at the County Office Building in Mount Vernon. I teach no-cost Medicare 101 classes by
+    Zoom, so see the <a href="/events">classes page</a> if you would rather stay home.
+  </p>
+
+  <h2>Which hospital works with your plan</h2>
+  <p>
+    A hospital I can name for this area is Montefiore New Rochelle Hospital, in New Rochelle. How your plan treats it depends on the
+    plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Working with me from the harbor towns</h2>
+  <p>
+    Mamaroneck Harbor is on Long Island Sound, and the Village of Mamaroneck lists its Beach Pavilion at Harbor Island Park. I meet by phone or Zoom, so you do not need to travel.
+    We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and in a heavy-care year.
+  </p>
+  <p>
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan, see
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Mamaroneck’s ZIP code, 10543, and Larchmont’s, 10538, both start with 105. That puts you in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Tuckahoe in?',
+    a: 'Tuckahoe ZIP code 10707 starts with 107, which puts you in the state’s Westchester region. That region covers ZIP codes starting with 105 to 109. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Tuckahoe?',
+    a: 'I did not find a hospital inside the village. NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville, the next village. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the hospital and your doctors by name in the plan’s network.',
+  },
+  {
+    q: 'Is there a seniors group in Tuckahoe?',
+    a: 'Yes. Tuckahoe Senior Citizens meet Tuesdays and Thursdays at Fr. Fata Hall at Assumption Church, 125 Wallace Street. Membership is open to ZIP codes 10707, 10708 and 10709.',
+  },
+  {
+    q: 'Does Tuckahoe have its own library?',
+    a: 'Yes. The Tuckahoe Public Library is at 71 Columbus Avenue, and the village lists it on its website. The village also runs a community center.',
+  },
+];
+---
+
+<TownPage
+  name="Tuckahoe"
+  slug="tuckahoe"
+  county="westchester"
+  seoTitle="Medicare Help in Tuckahoe, NY | Farnham Senior Health"
+  description="Medicare help for Tuckahoe, NY: Medigap, Part D and Medicare Advantage, Westchester prices and the village seniors group. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Tuckahoe."
+  wikiPath="Tuckahoe,_New_York"
+  region="westchester"
+  zipPrefixes="107 (for example 10707)"
+  mapQuery="Tuckahoe, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Eastchester', slug: 'eastchester' }, { name: 'Bronxville', slug: 'bronxville' }, { name: 'Yonkers', slug: 'yonkers' }, { name: 'Mount Vernon', slug: 'mount-vernon' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Tuckahoe, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Tuckahoe. The village has its own seniors
+    group, and the hospital I list is in Bronxville. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Tuckahoe compare Medicare Supplement, Part D and Medicare Advantage plans. The village is small, so most local services are close, and the hospital is in the next village.
+  </Fragment>
+
+  <h2>A small village in the Town of Eastchester</h2>
+  <p>
+    The Village Office is at 65 Main Street, ZIP code 10707. The village says it is less than one square mile and has two train stations, Crestwood and Tuckahoe.
+    It describes itself as having grown from a marble quarry mining town of the 1800s. The village also has a Historic Preservation Commission.
+    Tuckahoe sits in the Town of Eastchester, and my <a href="/service-areas/eastchester">Eastchester page</a> covers the town side.
+  </p>
+
+  <h2>Tuckahoe Senior Citizens</h2>
+  <p>
+    The village website links to Tuckahoe Senior Citizens. The group meets Tuesdays and Thursdays at Fr. Fata Hall at Assumption Church, 125 Wallace Street.
+    Its programs include art, bingo, exercise, tai chi, line dancing and weekly lectures on topics such as legal issues and health. Membership is open to ZIP codes 10707, 10708 and 10709.
+    The group runs September through July, so call before you visit.
+    The Center at Lake Isle in Eastchester, which the Bronxville village site lists, also offers transportation to residents of Tuckahoe.
+  </p>
+
+  <h2>Library and community center</h2>
+  <p>
+    The Tuckahoe Public Library is at 71 Columbus Avenue. It lists health and medicine among its research databases. The village also runs a Community Center with an open gym and recreation programs.
+    I do not know of a Medicare program at either place, so use them for local activities, not plan advice.
+  </p>
+
+  <h2>Where hospital care is</h2>
+  <p>
+    I did not find a hospital inside Tuckahoe. NewYork-Presbyterian Westchester is at 55 Palmer Avenue in Bronxville, the next village. It was named NewYork-Presbyterian Lawrence Hospital until 2022.
+    Here is how each plan type treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> has the full comparison. If you take regular medications, see <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free county help, and how I work with you</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services teaches a free
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare Basics 101 workshop</a>
+    at the County Office Building in Mount Vernon. Its Medicare Information Line is (914) 813-6100.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Tuckahoe’s ZIP code, 10707, starts with 107, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

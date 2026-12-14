@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Otisville in?',
+    a: 'Otisville ZIP code 10963 starts with 109, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code, not your county. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in the Village of Otisville?',
+    a: 'I could not confirm a hospital in the village. The one I verified for this part of Orange County is Garnet Health Medical Center, 707 East Main Street, Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Is the village hall the same as the Town of Mount Hope office?',
+    a: 'No. Village Hall is at 66 Highland Avenue. The Town of Mount Hope’s town hall is at 1706 Route 211W. Both use the 10963 ZIP code.',
+  },
+  {
+    q: 'Can you meet with me if I live in Otisville?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so you do not need to travel to see me.',
+  },
+];
+---
+
+<TownPage
+  name="Otisville"
+  slug="otisville"
+  county="orange"
+  seoTitle="Medicare Help in Otisville, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Otisville, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, hospital choice and free counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Otisville, inside the Town of Mount Hope."
+  wikiPath="Otisville,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10963)"
+  mapQuery="Otisville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Hope', slug: 'mount-hope' }, { name: 'Middletown', slug: 'middletown' }, { name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Minisink', slug: 'minisink' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Otisville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Otisville and the Town of
+    Mount Hope around it. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Otisville compare Medicare Supplement, Part D and Medicare Advantage plans. Otisville is a village inside the Town of
+    <a href="/service-areas/mount-hope">Mount Hope</a>, and I could not confirm a hospital within the village, so hospital choice shapes the plan decision.
+  </Fragment>
+
+  <h2>The village on Highland Avenue</h2>
+  <p>
+    The Village of Otisville sits in the Shawangunk Valley of western Orange County. The village website says the area was first settled around 1816. It says the
+    name honors Isaac Otis, an early merchant. The village was incorporated in 1921.
+  </p>
+  <p>
+    Village Hall is at 66 Highland Avenue, Otisville, NY 10963. The village site lists the Otisville Fire Department at the same address. The village runs its own
+    clerk’s office, building inspector, public works and water department. It also has a Park Committee, a planning board and a zoning board of appeals.
+  </p>
+  <p>
+    The Town of Mount Hope is a separate government. Its town hall is at 1706 Route 211W, Otisville, NY 10963.
+  </p>
+
+  <h2>Hospitals and your plan choice</h2>
+  <p>
+    I could not confirm a hospital inside the village. The hospital I verified for this part of Orange County is Garnet Health Medical Center, at 707 East Main Street in
+    Middletown. I have not measured the drive from your door, so check it for yourself before you choose a plan. How each plan type treats a hospital differs.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York runs HIICAP, a free Medicare counseling program. The state
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP page</a>
+    lists a helpline, 1-800-701-0501. The helpline asks for your county and routes you to the local program, which in Orange County is the Office for the Aging.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Otisville</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Otisville’s ZIP code, 10963, starts with 109, so you fall in the Westchester price region. Your region comes from your ZIP code, not your county. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is
+      what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

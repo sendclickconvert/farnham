@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Millerton and the Town of North East in?',
+    a: 'Millerton ZIP code 12546 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Millerton?',
+    a: 'I did not verify one in town. Sharon Hospital is at 50 Hospital Hill Road in Sharon, Connecticut, and Northern Dutchess Hospital is at 6511 Springbrook Avenue in Rhinebeck. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Does Millerton have a senior center?',
+    a: 'Yes. The county’s Millerton Friendship Center is at 28 Century Boulevard, in the Millerton Library Annex. The county lists hours of Monday to Thursday, 9 a.m. to 2 p.m.',
+  },
+  {
+    q: 'Do you help people in the village and the rest of the town?',
+    a: 'Yes. The Village of Millerton and the Town of North East are separate governments, but your Medicare benefits are the same in both. I meet by phone or Zoom screen-share, so it does not matter where you live.',
+  },
+];
+---
+
+<TownPage
+  name="North East"
+  slug="north-east"
+  county="dutchess"
+  seoTitle="Medicare Help in North East & Millerton, NY | Farnham"
+  description="Local Medicare help for North East and Millerton, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of North East and the Village of Millerton."
+  wikiPath="North_East,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12546)"
+  mapQuery="Millerton, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Amenia', slug: 'amenia' }, { name: 'Pine Plains', slug: 'pine-plains' }, { name: 'Washington', slug: 'washington' }, { name: 'Stanford', slug: 'stanford' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in North East and Millerton, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of North East and the
+    Village of Millerton. The county runs a Friendship Center in Millerton, and I verified hospitals in Sharon, Connecticut and Rhinebeck. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in North East and Millerton compare Medicare Supplement, Part D and Medicare Advantage plans. Millerton is in the northeastern corner of Dutchess County, so your
+    hospital choice may be in Connecticut.
+  </Fragment>
+
+  <h2>Two governments, one ZIP code</h2>
+  <p>
+    The Town of North East was formed on March 7, 1788. Its Town Hall is at 19 North Maple Avenue in Millerton. The Village of Millerton was incorporated in 1875 and has its own
+    Village Hall at 5933 North Elm Avenue. The town’s website says the village was named for Sidney Miller, a civil engineer who brought the railroad to Millerton in 1851. The two
+    governments handle taxes, permits and parks. Neither one affects your Medicare coverage. Your ZIP code, 12546, only sets your Medigap price region.
+  </p>
+
+  <h2>Hospitals for people in North East</h2>
+  <p>
+    I did not verify a hospital inside the town. I did verify two others. Sharon Hospital is at 50 Hospital Hill Road in Sharon, Connecticut. Northern Dutchess Hospital is at 6511 Springbrook
+    Avenue in Rhinebeck. The federal Medicare hospital data lists both as acute care hospitals. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether each hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free help and services in Millerton</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. Its hotline is 845-486-2566. The county also holds Navigating Medicare workshops.
+  </p>
+  <p>
+    Millerton is one of eight places with a county Friendship Center. Yours is at 28 Century Boulevard, in the Millerton Library Annex. The North East-Millerton Library
+    is at 75 Main Street. The North East Community Center is at 51 South Center Street, and the town’s transportation page lists an NECC Dial-a-Ride service. The town lists a farmers
+    market at 6 Dutchess Avenue on Saturdays in season. Taconic State Park’s Rudd Pond area is in the northern part of the town.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in North East</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Millerton’s ZIP code, 12546, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,106 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Croton-on-Hudson in?',
+    a: 'Croton-on-Hudson ZIP code 10520 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Croton-on-Hudson?',
+    a: 'I found no hospital in the village. NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. Medigap lets you use any hospital that accepts Medicare, and Medicare Advantage uses a network you check by name.',
+  },
+  {
+    q: 'What senior programs does the village run?',
+    a: 'The Recreation Department serves adults 60 and older with classes, trips and a free Tuesday shopping bus for village residents. Call the Seniors office at 914-271-5804. The village pages I read do not list ongoing Medicare counseling.',
+  },
+  {
+    q: 'Do you help people in Croton-on-Hudson who live in the Town of Cortlandt?',
+    a: 'Yes. I help people in the village and in the surrounding Town of Cortlandt. I meet by phone or Zoom, so the municipal line does not change how I work.',
+  },
+];
+---
+
+<TownPage
+  name="Croton-on-Hudson"
+  slug="croton-on-hudson"
+  county="westchester"
+  seoTitle="Medicare Help in Croton-on-Hudson | Farnham Senior Health"
+  description="Medicare help for Croton-on-Hudson, NY: Medigap, Part D and Medicare Advantage, Westchester prices, village senior programs. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Croton-on-Hudson, by phone or Zoom."
+  wikiPath="Croton-on-Hudson,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10520)"
+  mapQuery="Croton-on-Hudson, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Cortlandt', slug: 'cortlandt' }, { name: 'Ossining', slug: 'ossining' }, { name: 'Peekskill', slug: 'peekskill' }, { name: 'Yorktown', slug: 'yorktown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Croton-on-Hudson, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Croton-on-Hudson,
+    ZIP code 10520. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Croton-on-Hudson compare Medicare Supplement, Part D and Medicare Advantage plans. The village has its own senior recreation office, and I help with the
+    insurance side.
+  </Fragment>
+
+  <h2>A village on the Hudson, inside the Town of Cortlandt</h2>
+  <p>
+    Village Hall is the Stanley H. Kellerhouse Municipal Building at 1 Van Wyck Street. It is open weekdays from 8:30 a.m. to 4:00 p.m. The county’s senior directory lists
+    Croton-on-Hudson on its own and adds a pointer to the Town of Cortlandt. The village owns and runs the parking lot at the Croton-Harmon train station at Veterans Plaza.
+  </p>
+  <p>
+    Croton Point Park is a 508-acre peninsula on the east shore of the Hudson, at 1A Croton Point Avenue. It has a
+    nature center and historic wine cellars thought to be among the oldest in New York State. Croton Gorge Park, at 350 Yorktown Road, sits at the base of the New Croton
+    Dam. Work on the dam began in 1893, and it was finished in 1907. Van Cortlandt Manor, at 525 South Riverside Avenue, is a National Historic Landmark.
+  </p>
+
+  <h2>Senior programs in the village</h2>
+  <p>
+    The Recreation Department offers adults 60 and older classes, special events and trips. Registration opened December 1 for Winter 2027, with priority for village and school
+    district residents. The Local Shopping Bus runs every Tuesday from 9:30 a.m. to noon. It is free for village residents 60 and older, who must apply first. It picks you up at
+    home and goes to ShopRite, the Croton post office and local banks. The village Seniors office is at 914-271-5804.
+  </p>
+  <p>
+    This fall the village senior page listed a Demystifying Medicare workshop. It also links to resources for older adults, including Croton Caring at 914-271-4979. For
+    ongoing free counseling, call the county’s Medicare Information Line at (914) 813-6100. Certified HIICAP counselors help by phone or at sites around the county. The county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> lists free Medicare 101 classes. I
+    hold no-cost Medicare 101 classes of my own. See the <a href="/events">classes page</a>.
+  </p>
+
+  <h2>The library and the ambulance corps</h2>
+  <p>
+    Croton Free Library is at 171 Cleveland Drive. Croton EMS, a volunteer service backed by paid staff, works from 30 Wayne Street. It separated from the Croton Fire Department in
+    2008. It also covers the Mount Airy-Quaker Bridge Fire Protection District in Cortlandt, and it answered over 1,000 calls in 2025.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital inside the village. NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor, ZIP code 10567. The state’s facility
+    list also shows a physical therapy site of that hospital at 420 South Riverside Avenue in Croton. That site is an extension clinic, not a hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital, the clinic and each doctor by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Working with me from Croton-on-Hudson</h2>
+  <p>
+    I meet by phone or Zoom. I check your doctors, your hospital and your medications against each plan. Then I show you the cost in a quiet year and in a heavy-care year. If you
+    are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Croton-on-Hudson’s ZIP code, 10520, starts with 105, so you fall in the Westchester price region. A
+      <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> costs less each month than a standard Plan G, and it has a yearly deductible. Here is what
+      the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pelham Manor in?',
+    a: 'Pelham Manor’s ZIP code, 10803, starts with 108, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Pelham Manor?',
+    a: 'I did not find one in the village. I verified Montefiore New Rochelle Hospital at 16 Guion Place in New Rochelle, and Montefiore Mount Vernon Hospital at 12 North 7th Avenue in Mount Vernon. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the hospital and your doctors by name in the network.',
+  },
+  {
+    q: 'Does the Town of Pelham have a senior program?',
+    a: 'Yes. The Town lists a Senior Advocate office at 20 Fifth Avenue for Pelham residents age 55 and over, at (914) 738-5004. Its page does not mention Medicare counseling, so call the county Medicare line at (914) 813-6100 for that.',
+  },
+  {
+    q: 'Is Pelham Manor the same as the Town of Pelham?',
+    a: 'No. Pelham Manor is a village inside the Town of Pelham, and each has its own offices. your Medicare benefits are the same in both, and I meet by phone or Zoom wherever you live.',
+  },
+];
+---
+
+<TownPage
+  name="Pelham Manor"
+  slug="pelham-manor"
+  county="westchester"
+  seoTitle="Medicare Help in Pelham Manor, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Pelham Manor, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Town of Pelham senior help. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Pelham Manor, in the Town of Pelham."
+  wikiPath="Pelham_Manor,_New_York"
+  region="westchester"
+  zipPrefixes="108 (for example 10803)"
+  mapQuery="Pelham Manor, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Pelham', slug: 'pelham' }, { name: 'New Rochelle', slug: 'new-rochelle' }, { name: 'Mount Vernon', slug: 'mount-vernon' }, { name: 'Eastchester', slug: 'eastchester' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pelham Manor, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Pelham Manor. The Town of
+    Pelham runs a senior program that you can use alongside my help. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pelham Manor compare Medicare Supplement, Part D and Medicare Advantage plans. The village is part of the Town of Pelham, and its ZIP code, 10803, falls in the
+    state’s Westchester price region.
+  </Fragment>
+
+  <h2>The village and the town</h2>
+  <p>
+    Pelham Manor is a village inside the <a href="/service-areas/pelham">Town of Pelham</a>. The Town’s website says the village was incorporated in 1891, and that Prospect Hill
+    Village was the last area to join it, in 1915. Village Hall is at 4 Penfield Place and is open weekdays, 9:00 a.m. to 4:30 p.m. In summer, from Memorial Day through Labor Day, it
+    opens at 8:30 a.m. and closes at 4:00 p.m. The village number is (914) 738-8820. The Town of Pelham has its own Town Hall at 34 Fifth Avenue. Some services sit with the village
+    and some with the town, so it helps to know which office to call.
+  </p>
+
+  <h2>Bolton Priory and the library</h2>
+  <p>
+    Bolton Priory, at 7 Priory Lane, is on the National Register of Historic Places. The National Park Service lists 1838 as its year of significance. The Town of Pelham Public
+    Library is at 530 Colonial Avenue. It offers public computers you can reserve, and printing from your own device. Both are useful if you want to look up a plan, print a form or
+    scan a document before we talk.
+  </p>
+
+  <h2>Hospitals in the next towns</h2>
+  <p>
+    I did not find a hospital inside the village. I verified two close by: Montefiore New Rochelle Hospital at 16 Guion Place in New Rochelle, and Montefiore Mount Vernon Hospital at
+    12 North 7th Avenue in Mount Vernon. Here is how each plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Town of Pelham lists a Senior Advocate office at the Richard J. Daronco Town House, 20 Fifth Avenue, for Pelham residents age 55 and over. The number is (914) 738-5004.
+    The page describes a Resident Emergency Assistance List, a Senior Citizen Medical Van for non-emergency rides to appointments, and a Senior Citizens Club that meets on Mondays.
+    It does not mention Medicare counseling. For that, Westchester County’s Department of Senior Programs and Services runs a
+    <a href="https://seniorcitizens.westchestercountyny.gov/senior-programs-and-services/contact-us" rel="nofollow noopener" target="_blank">Medicare Information Line</a>
+    at (914) 813-6100. Call the Town to confirm that your address in the village qualifies for its programs.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Pelham Manor</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pelham Manor’s ZIP code, 10803, starts with 108, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

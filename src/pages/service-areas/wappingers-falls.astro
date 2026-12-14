@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Wappingers Falls in?',
+    a: 'Wappingers Falls ZIP code 12590 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Wappingers Falls?',
+    a: 'The county’s hospital list shows Vassar Brothers Medical Center at 45 Reade Place and Mid Hudson Regional Hospital at 241 North Road, both in Poughkeepsie. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether the hospital and your doctors are in the network.',
+  },
+  {
+    q: 'Does the county have a senior center in Wappingers Falls?',
+    a: 'The county’s list of Senior Friendship Centers shows no site in Wappingers Falls. The Poughkeepsie center is at 114 Delafield Street, and the East Fishkill center is at 890 Route 82 in Hopewell Junction.',
+  },
+  {
+    q: 'Should I call the village or the town about Medicare?',
+    a: 'Neither runs Medicare, so call me or the county counseling program. Village Hall handles village matters such as water and garbage. I meet by phone or Zoom, so where you live inside the village does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Wappingers Falls"
+  slug="wappingers-falls"
+  county="dutchess"
+  seoTitle="Medicare Help in Wappingers Falls, NY | Farnham Medicare"
+  description="Medicare help for the Village of Wappingers Falls, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Wappingers Falls, inside the Town of Wappinger."
+  wikiPath="Wappingers_Falls,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12590)"
+  mapQuery="Village of Wappingers Falls, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Wappinger', slug: 'wappinger' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'Fishkill', slug: 'fishkill' }, { name: 'East Fishkill', slug: 'east-fishkill' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Village of Wappingers Falls, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for village residents. The
+    county’s hospital list shows two hospitals in Poughkeepsie. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Wappingers Falls choose Medicare coverage. The village sits inside the Town of Wappinger and is priced in the state’s Mid-Hudson region.
+  </Fragment>
+
+  <h2>A village with its own hall on South Avenue</h2>
+  <p>
+    Village Hall is at 2582 South Avenue, Wappingers Falls, NY 12590, and is open weekdays. The village runs its own water service, a residential garbage district, building and zoning
+    review, and a village court. For other business, such as changing the address on a tax bill, the village sends residents to the Town of Wappinger. My page on the
+    <a href="/service-areas/wappinger">Town of Wappinger</a> covers the wider town.
+  </p>
+
+  <h2>Old buildings and a village park</h2>
+  <p>
+    The Wappingers Falls Historic District is on the National Register of Historic Places. The listing is roughly bounded by South Avenue and Elm, Main, Park, Walker, Market and McKinley
+    Streets. The Wappingers Historical Society looks after the Mesier Homestead at 2 Spring Street, built around 1742. It offers public tours on select Sundays. Mesier Park hosts
+    village events.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county lists two hospitals in Poughkeepsie: Vassar Brothers Medical Center at 45 Reade Place and Mid Hudson Regional Hospital at 241 North Road. Here is how each plan type treats
+    them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program,
+    and offers Navigating Medicare workshops. Grinnell Library, at 2642 East Main Street, lists Tech Help and free notary service by appointment. That can be useful when you set up an
+    online Medicare account.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in the village</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Wappingers Falls ZIP code 12590 starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

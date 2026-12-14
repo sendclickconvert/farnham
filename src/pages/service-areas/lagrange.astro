@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is LaGrange in?',
+    a: 'LaGrangeville ZIP code 12540 starts with 125, and the Poughkeepsie ZIP code 12603 used by some LaGrange addresses starts with 126. Both fall in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in LaGrange?',
+    a: 'The county’s hospital list shows none in LaGrange. It lists Vassar Brothers Medical Center and MidHudson Regional Hospital in Poughkeepsie. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan depends on its network.',
+  },
+  {
+    q: 'Is there a senior center in LaGrange?',
+    a: 'The town lists a LaGrange Senior Drop-In Center on its Parks and Recreation page, so call the Recreation Office at Town Hall for the address and days. The county’s Tri-Town Friendship Center in Pleasant Valley also serves LaGrange seniors.',
+  },
+  {
+    q: 'My mail says Poughkeepsie. Do you still help me?',
+    a: 'Yes. Some addresses inside the Town of LaGrange use a Poughkeepsie mailing address. I meet by phone or Zoom, so your address does not limit where I can help.',
+  },
+];
+---
+
+<TownPage
+  name="LaGrange"
+  slug="lagrange"
+  county="dutchess"
+  seoTitle="Medicare Help in LaGrange, NY | Farnham Senior Health"
+  description="Medicare help for LaGrange and Lagrangeville, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, senior programs and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of LaGrange, including Lagrangeville."
+  wikiPath="LaGrange,_New_York"
+  region="midHudson"
+  zipPrefixes="125 and 126 (for example 12540 and 12603)"
+  mapQuery="LaGrange, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }, { name: 'Wappinger', slug: 'wappinger' }, { name: 'East Fishkill', slug: 'east-fishkill' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in LaGrange, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of LaGrange, including Lagrangeville.
+    The county’s hospitals are in Poughkeepsie, so how a plan treats them matters. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in LaGrange compare Medicare Supplement, Part D and Medicare Advantage plans. Some LaGrange addresses use a Poughkeepsie ZIP code, so I start by checking which price region you are in.
+  </Fragment>
+
+  <h2>Medicare in LaGrange</h2>
+  <p>
+    Town Hall is at 120 Stringham Road in Lagrangeville, ZIP code 12540. The town’s website says LaGrange uses the Dutchess County Sheriff and the New York State Police. The LaGrange Fire
+    District runs three fire companies. Two of them list Poughkeepsie addresses with ZIP code 12603.
+  </p>
+  <p>
+    The Parks and Recreation page names Freedom Park, LaGrange Park, MacGhee Park, Overlook Park and Stringham Park, plus the LaGrange Trails. The LaGrange Association Library is at 1110 Route 55, and
+    the town’s site lists the LaGrange Historical Society among its community groups.
+  </p>
+
+  <h2>Hospitals near LaGrange</h2>
+  <p>
+    The county’s hospital list names none in LaGrange. It names two in Poughkeepsie: Vassar Brothers Medical Center at 45 Reade Place, and MidHudson Regional Hospital at 241 North Road.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Look up your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior help in and around LaGrange</h2>
+  <p>
+    The town’s Parks and Recreation page lists a LaGrange Senior Drop-In Center and a holiday senior social at Freedom Plains United Presbyterian Church, 1168 Route 55. Ask the Recreation Office
+    at Town Hall for current dates. The county’s Tri-Town Senior Friendship Center, at 1576 Main Street in Pleasant Valley, was opened for seniors from LaGrange, Pleasant Valley and Poughkeepsie.
+  </p>
+  <p>
+    The town’s community page also links to Friends of Seniors, a Catholic Charities program that offers senior transportation. Ask the program whether LaGrange is covered for the ride you need.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. Counseling explains your options. I am a licensed agent, so I can also compare specific plans and prices for your doctors and medications. I teach no-cost Medicare 101
+    classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in LaGrange</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      LaGrange ZIP codes 12540 and 12603 start with 125 and 126, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Milan in?',
+    a: 'Milan ZIP code 12571 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Milan?',
+    a: 'The county’s list of Dutchess hospitals has none in Milan. It does list Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works at any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Is there a county senior center near Milan?',
+    a: 'The Dutchess County Office for the Aging lists no Friendship Center in Milan. It lists one in Red Hook at 59 Fisk Street, open Monday through Friday, 10 am to 2 pm.',
+  },
+  {
+    q: 'My Milan address says Red Hook. Does that change anything?',
+    a: 'Milan Town Hall uses ZIP code 12571, the same ZIP code Red Hook uses. Your ZIP code sets your Medigap price region, so you are in the Mid-Hudson region. I help people in both towns by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Milan"
+  slug="milan"
+  county="dutchess"
+  seoTitle="Medicare Help in Milan, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Milan, NY: Medigap, Part D and Medicare Advantage by phone or Zoom, with Mid-Hudson region prices."
+  subtitle="Plain-English Medicare guidance for the Town of Milan in northern Dutchess County."
+  wikiPath="Milan,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12571)"
+  mapQuery="Milan, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Red Hook', slug: 'red-hook' }, { name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'Pine Plains', slug: 'pine-plains' }, { name: 'Stanford', slug: 'stanford' }, { name: 'Clinton', slug: 'clinton' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Milan, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Milan. Town Hall uses the Red Hook
+    ZIP code, 12571, and the county lists its hospitals in Rhinebeck and Poughkeepsie. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Milan compare Medicare Supplement, Part D and Medicare Advantage plans. Milan is in the Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Wilcox Memorial Town Hall</h2>
+  <p>
+    Milan Town Hall is Wilcox Memorial Town Hall, at 20 Wilcox Circle. The town’s site says Irene Kilmer Wilcox gave it in memory of her husband, Frederick P. Wilcox. The mailing
+    address is Milan, NY 12571, a ZIP code shared with Red Hook. The main phone is 845-758-5133. The town site lists a Veterans Services page, a Town Justice Court and a Transfer
+    Station. Three school districts serve the town: Pine Plains, Red Hook and Rhinebeck Central.
+  </p>
+
+  <h2>Wilcox Park and open land</h2>
+  <p>
+    Wilcox Memorial Park is a Dutchess County park of 614 acres, with 11 miles of hiking trails and seasonal lakes for swimming, boating and fishing. The county’s closest GPS address
+    is 1737 Route 199. The State DEC lists the 715-acre Lafayetteville Multiple Use Area in the Town of Milan. It has no marked trails, and Wilbur Pond is open for fishing and
+    non-motorized paddling.
+  </p>
+
+  <h2>Hospitals and doctors</h2>
+  <p>
+    The Dutchess County list of hospitals shows none in Milan. It does list Northern Dutchess Hospital, at 6511 Springbrook Avenue in Rhinebeck, and Vassar Brothers Medical Center,
+    at 45 Reade Place in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program.
+    Its hotline is 845-486-2566. Milan has no county Friendship Center. The one in Red Hook is at 59 Fisk Street. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Milan</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Milan’s ZIP code, 12571, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

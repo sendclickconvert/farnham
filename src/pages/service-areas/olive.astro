@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Olive in?',
+    a: 'Olive ZIP codes such as 12461, 12481 and 12494 start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Olive?',
+    a: 'I could not confirm a hospital in the town. HealthAlliance Hospital, 105 Mary’s Avenue in Kingston, is one I could confirm. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'What does the Town of Olive offer for seniors?',
+    a: 'The town lists a senior art class for people over 55 on Mondays at the American Legion Hall on Mountain Road in Shokan. It also lists a senior season pass for its pool at Lester S. Davis Park. Call Town Hall at 845-657-8118 for current details.',
+  },
+  {
+    q: 'Do you meet with people in West Shokan and Olivebridge?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so I can help in any hamlet in the town. You do not need to drive anywhere.',
+  },
+];
+---
+
+<TownPage
+  name="Olive"
+  slug="olive"
+  county="ulster"
+  seoTitle="Medicare Help in Olive, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Olive, NY, including Shokan, West Shokan and Olivebridge: Medigap, Part D and Medicare Advantage, Mid-Hudson prices."
+  subtitle="Plain-English Medicare guidance for the Town of Olive, including Shokan, West Shokan, Olivebridge and Boiceville."
+  wikiPath="Olive,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12461, 12481, 12494)"
+  mapQuery="Olive, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Woodstock', slug: 'woodstock' }, { name: 'Shandaken', slug: 'shandaken' }, { name: 'Hurley', slug: 'hurley' }, { name: 'Marbletown', slug: 'marbletown' }, { name: 'Kingston', slug: 'kingston' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Olive, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Shokan, West Shokan,
+    Olivebridge and Boiceville. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Olive compare Medicare plans. The town has no hospital that I could confirm, so it is worth knowing how each plan treats hospitals before you choose.
+  </Fragment>
+
+  <h2>Where the Town of Olive does its business</h2>
+  <p>
+    Town Hall is at 45 Watson Hollow Road in West Shokan, and the number is 845-657-8118. The town’s own pages use four mailing places: Shokan 12481, West Shokan 12494, Olivebridge
+    12461 and Boiceville 12412. All four ZIP codes start with 124, which matters for the price table below.
+  </p>
+  <p>
+    Olive Free Library is at 4033 Route 28-A in West Shokan, and the number is 845-657-2482. The town’s page says the library has a local history museum and a large community
+    room. Olive First Aid Unit, Inc. is based at 19 Church Street in Shokan, and the town says it runs two ambulances around the clock.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital inside the town. HealthAlliance Hospital is at 105 Mary’s Avenue in Kingston, according to the Westchester Medical Center Health Network’s website.
+    Your choice of plan decides how freely you can use it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>What the town offers older residents</h2>
+  <p>
+    The town’s recreation page lists a senior art class for people over 55. It meets Mondays from 10 a.m. to noon at the American Legion Hall on Mountain Road in Shokan. The
+    page also lists a senior season pass for the town pool at Lester S. Davis Park, 45 Watson Hollow Road. The town runs two more parks. They are Grant Avery Park at 39 Bostock
+    Road in Shokan and Leifeld Park on County Route 213 in Olivebridge. Call Town Hall to confirm current times and fees.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The office is at 1003 Development Court in Kingston, and the number is (845) 340-3456. You may use HIICAP, me, or both.
+  </p>
+
+  <h2>How I work with people in Olive</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Olive ZIP codes start with 124, so you fall in the Mid-Hudson price region, the same as Kingston and Woodstock. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

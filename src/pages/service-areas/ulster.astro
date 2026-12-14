@@ -1,0 +1,114 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is the Town of Ulster in?',
+    a: 'Lake Katrine ZIP code 12449 and the Kingston ZIP code 12401 both start with 124. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'I have a Kingston mailing address. Am I in the Town of Ulster?',
+    a: 'You may be. The town library at 860 Ulster Avenue and two town fire departments use Kingston addresses. Check with the Town Clerk at (845) 382-2455 if you are unsure. Either way, I help you the same way.',
+  },
+  {
+    q: 'Does the Town of Ulster have its own senior center?',
+    a: 'Yes. The town runs a Senior Center, and Town of Ulster seniors have priority on weekdays. Ask the Town Clerk at (845) 382-2455 for hours and programs. Ulster County also serves a Senior Café lunch at its Senior Hub, 5 Development Court in Kingston.',
+  },
+  {
+    q: 'Which hospital would I use from the Town of Ulster?',
+    a: 'HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is the one I verified. With Medigap you can use any hospital that accepts Medicare. With Medicare Advantage, check whether it is in the plan’s network.',
+  },
+];
+---
+
+<TownPage
+  name="Town of Ulster"
+  slug="ulster"
+  county="ulster"
+  seoTitle="Medicare Help in Town of Ulster, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Ulster, NY, including Lake Katrine and Eddyville: Medigap, Part D, Medicare Advantage and free county counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Ulster, including Lake Katrine. The town is separate from the City of Kingston."
+  wikiPath="Ulster,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12449 and 12401)"
+  mapQuery="Lake Katrine, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Kingston', slug: 'kingston' }, { name: 'Esopus', slug: 'esopus' }, { name: 'Hurley', slug: 'hurley' }, { name: 'Saugerties', slug: 'saugerties' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Ulster, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Lake Katrine, Eddyville
+    and the rest of the town. It is a separate government from the City of Kingston, with its own senior center and library. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Ulster compare Medicare Supplement, Part D and Medicare Advantage plans. Your mailing address may say Kingston or Lake Katrine, and I help
+    you either way.
+  </Fragment>
+
+  <h2>Kingston address, Town of Ulster government</h2>
+  <p>
+    Town Hall is at 1 Town Hall Drive in Lake Katrine, ZIP code 12449. The Supervisor, the Town Clerk and the Police Department all use that address. The Town Clerk’s office
+    is open Monday through Friday, 8 AM to 4 PM, at (845) 382-2455. The clerk issues transfer station permits and collects town fees.
+  </p>
+  <p>
+    Many town addresses say Kingston, ZIP code 12401, even though the town is its own municipality. The Town of Ulster Public Library is at 860 Ulster Avenue, and the Ulster
+    Hose fire department is at 830 Ulster Avenue. The town lists five fire districts: Bloomington, East Kingston, Ruby, Spring Lake and Ulster Hose.
+  </p>
+
+  <h2>The senior center and the library</h2>
+  <p>
+    The town runs its own Senior Center. Its rental application says Town of Ulster seniors have priority on the weekday schedule, and the building holds up to 99 people.
+    The town’s pages give no street address or program list, so call the Town Clerk to ask about hours and activities.
+  </p>
+  <p>
+    The library’s hours are Monday 10 AM to 4 PM, Tuesday and Thursday noon to 7 PM, and Wednesday, Friday and Saturday 10 AM to 3 PM. It is closed on Sunday.
+    The number is (845) 338-7881.
+  </p>
+
+  <h2>The Hudson, the creeks and the parks</h2>
+  <p>
+    The town’s recreation page lists Robert Post Park, with two pavilions, a playground and a fishing platform. Charles Rider Park has a Hudson River boat launch off Ulster
+    Landing Road. The Orlando Street Ballpark has two fields and a basketball court. Other launches are on Creeklocks Road, off Route 213 south of Eddyville, and on Sandy Road
+    near the Route 28 and Thruway traffic circle. Boat launch permits come from the Town Clerk.
+  </p>
+
+  <h2>Which hospital, and how each plan treats it</h2>
+  <p>
+    The town’s website lists no hospital. HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston, is the one I verified, and it belongs to the Westchester Medical Center
+    Health Network. Here is how each plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check HealthAlliance and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. See
+    <a href="/services/prescription-drug-plans">Part D drug plans</a> if you take regular medications.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s
+    free Medicare counseling program. Counselors meet people at 1003 Development Court in Kingston. Call (845) 340-3456 to book. The county’s Senior Hub, at 5 Development Court,
+    serves a community lunch on Mondays and Wednesdays at noon. Reservations are required at (845) 443-8836.
+  </p>
+  <p>
+    I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in the Town of Ulster</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare each option in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Lake Katrine’s ZIP code, 12449, and the Kingston ZIP code, 12401, both start with 124. You fall in the Mid-Hudson price region, the
+      same as the City of Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for
+      your region.
+    </p>
+  </Fragment>
+</TownPage>

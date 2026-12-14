@@ -1,0 +1,110 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is South Blooming Grove in?',
+    a: 'The village uses ZIP codes 10950 and 10914. Both start with 109, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code, not your county.',
+  },
+  {
+    q: 'My mail says Monroe. Am I in the Village of Monroe?',
+    a: 'Not necessarily. Village Hall uses a Monroe mailing address, but the village sits in the Town of Blooming Grove. Your plan price depends on your ZIP code, so check the ZIP on your mail.',
+  },
+  {
+    q: 'Is there a hospital in South Blooming Grove?',
+    a: 'I could not confirm a hospital in the village. The one I verified at a street address is Garnet Health Medical Center, 707 East Main Street, Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Does the town offer rides to doctor visits?',
+    a: 'The Town of Blooming Grove runs a senior bus for residents over 60, and its page names South Blooming Grove. Call 845-496-4411 on a weekday, with 24 hours’ notice, to reserve a seat.',
+  },
+];
+---
+
+<TownPage
+  name="South Blooming Grove"
+  slug="south-blooming-grove"
+  county="orange"
+  seoTitle="Medicare Help in South Blooming Grove, NY | Farnham"
+  description="Medicare help for the Village of South Blooming Grove, NY: Medigap, Part D, Medicare Advantage, Westchester-region prices, senior bus, free counseling."
+  subtitle="Plain-English Medicare guidance for the Village of South Blooming Grove, inside the Town of Blooming Grove."
+  wikiPath="South_Blooming_Grove,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10950 and 10914)"
+  mapQuery="South Blooming Grove, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Blooming Grove', slug: 'blooming-grove' }, { name: 'Washingtonville', slug: 'washingtonville' }, { name: 'Monroe', slug: 'monroe' }, { name: 'Woodbury', slug: 'woodbury' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in South Blooming Grove, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of South Blooming
+    Grove and the Town of Blooming Grove around it. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of South Blooming Grove compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits in the Town of
+    <a href="/service-areas/blooming-grove">Blooming Grove</a>, and I could not confirm a hospital inside it, so hospital access is part of every plan choice.
+  </Fragment>
+
+  <h2>A village with a Monroe address</h2>
+  <p>
+    The Village of South Blooming Grove was incorporated on July 14, 2006. It lies in the Town of Blooming Grove, but Village Hall has a Monroe mailing address:
+    811 Route 208, Monroe, NY 10950. The village website lists two ZIP codes, 10950 and 10914. That mix matters for you. Your ZIP code, not the name on your mail, decides
+    your Medigap price region.
+  </p>
+  <p>
+    The village runs its own departments. Its website lists a building department, a water department, a sewer department and garbage and recycling. The village clerk keeps
+    village records, registers births and deaths and serves as a notary. The village also has a planning board and a zoning board of appeals. Police and the justice court are
+    listed on separate sites.
+  </p>
+
+  <h2>Help from the Town of Blooming Grove</h2>
+  <p>
+    The Town of Blooming Grove’s town hall is at 6 Horton Road, Blooming Grove, NY 10914. The town runs a Senior/Nutrition Center at 49 Station Road, Salisbury Mills. Lunch
+    is served there on Tuesdays, Thursdays and Fridays at noon, and you call to reserve. The town page ties the meals to the Orange County Senior Dining Program for people 60 and
+    over.
+  </p>
+  <p>
+    The town senior bus serves residents over 60, and its page names the Village of South Blooming Grove. The posted schedule includes doctor-appointment runs on weekdays. Call
+    845-496-4411 on a weekday with 24 hours’ notice. Riders are asked to donate $1.00 each way. A bus run to a doctor is useful, but it does not tell you which doctors a plan
+    covers. I help with that part.
+  </p>
+
+  <h2>Hospitals and your plan choice</h2>
+  <p>
+    I could not confirm a hospital inside the village. The hospital I verified at a street address is Garnet Health Medical Center, at 707 East Main Street in Middletown. I
+    have not measured the drive from your door, so check it yourself.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York runs HIICAP, a free Medicare counseling program. The state
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP page</a>
+    lists a helpline, 1-800-701-0501. The helpline asks for your county and routes you to the local program.
+  </p>
+  <p>
+    The Moffat Library in Washingtonville, at 6 West Main Street, is the library the town site lists for the area. The Monroe Free Library is at 44 Millpond Parkway. I teach
+    no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in South Blooming Grove</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The village uses ZIP codes 10950 and 10914. Both start with 109, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for
+      your region.
+    </p>
+  </Fragment>
+</TownPage>

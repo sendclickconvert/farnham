@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Buchanan in?',
+    a: 'Buchanan’s ZIP code, 10511, starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Buchanan?',
+    a: 'I did not find one in the village. I verified NewYork-Presbyterian Hudson Valley Hospital at 1980 Crompond Road in Cortlandt Manor. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the hospital and your doctors by name in the network.',
+  },
+  {
+    q: 'Does Buchanan have a senior program?',
+    a: 'The village lists a Senior Citizens Club and a senior citizens consultant, Susan Giuliano, at (914) 293-8392. Its page does not describe Medicare counseling, so call the county Medicare line at (914) 813-6100 for that.',
+  },
+  {
+    q: 'Is Buchanan the same as the Town of Cortlandt?',
+    a: 'No. Buchanan is a village inside the Town of Cortlandt, with its own offices at 236 Tate Avenue. your Medicare benefits are the same in both, and I meet by phone or Zoom wherever you live.',
+  },
+];
+---
+
+<TownPage
+  name="Buchanan"
+  slug="buchanan"
+  county="westchester"
+  seoTitle="Medicare Help in Buchanan, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Buchanan, NY: Medigap, Part D and Medicare Advantage, Westchester prices, nearby hospital and local senior contacts."
+  subtitle="Plain-English Medicare guidance for the Village of Buchanan, in the Town of Cortlandt."
+  wikiPath="Buchanan,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10511)"
+  mapQuery="Buchanan, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Cortlandt', slug: 'cortlandt' }, { name: 'Peekskill', slug: 'peekskill' }, { name: 'Croton-on-Hudson', slug: 'croton-on-hudson' }, { name: 'Yorktown', slug: 'yorktown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Buchanan, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Buchanan. The village has its own
+    Senior Citizens Club, and I have verified a hospital in Cortlandt Manor. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Buchanan compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits inside the Town of Cortlandt, and its ZIP code, 10511, falls in the
+    state’s Westchester price region.
+  </Fragment>
+
+  <h2>A small village with its own offices</h2>
+  <p>
+    Buchanan is a village inside the <a href="/service-areas/cortlandt">Town of Cortlandt</a>. The village website says it was created on June 19, 1928. Its Municipal Building is at
+    236 Tate Avenue, open weekdays from 8:30 a.m. to 4:30 p.m., and the phone is (914) 737-1033. The
+    village history page says the hamlet was renamed Buchanan in 1890, when a post office opened, and that Consolidated Edison bought Indian Point Park in 1954 to build an atomic
+    power plant.
+  </p>
+
+  <h2>What the village runs for residents</h2>
+  <p>
+    Buchanan has its own Recreation Department and its own village pool. It also lists a Senior Citizens Club and a senior citizens consultant, Susan Giuliano, at (914) 293-8392.
+    The village page does not say when the club meets or what it offers, so call her for details. The village pool page for the 2026 season lists free admission for club members.
+  </p>
+
+  <h2>The hospital and the library</h2>
+  <p>
+    I did not find a hospital inside the village. NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor and says it is open 24 hours a day, every
+    day. The Hendrick Hudson Free Library is at 185 Kings Ferry Road in Montrose, according to the Town of Cortlandt. Here is how each plan treats the hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and each of your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a
+    <a href="https://seniorcitizens.westchestercountyny.gov/senior-programs-and-services/contact-us" rel="nofollow noopener" target="_blank">Medicare Information Line</a>
+    at (914) 813-6100. The Westchester Library System has listed walk-in Medicare counseling at the John C. Hart Memorial Library, 1130 East Main Street in Shrub Oak, and at the
+    Albert Capellini Community Center, 1974 Commerce Street in Yorktown Heights. Neither is in Buchanan, so check the current dates before you go.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Buchanan</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Buchanan’s ZIP code, 10511, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

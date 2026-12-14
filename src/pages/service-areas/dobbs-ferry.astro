@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Dobbs Ferry in?',
+    a: 'Dobbs Ferry ZIP code 10522 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Dobbs Ferry?',
+    a: 'I could not confirm a hospital inside the village from an official source. Phelps Hospital, at 701 North Broadway in Sleepy Hollow, is one Westchester hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Where is the Dobbs Ferry senior center?',
+    a: 'Westchester County lists the Dobbs Ferry Senior Citizens Center at 60 Palisade Street, phone (914) 693-0787. It also lists Sacred Heart Seniors at 18 Bellwood Avenue.',
+  },
+  {
+    q: 'Do I have to travel to meet you?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can stay home in Dobbs Ferry. The first conversation is no-cost.',
+  },
+];
+---
+
+<TownPage
+  name="Dobbs Ferry"
+  slug="dobbs-ferry"
+  county="westchester"
+  seoTitle="Medicare Help in Dobbs Ferry, NY | Farnham Senior Health"
+  description="Medicare help for Dobbs Ferry, NY: Medigap, Part D and Medicare Advantage, Westchester prices, the senior center and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Dobbs Ferry."
+  wikiPath="Dobbs_Ferry,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10522)"
+  mapQuery="Dobbs Ferry, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Tarrytown', slug: 'tarrytown' }, { name: 'Yonkers', slug: 'yonkers' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Dobbs Ferry, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Dobbs Ferry. The village
+    has a senior center on Palisade Street, and the county lists free Medicare counseling. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Dobbs Ferry compare Medicare Supplement, Part D and Medicare Advantage plans. Dobbs Ferry ZIP code 10522 is in the state’s Westchester price region.
+  </Fragment>
+
+  <h2>Senior help close to Main Street</h2>
+  <p>
+    Village Hall is at 112 Main Street, and Dobbs Ferry Public Library is at 55 Main Street. Westchester County lists the Dobbs Ferry Senior Citizens Center at 60 Palisade Street,
+    phone (914) 693-0787, and Sacred Heart Seniors at 18 Bellwood Avenue. Ask each one for its current schedule.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. The Westchester Library System lists walk-in help from
+    <a href="https://seniors.westchesterlibraries.org/senior-benefits/" rel="nofollow noopener" target="_blank">HIICAP-certified counselors</a>
+    at several libraries, including the Greenburgh Public Library at 300 Tarrytown Road in Elmsford. Its list had no site in Dobbs Ferry, so check the page for current dates and places.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>The hospital question</h2>
+  <p>
+    I could not confirm a hospital inside Dobbs Ferry from an official source, so I will not guess. Phelps Hospital, at 701 North Broadway in Sleepy Hollow, is one Westchester
+    hospital I verified. Here is how each plan type treats any hospital you use.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The aqueduct and the college</h2>
+  <p>
+    The Old Croton Aqueduct State Historic Park runs through the village, and its visitor center and museum is the Keeper’s House. The park office is at 15 Walnut Street. New York State
+    says the trail is free to use and was named a National Historic Landmark in 1992. Mercy University has its Dobbs Ferry campus at 555 Broadway.
+  </p>
+
+  <h2>How I work with people in Dobbs Ferry</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Dobbs Ferry’s ZIP code, 10522, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

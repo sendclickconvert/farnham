@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Pleasant Valley in?',
+    a: 'Pleasant Valley ZIP code 12569 and Salt Point ZIP code 12578 both start with 125. That puts you in the state’s Mid-Hudson region, which comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Pleasant Valley?',
+    a: 'The county’s hospital list shows none in Pleasant Valley. It lists Vassar Brothers Medical Center and MidHudson Regional Hospital in Poughkeepsie. A Medigap plan covers any hospital that accepts Medicare, while a Medicare Advantage plan depends on its network.',
+  },
+  {
+    q: 'Where can seniors meet in Pleasant Valley?',
+    a: 'The town runs a Senior Drop-In Center at Town Hall, 1903 Route 44. The county’s Tri-Town Friendship Center is at 1576 Main Street (US 44). Call ahead, because days and hours can change.',
+  },
+  {
+    q: 'Do you help people in Salt Point and the rest of the town?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so where you live in town does not matter. Medicare treats every address in Pleasant Valley the same way.',
+  },
+];
+---
+
+<TownPage
+  name="Pleasant Valley"
+  slug="pleasant-valley"
+  county="dutchess"
+  seoTitle="Medicare Help in Pleasant Valley, NY | Farnham Senior Health"
+  description="Medicare help for Pleasant Valley, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, senior centers and free counseling. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Pleasant Valley, including Salt Point."
+  wikiPath="Pleasant_Valley_(town),_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12569 and 12578)"
+  mapQuery="Pleasant Valley, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'LaGrange', slug: 'lagrange' }, { name: 'Hyde Park', slug: 'hyde-park' }, { name: 'Rhinebeck', slug: 'rhinebeck' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Pleasant Valley, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Pleasant Valley.
+    The town has a senior drop-in center, the county runs a Friendship Center on Main Street, and the hospitals are in Poughkeepsie. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Pleasant Valley and Salt Point compare Medicare Supplement, Part D and Medicare Advantage plans. The county lists no hospital in town, so it
+    helps to know how each plan type treats the ones nearby.
+  </Fragment>
+
+  <h2>Medicare in Pleasant Valley</h2>
+  <p>
+    Town Hall is at 1903 Route 44, ZIP code 12569. The town’s website lists two post offices: Pleasant Valley at 1612 Main Street and Salt Point at 59 Cottage Street, ZIP code 12578.
+    It links to the Arlington School District for local schools, and the Pleasant Valley Free Library is at 1584 Main Street.
+  </p>
+  <p>
+    The town’s parks page names Bower Park, Cady Field and Park, Helen Aldrich Park, and the Mill Site Museum and Memorial Park. It also lists James Baird State Park, which has a Pleasant Valley
+    mailing address and 590 acres, according to New York State Parks. According to Wikipedia, the Bloomvale Historic District, listed on the National Register of Historic Places in 1991, lies mostly in the town.
+  </p>
+
+  <h2>Two senior centers</h2>
+  <p>
+    The town’s Senior Drop-In Center meets at Town Hall, 1903 Route 44. The town’s website lists Tuesdays and Fridays from 10 a.m. to 2 p.m. and says it serves seniors from Pleasant Valley, LaGrange
+    and nearby towns. It offers talks on health, transportation, nutrition and similar topics.
+  </p>
+  <p>
+    The county’s Tri-Town Senior Friendship Center is at 1576 Main Street (US 44), and its phone number is 845-275-8565. The Office for the Aging opened it in 2021 for seniors from LaGrange, Pleasant
+    Valley and Poughkeepsie. Call before you go, because both centers can change their days.
+  </p>
+
+  <h2>Hospitals near Pleasant Valley</h2>
+  <p>
+    The county’s hospital list names two in Poughkeepsie: Vassar Brothers Medical Center at 45 Reade Place, and MidHudson Regional Hospital at 241 North Road.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Look up your hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. Counseling explains your options. I am a licensed agent, so I can also compare specific plans and prices for your doctors and medications. I teach no-cost Medicare 101
+    classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Pleasant Valley</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Pleasant Valley ZIP codes 12569 and 12578 start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

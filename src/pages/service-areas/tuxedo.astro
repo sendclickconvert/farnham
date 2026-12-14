@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Tuxedo in?',
+    a: 'Tuxedo and Tuxedo Park share ZIP code 10987, which starts with 109. That puts you in the state’s Westchester price region, even though Tuxedo is in Orange County.',
+  },
+  {
+    q: 'Is there a hospital in Tuxedo?',
+    a: 'The hospital I verified in Orange County is Garnet Health Medical Center, at 707 East Main Street in Middletown. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, check the network by name before you enroll.',
+  },
+  {
+    q: 'Is Tuxedo Park different from Tuxedo for Medicare?',
+    a: 'No. The Village of Tuxedo Park and the Town of Tuxedo both use ZIP code 10987, so the price region is the same. Medicare does not treat the village differently.',
+  },
+  {
+    q: 'Can you help if I live near Sterling Forest or Southfields?',
+    a: 'Yes. I meet by phone or Zoom, so you do not need to travel. Southfields uses ZIP code 10975, which also starts with 109.',
+  },
+];
+---
+
+<TownPage
+  name="Tuxedo"
+  slug="tuxedo"
+  county="orange"
+  seoTitle="Medicare Help in Tuxedo, NY | Farnham Senior Health"
+  description="Local Medicare help for Tuxedo and Tuxedo Park, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Tuxedo and the Village of Tuxedo Park."
+  wikiPath="Tuxedo,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10987)"
+  mapQuery="Tuxedo Park, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Monroe', slug: 'monroe' }, { name: 'Woodbury', slug: 'woodbury' }, { name: 'Warwick', slug: 'warwick' }, { name: 'Chester', slug: 'chester' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Tuxedo, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Tuxedo and Tuxedo Park. Your ZIP code,
+    10987, starts with 109, so you are in the Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Tuxedo compare Medicare Supplement, Part D and Medicare Advantage plans. Tuxedo is in Orange County, but it is priced with Westchester.
+  </Fragment>
+
+  <h2>Town Hall, the village and the library</h2>
+  <p>
+    Tuxedo Town Hall is at 1 Temple Drive, and the phone is 845-351-4411. The Village of Tuxedo Park keeps its own office at 80 Lorillard Road, and its phone is 845-351-4745. Both use ZIP
+    code 10987. The Tuxedo Park Library is at 227 Route 17 and belongs to the Ramapo Catskill Library System. Its phone is 845-351-2207. The library is open until 9 pm on Wednesday and
+    Thursday, and it lists chair yoga among its programs. Wikipedia says Pierre Lorillard IV developed Tuxedo Park as a planned resort community, and it adds that Tuxedo station
+    serves Metro-North’s Port Jervis Line.
+  </p>
+
+  <h2>Two state parks on your doorstep</h2>
+  <p>
+    Sterling Forest State Park is at 116 Old Forge Road in Tuxedo. The state lists 21,935 acres, a visitor center that opens daily at 8:00 am, and remains of the 18th-century iron
+    industry. Harriman State Park, the second-largest park in the state system, spans Rockland and Orange counties. Wikipedia says about 12,500 acres of Tuxedo’s land lies in Harriman.  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The hospital I verified in Orange County is Garnet Health Medical Center, at 707 East Main Street in Middletown. How it fits with your coverage depends on the plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in or out of the county.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    New York’s free Medicare counseling program is HIICAP. You can reach it through the state’s toll-free line at 1-800-701-0501. The state says callers are asked for their
+    county and are connected to the local program, so say Orange County. The
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">state HIICAP page</a> explains
+    what counselors cover.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Tuxedo</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Tuxedo’s ZIP code, 10987, starts with 109. That puts you in the Westchester price region, not the Mid-Hudson region used in much of Ulster and Dutchess. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,93 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Hurley in?',
+    a: 'The Town of Hurley’s offices use ZIP code 12443, which starts with 124. That puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code, so check yours if you live in West Hurley or Glenford.',
+  },
+  {
+    q: 'Is there a hospital in Hurley?',
+    a: 'I could not confirm one. HealthAlliance Hospital at 105 Mary’s Avenue in Kingston is a hospital I verified. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Hurley?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free counseling program. Call (845) 340-3456. Counselors meet clients in Kingston and can also arrange community appointments.',
+  },
+  {
+    q: 'Can you help me if I live in West Hurley or Glenford?',
+    a: 'Yes. I meet by phone or Zoom, so the hamlet does not matter.',
+  },
+];
+---
+
+<TownPage
+  name="Hurley"
+  slug="hurley"
+  county="ulster"
+  seoTitle="Medicare Help in Hurley, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Hurley, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free county counseling. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Hurley, including West Hurley and Glenford."
+  wikiPath="Hurley,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12443)"
+  mapQuery="Hurley, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Kingston', slug: 'kingston' }, { name: 'Woodstock', slug: 'woodstock' }, { name: 'Marbletown', slug: 'marbletown' }, { name: 'Saugerties', slug: 'saugerties' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Hurley, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Hurley, including West Hurley
+    and Glenford. I could not confirm a hospital in town, so how a plan treats hospitals matters. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Hurley compare Medicare Supplement, Part D and Medicare Advantage plans. Hurley has no hospital that I could confirm, so I start with where you
+    get your care.
+  </Fragment>
+
+  <h2>Medicare in the Town of Hurley</h2>
+  <p>
+    Wikipedia lists the hamlets of Hurley, West Hurley and Glenford in the town. The town’s offices are at 10 Wamsley Place in Hurley, ZIP code 12443. The town lists its
+    hours as Monday through Friday, 9:00 am to 5:00 pm. Wikipedia calls the center of the hamlet of Hurley a National Historic Landmark district. It describes stone houses along Main Street, many from the 1700s.
+  </p>
+
+  <h2>Getting care from Hurley</h2>
+  <p>
+    I could not confirm a hospital inside the Town of Hurley. HealthAlliance Hospital, at 105 Mary’s Avenue in Kingston, is one I verified. Your doctors and hospital decide
+    which plan fits.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network and has a yearly limit. Check your hospital and doctors by name.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local and county help</h2>
+  <p>
+    Hurley Library is at 48 Main Street. Its site lists adult programs, a book club, community and tax forms, and a Library of Things you can borrow from. The Ulster County
+    Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The county also lists Neighbor to Neighbor volunteer drivers, senior shopping trips, and limited medical trips for people 60
+    and older.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Hurley</h2>
+  <p>
+    I meet by phone or Zoom. I start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Hurley’s town offices use ZIP code 12443, which starts with 124, so you fall in the Mid-Hudson price region, the same as Kingston and Woodstock. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is
+      what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

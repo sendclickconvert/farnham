@@ -3,7 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
+import AuthorByline from '../../components/AuthorByline.astro';
 import { BUSINESS, MEDICARE_2027 } from '../../data/site';
+import { NY_RATES, money } from '../../data/medigap-rates';
 
 const title = 'Medicare Supplement Insurance (Medigap)';
 const description = 'A Medicare Supplement (Medigap) plan works alongside Original Medicare to pay the deductibles, copays and coinsurance it leaves. Learn which plan fits you.';
@@ -16,9 +18,48 @@ const schema = {
     { '@type': 'WebPage', '@id': `${BUSINESS.url}/services/medicare-supplement#webpage`, name: title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead', 'h2'] } },
   ],
 };
+
+const faqs = [
+  {
+    "q": "Does Plan G pay the Part B deductible?",
+    "a": "No. Plan G does not pay the yearly Part B deductible, which is $292 in 2027. Plan G does pay the Part A deductible."
+  },
+  {
+    "q": "Does a Medigap plan cover prescription drugs?",
+    "a": "No. Medigap plans do not pay for prescription drugs. You can add a separate Part D plan, which private insurers sell."
+  },
+  {
+    "q": "Can I use any doctor with a Medigap plan?",
+    "a": "You can use any provider that accepts Medicare. There are no networks and no referrals."
+  },
+  {
+    "q": "How is my Medigap price region set in New York?",
+    "a": "The state sets your region by the first three digits of your ZIP code, not by your county. Mid-Hudson covers ZIP codes 124 to 127. Westchester covers 105 to 109."
+  }
+];
+const baseNodes = (schema['@graph'] ?? [schema]).filter((n) => n['@type'] !== 'WebPage').map(({ '@context': _c, ...n }) => n);
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ...baseNodes,
+    {
+      '@type': 'WebPage',
+      '@id': `${BUSINESS.url}/services/medicare-supplement#webpage`,
+      url: `${BUSINESS.url}/services/medicare-supplement`,
+      name: title,
+      inLanguage: 'en-US',
+      isPartOf: { '@id': `${BUSINESS.url}/#website` },
+      author: { '@id': `${BUSINESS.url}/#agent` },
+      reviewedBy: { '@id': `${BUSINESS.url}/#agent` },
+      dateModified: '2026-12-14',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead'] },
+    },
+    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
 ---
 
-<BaseLayout title={title} description={description} schema={schema}>
+<BaseLayout title={title} description={description} schema={pageSchema}>
   <PageHero
     title="Medicare Supplement Insurance (Medigap)"
     subtitle="Private insurance that works alongside Original Medicare — paying the gaps it leaves behind, with the freedom to see any provider that accepts Medicare."
@@ -47,6 +88,9 @@ const schema = {
       <p class="lead text-xl text-navy-700">
         Medigap is simple: it fills the gaps. The details are where people get stuck — so let's make them clear.
       </p>
+      <p class="text-sm text-navy-500 -mt-2">
+        Written by <a href="/about">Jim Farnham, MS, MBA</a>, Licensed Agent / Insurance Broker (NY license {BUSINESS.nyLicense}). Last updated December 14, 2026.
+      </p>
 
       <h2>How Medigap works</h2>
       <p>
@@ -62,11 +106,114 @@ const schema = {
         any insurer.
       </p>
 
+      <h2>What a standard Plan G pays</h2>
+      <p>
+        This page uses Plan G as its example. The
+        <a href="https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits" rel="nofollow noopener" target="_blank">Medicare.gov benefits chart</a>
+        lists what a standard Plan G pays:
+      </p>
+      <ul>
+        <li>Part A coinsurance and hospital costs, for up to 365 more days after your Medicare benefits are used</li>
+        <li>Part B coinsurance or copayment</li>
+        <li>The first 3 pints of blood</li>
+        <li>Part A hospice care coinsurance or copayment</li>
+        <li>Skilled nursing facility care coinsurance</li>
+        <li>The Part A deductible</li>
+        <li>Part B excess charges</li>
+        <li>80% of emergency care when you travel outside the U.S., up to plan limits</li>
+      </ul>
+      <p>
+        The law sets these benefits. Every insurer must offer the same benefits for the same plan letter. Only the price and the
+        company change. That is why comparing Medigap is mostly a question of price, service and the plan you choose.
+      </p>
+
+      <h2>What Medigap does not pay</h2>
+      <p>
+        Plan G does not pay the yearly Part B deductible. It is {MEDICARE_2027.partBDeductible} in {MEDICARE_2027.year}. No Medigap
+        plan pays for prescription drugs, and none adds routine dental, vision or hearing care. For drugs, see
+        <a href="/services/prescription-drug-plans">Part D drug plans</a>. Going without drug coverage can bring a penalty: see
+        <a href="/medicare-part-d-late-enrollment-penalty">the Part D late-enrollment penalty</a>. For the rest, see
+        <a href="/services/dental-vision-hearing">dental, vision, hearing and hospital coverage</a>.
+      </p>
+
+      <h2>What you pay Medicare before a Medigap premium</h2>
+      <p>
+        These Medicare amounts apply whichever plan you choose. The Centers for Medicare &amp; Medicaid Services
+        (<a href="https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles" rel="nofollow noopener" target="_blank">CMS</a>)
+        publishes them each year. The {MEDICARE_2027.year} amounts are:
+      </p>
+      <ul>
+        <li>Part B standard premium: {MEDICARE_2027.partBPremium} a month</li>
+        <li>Part B deductible: {MEDICARE_2027.partBDeductible} a year</li>
+        <li>Part A deductible: {MEDICARE_2027.partADeductible} for each benefit period</li>
+      </ul>
+      <p>
+        Plan G pays the Part A deductible. It does not pay the Part B deductible or the Part B premium. Your Medigap
+        premium comes on top of what you pay Medicare.
+      </p>
+
+      <h2>What Medigap costs in the Hudson Valley</h2>
+      <p>
+        New York publishes its own price tables for Medigap. Your region depends on the first three digits of your ZIP code,
+        not on your county. Here is the range the state lists for each region, from the lowest-priced insurer to the highest:
+      </p>
+      <div class="not-prose my-6 overflow-x-auto rounded-xl border border-navy-100">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-navy-50 text-navy-700">
+            <tr>
+              <th class="px-4 py-3 font-heading font-semibold">Region (ZIP starts with)</th>
+              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
+              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-navy-100 text-navy-700">
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.midHudson.name} ({NY_RATES.regions.midHudson.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.planG.min)} to {money(NY_RATES.regions.midHudson.planG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.hdG.min)} to {money(NY_RATES.regions.midHudson.hdG.max)}</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.westchester.name} ({NY_RATES.regions.westchester.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.planG.min)} to {money(NY_RATES.regions.westchester.planG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.hdG.min)} to {money(NY_RATES.regions.westchester.hdG.max)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-navy-500">
+        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums
+        effective {NY_RATES.effective}, checked {NY_RATES.checked}. These are ranges, not quotes. They are not my prices, and I do
+        not represent every insurer the state lists. New York had not posted final 2027 regional tables when I checked on
+        {NY_RATES.checked}, so 2027 prices may differ.
+      </p>
+      <p>
+        Ulster County towns such as <a href="/service-areas/kingston">Kingston</a>, <a href="/service-areas/new-paltz">New Paltz</a>
+        and <a href="/service-areas/saugerties">Saugerties</a> fall in the Mid-Hudson region. So do
+        <a href="/service-areas/poughkeepsie">Poughkeepsie</a>, <a href="/service-areas/rhinebeck">Rhinebeck</a> and
+        <a href="/service-areas/newburgh">Newburgh</a>, along with <a href="/service-areas/woodstock">Woodstock</a>.
+        <a href="/service-areas/white-plains">White Plains</a> falls in the Westchester region. <a href="/service-areas/middletown">Middletown</a>
+        does too, because its ZIP codes start with 109, which the state’s tables place in the Westchester region. Connecticut publishes its own
+        <a href={NY_RATES.ctSourceUrl} rel="nofollow noopener" target="_blank">rate sheet</a>.
+      </p>
+
+      <h2>How to compare Medigap insurers</h2>
+      <ul>
+        <li><strong>Start with your ZIP code.</strong> It decides which price table applies to you.</li>
+        <li><strong>Compare the same plan letter.</strong> Plan G from one insurer pays the same as Plan G from another.</li>
+        <li><strong>Look at price history.</strong> New York posts each insurer's
+          <a href="https://myportal.dfs.ny.gov/web/prior-approval/medsupp/summary-of-2027-requested-rate-actions" rel="nofollow noopener" target="_blank">requested rate changes</a>
+          every year. A low price today can rise.</li>
+        <li><strong>Weigh the deductible option.</strong> A <a href="/services/high-deductible-medicare-supplement">high-deductible plan</a> lowers the monthly
+          premium. <a href="/high-deductible-plan-g-worth-it">Is it worth it?</a> depends on how much care you use. See also <a href="/high-deductible-plan-g-vs-plan-g">High-Deductible Plan G or standard Plan G</a> and <a href="/switch-high-deductible-plan-g-to-plan-g">whether you can switch out later</a>.</li>
+      </ul>
+
       <h2>When you can enroll in Medigap</h2>
       <p>
         Nationwide, everyone has a 6-month Medigap Open Enrollment Period that begins when you're 65 or older and enrolled
         in Part B — during which, you can't be turned down. New York and Connecticut go further, allowing guaranteed-issue
-        enrollment all year. See <a href="/medigap-open-enrollment">when you can enroll in Medigap</a>.
+        enrollment all year. See <a href="/medigap-open-enrollment">when you can enroll in Medigap</a>. Already have a plan? Read
+        <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>. Turning 65? Read
+        <a href="/medicare-initial-enrollment-period">the Initial Enrollment Period guide</a>.
       </p>
 
       <h2>Medigap vs. Medicare Advantage</h2>
@@ -77,11 +224,35 @@ const schema = {
         this, <a href="/medicare-basics">Medicare basics</a> walks through the timing.
       </p>
 
+      <h2>Common questions</h2>
+      <div class="not-prose space-y-5">
+        {faqs.map((f) => (
+          <div class="card">
+            <h3 class="font-heading font-semibold text-crst-primary text-lg mb-2">{f.q}</h3>
+            <p class="text-navy-700 leading-relaxed m-0">{f.a}</p>
+          </div>
+        ))}
+      </div>
+
+      <h2>Further reading on Medigap</h2>
+      <ul>
+        <li><a href="/medigap-open-enrollment">When can you enroll in Medigap?</a> The 6-month window and New York's year-round rule.</li>
+        <li><a href="/medicare-supplement/when-can-you-change-your-medigap-plan">When can you change your Medigap plan?</a> Rules for switching later.</li>
+        <li><a href="/medigap-pros-and-cons">The pros and cons of Medigap</a> in plain words.</li>
+        <li><a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage?</a> A side-by-side look.</li>
+        <li><a href="/high-deductible-plan-g-vs-plan-g">High-Deductible Plan G or standard Plan G?</a> How the two compare.</li>
+        <li><a href="/new-york-high-deductible-plan-g">High-Deductible Plan G in New York</a> and why the state rules matter.</li>
+        <li><a href="/does-your-coverage-still-make-sense">Does your current coverage still make sense?</a> A checkup for people already on Medicare.</li>
+        <li><a href="/your-first-medicare-decisions">Your first Medicare decisions</a> if you are turning 65.</li>
+      </ul>
+
       <div class="not-prose my-10 rounded-xl bg-crst-primary p-6 text-center">
         <p class="text-white font-heading text-lg mb-2 m-0">Want help choosing the right Medigap plan?</p>
         <p class="text-white/70 text-sm mb-4 m-0">A no-cost, no-pressure comparison across the plans available to you.</p>
         <a href={`tel:${BUSINESS.phoneClean}`} class="btn-accent text-base px-7 py-3">Call {BUSINESS.phone}</a>
       </div>
+
+      <p>I help people with Medicare across <a href="/service-areas/ulster-county">Ulster</a>, <a href="/service-areas/dutchess-county">Dutchess</a>, <a href="/service-areas/orange-county">Orange</a> and <a href="/service-areas/westchester-county">Westchester</a> counties in New York, and in Connecticut, by phone or Zoom. See <a href="/service-areas">all the places I serve</a>. I look up what is offered at your ZIP code and walk through the price, the company and the deductible with you. The call is at no cost.</p>
 
       <div class="not-prose mt-8">
         <Disclaimer variant="tpmo" />

@@ -1,0 +1,102 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Armonk in?',
+    a: 'Armonk ZIP code 10504 starts with 105, and North White Plains ZIP code 10603 starts with 106. Both fall in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in North Castle?',
+    a: 'I could not confirm a hospital in North Castle. Northern Westchester Hospital is in Mount Kisco, at 400 East Main Street. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'What senior programs does the Town of North Castle run?',
+    a: 'The town runs a senior drop-in center at 40 Maple Avenue, the Hergenhan Community Center. It meets Mondays, Wednesdays, Thursdays and Fridays. The town also offers door-to-door transportation, weekly grocery trips and home-delivered meals. Call 914-273-3000 for current details.',
+  },
+  {
+    q: 'Can you help me if I live in North White Plains or Banksville?',
+    a: 'Yes. Armonk, Banksville and North White Plains are all part of the Town of North Castle. I meet by phone or Zoom screen-share, so it does not matter which one you live in.',
+  },
+];
+---
+
+<TownPage
+  name="North Castle"
+  slug="north-castle"
+  county="westchester"
+  seoTitle="Medicare Help in North Castle, NY | Farnham Senior Health"
+  description="Local Medicare help for North Castle and Armonk, NY: Medigap, Part D and Medicare Advantage, Westchester prices, town senior programs. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of North Castle: Armonk, Banksville and North White Plains."
+  wikiPath="North_Castle,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10504) and 106 (for example 10603)"
+  mapQuery="Armonk, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Kisco', slug: 'mount-kisco' }, { name: 'Bedford', slug: 'bedford' }, { name: 'New Castle', slug: 'new-castle' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in North Castle, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Armonk, Banksville and North White
+    Plains. The town runs its own senior drop-in center with rides. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of North Castle compare Medicare Supplement, Part D and Medicare Advantage plans. The town runs its own senior drop-in center, and
+    Northern Westchester Hospital is in Mount Kisco.
+  </Fragment>
+
+  <h2>Three communities, one town</h2>
+  <p>
+    Town Hall is at 15 Bedford Road in Armonk, NY 10504. The town’s mapping pages list Armonk, Banksville and North White Plains, and each has its own fire department. The North Castle Public Library has two branches. One is at 19 Whippoorwill Road East in Armonk. The other is at 10 Clove Road in
+    North White Plains, ZIP code 10603.
+  </p>
+  <p>
+    The town lists nearly 350 acres of parkland. Wampus Brook Park, on Maple Avenue in Armonk, has a gazebo bandstand and a brook. The Betsy Sluder Nature Preserve is a 70-acre
+    conservancy off Old Route 22. North Castle Community Park, at 205 Business Park Drive, has a track and tennis courts.
+  </p>
+
+  <h2>Senior programs run by the town</h2>
+  <p>
+    The Recreation and Parks office is in the Hergenhan Community Center at 40 Maple Avenue. Seniors meet there on Mondays, Wednesdays, Thursdays and Fridays. The town offers
+    door-to-door transportation to the drop-in center four days a week. It also runs weekly grocery trips to ShopRite or Stop and Shop. Home-delivered meals come Monday through Friday for a
+    per-meal fee. Call the town at 914-273-3000, extension 305, to ask about rides.
+  </p>
+  <p>
+    The Westchester County list of senior clubs also shows the North Castle Adult Club at 85 Cox Avenue in Armonk. Call to confirm its current schedule.
+  </p>
+
+  <h2>Where hospital care fits in</h2>
+  <p>
+    I could not confirm a hospital inside the town. Northern Westchester Hospital is at 400 East Main Street in Mount Kisco. The federal CMS site lists it at that address. Here is how
+    each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling from the county</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. It also holds Medicare Basics workshops at the County Office
+    Building in Mount Vernon. See the county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> for current details.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in North Castle</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Armonk’s ZIP code, 10504, starts with 105, and North White Plains’ ZIP code, 10603, starts with 106. Both fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

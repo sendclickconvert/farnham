@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Chappaqua in?',
+    a: 'Chappaqua ZIP code 10514 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in New Castle?',
+    a: 'I could not confirm a hospital in the Town of New Castle. Northern Westchester Hospital is in Mount Kisco, at 400 East Main Street. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'What senior programs does New Castle offer?',
+    a: 'The county lists a New Castle Senior Citizens Program at 200 South Greeley Avenue, Chappaqua. The phone number is (914) 238-2093. Call to ask about current programs.',
+  },
+  {
+    q: 'Can you help if I live in Millwood instead of Chappaqua?',
+    a: 'Yes. Chappaqua and Millwood are both hamlets in the Town of New Castle. I meet by phone or Zoom screen-share, so it does not matter which one you live in.',
+  },
+];
+---
+
+<TownPage
+  name="New Castle"
+  slug="new-castle"
+  county="westchester"
+  seoTitle="Medicare Help in New Castle, NY | Farnham Senior Health"
+  description="Local Medicare help for New Castle, NY, including Chappaqua and Millwood: Medigap, Part D, Medicare Advantage and Westchester prices. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of New Castle: Chappaqua and Millwood."
+  wikiPath="New_Castle,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10514)"
+  mapQuery="Chappaqua, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Kisco', slug: 'mount-kisco' }, { name: 'North Castle', slug: 'north-castle' }, { name: 'Bedford', slug: 'bedford' }, { name: 'Ossining', slug: 'ossining' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in New Castle, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Chappaqua and Millwood. The town has
+    its own senior program and a free train shuttle. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of New Castle compare Medicare Supplement, Part D and Medicare Advantage plans. The town has two hamlets, Chappaqua and Millwood, and I work with
+    both.
+  </Fragment>
+
+  <h2>Chappaqua and Millwood</h2>
+  <p>
+    The Town of New Castle includes the hamlets of Chappaqua and Millwood. Town Hall is at 200 South Greeley Avenue, Chappaqua, NY 10514, open weekdays from 8:45 a.m. to
+    4:30 p.m. The Chappaqua Library is at 195 South Greeley Avenue, and it offers museum passes and a Library of Things.
+  </p>
+  <p>
+    The town’s Recreation and Parks department oversees a 550-acre park system. Its trail maps cover Gedney Park on Route 133 and Burden Preserve on Sheather Road. They also cover Warburg Park on
+    Pines Bridge Road and Sunny Ridge Preserve on Route 134. The town also runs a free shuttle between Chappaqua Crossing and the Chappaqua Train Station. It runs on weekday
+    mornings and evenings, and anyone can ride it.
+  </p>
+
+  <h2>Senior help at Town Hall</h2>
+  <p>
+    The town lists a senior social worker. The county lists a New Castle Senior Citizens Program at the Town Hall address. The number for both is (914) 238-2093. Call it to ask
+    what is running now. The town also lists a Community Center at (914) 238-8888. I could not confirm its street address, so call first.
+  </p>
+
+  <h2>Hospital care outside town</h2>
+  <p>
+    I could not confirm a hospital in New Castle. Northern Westchester Hospital is at 400 East Main Street in Mount Kisco. The federal CMS site lists it at that address. Here
+    is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling from the county</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. It also holds Medicare Basics workshops at the County Office
+    Building in Mount Vernon. See the county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> for current details.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in New Castle</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Chappaqua’s ZIP code, 10514, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

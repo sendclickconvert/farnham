@@ -1,0 +1,95 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Fishkill in?',
+    a: 'Fishkill’s ZIP code, 12524, starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Fishkill?',
+    a: 'Dutchess County’s hospital list names none in Fishkill. It names two in Poughkeepsie: MidHudson Regional Hospital and Vassar Brothers Medical Center. A Medigap plan works at any hospital that accepts Medicare. With Medicare Advantage, check the network by name.',
+  },
+  {
+    q: 'Is there a senior center in Fishkill?',
+    a: 'The county lists no Friendship Center in Fishkill. It runs centers at One Forrestal Heights in Beacon and at 890 Route 82 in Hopewell Junction. Call the Office for the Aging at 845-486-2555 to ask about them.',
+  },
+  {
+    q: 'Does it matter whether I live in the village or the town?',
+    a: 'The village and the town are separate governments. For Medigap, your price region comes from your ZIP code. Town Hall and Village Hall both use 12524. I meet by phone or Zoom either way.',
+  },
+];
+---
+
+<TownPage
+  name="Fishkill"
+  slug="fishkill"
+  county="dutchess"
+  seoTitle="Medicare Help in Fishkill, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town and Village of Fishkill, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town and Village of Fishkill."
+  wikiPath="Fishkill_(town),_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12524)"
+  mapQuery="Fishkill, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Beacon', slug: 'beacon' }, { name: 'East Fishkill', slug: 'east-fishkill' }, { name: 'Wappinger', slug: 'wappinger' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Fishkill, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town and Village of Fishkill. The
+    county runs senior centers in nearby Beacon and Hopewell Junction. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Fishkill compare Medicare Supplement, Part D and Medicare Advantage plans. Fishkill uses ZIP code 12524 and sits in the state’s Mid-Hudson price region.
+  </Fragment>
+
+  <h2>Medicare in the Town and Village of Fishkill</h2>
+  <p>
+    Town Hall is at 807 Route 52, and the Recreation Center is at 793 Route 52. The Village of Fishkill has its own Village Hall at 1095 Main Street.
+    The Blodgett Memorial Library, at 37 Broad Street, is a good place to ask about local programs. The hamlet of Glenham is also part of the town.
+  </p>
+
+  <h2>A long record in the same place</h2>
+  <p>
+    The Fishkill Historical Society says George Washington set up the Fishkill Supply Depot in October 1776. It stored and sent out supplies until November 1783. The society runs
+    the Van Wyck Homestead Museum at 504 Route 9, a house built in 1732. The museum is open on weekends from June through October, from 1 to 4 p.m. The town’s history
+    page says Trinity Episcopal Church was a hospital for soldiers recovering from smallpox.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The county’s hospital list names no hospital in Fishkill. It names two in Poughkeepsie. They are MidHudson Regional Hospital at 241 North Road and Vassar Brothers Medical Center at 45 Reade Place. How each plan treats them is worth knowing before you choose.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging lists no Friendship Center in Fishkill. It runs centers in Beacon and in Hopewell Junction, at 890 Route 82. The office also runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The HIICAP hotline is 845-486-2566.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Fishkill</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Fishkill’s ZIP code, 12524, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -5,6 +5,7 @@ import TrustBar from '../components/TrustBar.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import CTASection from '../components/CTASection.astro';
 import { BUSINESS, SERVICES, MEDICARE_2027 } from '../data/site';
+import { NY_RATES, money } from '../data/medigap-rates';
 
 // Client-requested display order for the "How I Can Help" grid (site.ts stays untouched).
 const SERVICE_ORDER = [
@@ -43,9 +44,47 @@ const whyPoints = [
   { title: 'You get my cell phone', text: 'Call or text me directly for updates and ongoing support. No call centers, no phone trees.' },
   { title: 'No pressure, no obligation', text: 'Consultations are at no cost. I make no promises and no guarantees — just clear guidance.' },
 ];
+
+const faqs = [
+  {
+    q: 'What is a High-Deductible Medigap plan?',
+    a: `It is a Medicare Supplement plan with a lower monthly premium and a higher yearly deductible. In ${MEDICARE_2027.year} that deductible is ${MEDICARE_2027.hdDeductible}. After you meet it, the plan pays like standard Plan G for the rest of the year. The right choice depends on how much care you use.`,
+  },
+  {
+    q: 'When can I change my Medigap plan?',
+    a: 'New York and Connecticut allow guaranteed-issue Medigap enrollment all year, so you can review your plan at any time. Most other states give you only a short window. The rules are different depending on where you live, and they matter if you ever move.',
+  },
+  {
+    q: 'Do I need Part D if I take few or no medications?',
+    a: 'If you go without creditable drug coverage for 63 days or more after your first window, Medicare can add a permanent penalty to your premium. A low-premium Part D plan avoids that risk. Medicare.gov explains the penalty rules if you want the official version.',
+  },
+  {
+    q: 'Is Medicare Advantage cheaper than Medigap?',
+    a: 'Medicare Advantage plans can have lower monthly premiums. They work through networks and charge copays and coinsurance when you use care. Medigap costs more each month and lets you see any provider that accepts Medicare. Which one costs less depends on the care you use.',
+  },
+  {
+    q: 'Does Medicare cover dental, vision and hearing?',
+    a: 'Original Medicare generally does not cover routine dental, vision or hearing care. Stand-alone plans can help, and some Medicare Advantage plans include extra benefits. Check what each plan pays before you decide.',
+  },
+  {
+    q: 'How much does Medigap cost in the Hudson Valley?',
+    a: `New York lists Plan G prices by region. For the Mid-Hudson region the state lists ${money(NY_RATES.regions.midHudson.planG.min)} to ${money(NY_RATES.regions.midHudson.planG.max)} a month. These are ranges, not quotes, and your ZIP code decides your region.`,
+  },
+  {
+    q: 'Do I pay for your help?',
+    a: 'A consultation is at no cost to you and carries no obligation. We may be compensated by insurance companies when you enroll in a plan. This compensation may vary by plan and carrier. It does not affect the cost of your coverage.',
+  },
+];
+const faqSchema = { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const placeGroups = [
+  { county: 'Ulster County', href: '/service-areas/ulster-county', towns: [['New Paltz', 'new-paltz'], ['Kingston', 'kingston'], ['Saugerties', 'saugerties'], ['Woodstock', 'woodstock'], ['Highland', 'highland']] },
+  { county: 'Dutchess County', href: '/service-areas/dutchess-county', towns: [['Poughkeepsie', 'poughkeepsie'], ['Beacon', 'beacon'], ['Hyde Park', 'hyde-park'], ['Rhinebeck', 'rhinebeck'], ['Fishkill', 'fishkill']] },
+  { county: 'Orange County', href: '/service-areas/orange-county', towns: [['Newburgh', 'newburgh'], ['Middletown', 'middletown'], ['New Windsor', 'new-windsor'], ['Goshen', 'goshen'], ['Warwick', 'warwick']] },
+  { county: 'Westchester County', href: '/service-areas/westchester-county', towns: [['White Plains', 'white-plains'], ['Yonkers', 'yonkers'], ['New Rochelle', 'new-rochelle'], ['Mount Vernon', 'mount-vernon'], ['Peekskill', 'peekskill']] },
+];
 ---
 
-<BaseLayout title="Home">
+<BaseLayout title="Home" schema={faqSchema}>
   <Hero />
   <TrustBar />
 
@@ -59,6 +98,33 @@ const whyPoints = [
         pay higher premiums than necessary simply because no one showed them a different option. After {BUSINESS.stats.yearsInsurance} years
         in insurance and financial services, I help individuals evaluate <strong class="text-crst-primary">High-Deductible Medicare Supplement
         Insurance</strong> alongside traditional Medigap, Medicare Advantage, and Part D — so you can choose what truly fits your situation.
+      </p>
+    </div>
+  </section>
+
+  <!-- How Medicare works -->
+  <section class="pb-16 lg:pb-20">
+    <div class="container-narrow">
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-5 text-balance">How Medicare Works, in Plain Words</h2>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        Medicare has four parts. Most of the confusion comes from how they fit together, so here is the short version.
+      </p>
+      <ul class="space-y-3 text-navy-600 leading-relaxed mb-6">
+        <li><strong class="text-crst-primary">Part A</strong> is hospital insurance. It covers inpatient hospital stays, skilled nursing facility care and hospice.</li>
+        <li><strong class="text-crst-primary">Part B</strong> is medical insurance. It covers doctor visits, outpatient care, preventive services and lab work.</li>
+        <li><strong class="text-crst-primary">Part C</strong> is Medicare Advantage. A private company bundles Parts A and B, and usually drug coverage, into one plan.</li>
+        <li><strong class="text-crst-primary">Part D</strong> is prescription drug coverage, sold through private plans.</li>
+      </ul>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        Parts A and B together are called Original Medicare. Original Medicare has no yearly limit on what you pay. Most people
+        close that gap one of two ways. They add a <a href="/services/medicare-supplement" class="text-crst-accent font-semibold">Medicare Supplement (Medigap) plan</a>
+        and a <a href="/services/prescription-drug-plans" class="text-crst-accent font-semibold">Part D drug plan</a>, or they choose a
+        <a href="/services/medicare-advantage" class="text-crst-accent font-semibold">Medicare Advantage plan</a>. My job is to help you see what each path
+        would cost you and what you give up.
+      </p>
+      <p class="text-navy-600 leading-relaxed">
+        New to all of this? Start with <a href="/medicare-basics" class="text-crst-accent font-semibold">Medicare basics</a>, or read
+        <a href="/medicare-advantage-vs-medigap" class="text-crst-accent font-semibold">Medigap or Medicare Advantage</a> for the biggest decision most people face.
       </p>
     </div>
   </section>
@@ -79,6 +145,25 @@ const whyPoints = [
           </div>
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- Start with your question -->
+  <section class="py-12">
+    <div class="container-narrow">
+      <h2 class="text-2xl sm:text-3xl font-display text-crst-primary mb-5">Start With the Question You Have</h2>
+      <ul class="grid sm:grid-cols-2 gap-x-8 gap-y-3 text-navy-600">
+        <li><a href="/medicare-initial-enrollment-period" class="text-crst-accent font-semibold">When do I sign up for Medicare?</a></li>
+        <li><a href="/medigap-open-enrollment" class="text-crst-accent font-semibold">When can I enroll in Medigap?</a></li>
+        <li><a href="/medicare-supplement/when-can-you-change-your-medigap-plan" class="text-crst-accent font-semibold">When can I change my Medigap plan?</a></li>
+        <li><a href="/medigap-pros-and-cons" class="text-crst-accent font-semibold">What are the pros and cons of Medigap?</a></li>
+        <li><a href="/medicare-advantage-pros-and-cons" class="text-crst-accent font-semibold">What are the pros and cons of Medicare Advantage?</a></li>
+        <li><a href="/medicare-part-d-late-enrollment-penalty" class="text-crst-accent font-semibold">What is the Part D late-enrollment penalty?</a></li>
+        <li><a href="/high-deductible-plan-g-worth-it" class="text-crst-accent font-semibold">Is a high-deductible plan worth it?</a></li>
+        <li><a href="/high-deductible-plan-g-vs-plan-g" class="text-crst-accent font-semibold">High-Deductible Plan G or standard Plan G?</a></li>
+        <li><a href="/new-york-high-deductible-plan-g" class="text-crst-accent font-semibold">How do New York's rules change my options?</a></li>
+        <li><a href="/switch-high-deductible-plan-g-to-plan-g" class="text-crst-accent font-semibold">Can I switch out of a high-deductible plan later?</a></li>
+      </ul>
     </div>
   </section>
 
@@ -134,6 +219,101 @@ const whyPoints = [
           <ServiceCard title={s.title} slug={s.slug} summary={s.summary} icon={s.icon} flagship={s.flagship} />
         ))}
       </div>
+    </div>
+  </section>
+
+  <!-- The plans, one by one -->
+  <section class="py-16 lg:py-20">
+    <div class="container-narrow">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-8 text-balance">The Plans, One by One</h2>
+
+      <h3 class="text-2xl font-display text-crst-primary mb-3">Medicare Supplement (Medigap)</h3>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        A Medigap plan is private insurance that works alongside Original Medicare. It pays costs Medicare leaves to you, such as
+        deductibles, copays and coinsurance. The law sets the benefits for each plan letter, so Plan G from one company pays the
+        same as Plan G from another. You can use any provider that accepts Medicare, with no network and no referrals. Drug
+        coverage is separate. Read <a href="/services/medicare-supplement" class="text-crst-accent font-semibold">what a standard Plan G pays, what it does not, and what it costs in the Hudson Valley</a>. Also see <a href="/medigap-open-enrollment" class="text-crst-accent font-semibold">Medigap open enrollment</a>, the <a href="/medigap-pros-and-cons" class="text-crst-accent font-semibold">pros and cons</a> and <a href="/medicare-supplement/when-can-you-change-your-medigap-plan" class="text-crst-accent font-semibold">when you can change plans</a>.
+      </p>
+
+      <h3 class="text-2xl font-display text-crst-primary mt-10 mb-3">High-Deductible Medigap</h3>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        This is my specialty. It pays like Plan G once you meet a {MEDICARE_2027.hdDeductible} deductible in {MEDICARE_2027.year}, and the monthly premium is lower.
+        It suits some people and not others. <a href="/services/high-deductible-medicare-supplement" class="text-crst-accent font-semibold">See how it works</a>,
+        then read <a href="/high-deductible-plan-g-vs-plan-g" class="text-crst-accent font-semibold">how it compares with standard Plan G</a>, <a href="/high-deductible-plan-g-worth-it" class="text-crst-accent font-semibold">whether it is worth it</a> and
+        <a href="/switch-high-deductible-plan-g-to-plan-g" class="text-crst-accent font-semibold">whether you can switch out of it later</a>.
+      </p>
+
+      <h3 class="text-2xl font-display text-crst-primary mt-10 mb-3">Part D Prescription Drug Plans</h3>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        Part D covers prescription drugs through private plans. Each plan has its own list of covered drugs, and each list has tiers that set
+        your share of the cost. The plan that is cheapest for your neighbor may not be cheapest for you, because it depends on your own
+        medications and your pharmacy. Missing your first window can add a permanent penalty. See
+        <a href="/services/prescription-drug-plans" class="text-crst-accent font-semibold">how Part D works</a> and
+        <a href="/medicare-part-d-late-enrollment-penalty" class="text-crst-accent font-semibold">how the late-enrollment penalty works</a>.
+      </p>
+
+      <h3 class="text-2xl font-display text-crst-primary mt-10 mb-3">Medicare Advantage</h3>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        Medicare Advantage replaces Original Medicare with one private plan. Premiums can be lower, and the plan works through a network
+        of doctors and hospitals. You pay copays and coinsurance when you use care, up to a yearly limit the plan sets. Many plans include drug coverage. Read
+        <a href="/services/medicare-advantage" class="text-crst-accent font-semibold">what to weigh before you choose one</a>, the
+        <a href="/medicare-advantage-pros-and-cons" class="text-crst-accent font-semibold">pros and cons</a> and
+        <a href="/medicare-advantage-vs-medigap" class="text-crst-accent font-semibold">how it compares with Medigap</a>.
+      </p>
+
+      <h3 class="text-2xl font-display text-crst-primary mt-10 mb-3">Dental, Vision, Hearing and Hospital</h3>
+      <p class="text-navy-600 leading-relaxed mb-4">
+        Original Medicare generally does not cover routine dental, vision or hearing care. Stand-alone plans can help with those costs. Hospital
+        indemnity coverage pays a cash benefit if you are admitted to the hospital. See
+        <a href="/services/dental-vision-hearing" class="text-crst-accent font-semibold">what these plans do and what to ask before you buy</a>.
+      </p>
+    </div>
+  </section>
+
+  <!-- What Medigap costs -->
+  <section class="py-16 lg:py-20 bg-navy-50/60">
+    <div class="container-narrow">
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-5 text-balance">What Medigap Costs in the Hudson Valley</h2>
+      <p class="text-navy-600 leading-relaxed mb-5">
+        New York publishes its own Medigap price tables. Your price region depends on the first three digits of your ZIP code, not on your county.
+        This is the range the state lists for each region, from the lowest-priced insurer to the highest.
+      </p>
+      <div class="overflow-x-auto rounded-xl border border-navy-100 bg-white mb-4">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-navy-50 text-navy-700">
+            <tr>
+              <th class="px-4 py-3 font-heading font-semibold">Region (ZIP starts with)</th>
+              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
+              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-navy-100 text-navy-700">
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.midHudson.name} ({NY_RATES.regions.midHudson.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.planG.min)} to {money(NY_RATES.regions.midHudson.planG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.hdG.min)} to {money(NY_RATES.regions.midHudson.hdG.max)}</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.westchester.name} ({NY_RATES.regions.westchester.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.planG.min)} to {money(NY_RATES.regions.westchester.planG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.hdG.min)} to {money(NY_RATES.regions.westchester.hdG.max)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-navy-500 leading-relaxed mb-4">
+        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums effective {NY_RATES.effective},
+        checked {NY_RATES.checked}. These are ranges, not quotes. They are not my prices, and I do not represent every insurer the state lists. New York had not posted its final 2027 regional tables when I checked, so 2027 prices may differ.
+      </p>
+      <p class="text-navy-600 leading-relaxed">
+        Every insurer pays the same benefits for the same plan letter. So the real questions are your price, the company behind the plan, and
+        whether a high deductible suits how you use care. I look up what is offered at your ZIP code and walk through it with you.
+      </p>
+      <p class="text-sm text-navy-500 leading-relaxed mt-4">
+        For official Medicare information, visit <a href="https://www.medicare.gov" rel="nofollow noopener" target="_blank">Medicare.gov</a>. Last reviewed December 14, 2026.
+        Learn more <a href="/about">about Jim Farnham</a>.
+      </p>
     </div>
   </section>
 
@@ -206,5 +386,69 @@ const whyPoints = [
     </div>
   </section>
 
-  <CTASection />
+  <!-- Key dates and choosing -->
+  <section class="py-16 lg:py-20 bg-navy-50/60">
+    <div class="container-narrow">
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-5 text-balance">Key Medicare Dates</h2>
+      <p class="text-navy-600 leading-relaxed mb-4">Timing decides a lot in Medicare. These are the windows people ask about most.</p>
+      <ul class="space-y-3 text-navy-600 leading-relaxed mb-6">
+        <li><strong class="text-crst-primary">When you first qualify.</strong> Your Initial Enrollment Period is your first chance to sign up. Read <a href="/medicare-initial-enrollment-period" class="text-crst-accent font-semibold">how it works</a>.</li>
+        <li><strong class="text-crst-primary">Medigap open enrollment.</strong> You get a 6-month window when you are 65 or older and enrolled in Part B. A company cannot turn you down during it. New York and Connecticut also allow guaranteed-issue enrollment all year. See <a href="/medigap-open-enrollment" class="text-crst-accent font-semibold">when you can enroll in Medigap</a>.</li>
+        <li><strong class="text-crst-primary">October 15 to December 7.</strong> Each year you can join, switch or drop a Medicare Advantage or Part D plan. Coverage starts January 1.</li>
+        <li><strong class="text-crst-primary">January 1 to March 31.</strong> If you are in a Medicare Advantage plan, you can make one change during this open enrollment period.</li>
+        <li><strong class="text-crst-primary">Drug coverage.</strong> Going 63 days or more without creditable drug coverage can add a permanent penalty. See <a href="/medicare-part-d-late-enrollment-penalty" class="text-crst-accent font-semibold">how the penalty works</a>.</li>
+      </ul>
+
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mt-12 mb-5 text-balance">How to Choose in Four Steps</h2>
+      <ol class="space-y-3 text-navy-600 leading-relaxed list-decimal pl-6 mb-6">
+        <li><strong class="text-crst-primary">Write down your doctors and your hospital.</strong> A plan that does not include them is the wrong plan, whatever it costs.</li>
+        <li><strong class="text-crst-primary">List your medications and your pharmacy.</strong> Drug costs differ from plan to plan.</li>
+        <li><strong class="text-crst-primary">Decide how you want to handle risk.</strong> Some people want a predictable bill. Others will accept a higher deductible to pay less each month.</li>
+        <li><strong class="text-crst-primary">Compare total yearly cost.</strong> Add the premiums to what you would pay in a light year and in a heavy-care year. That number tells you more than any monthly premium.</li>
+      </ol>
+      <p class="text-navy-600 leading-relaxed">I walk through these four steps with you, by phone or Zoom, at no cost.</p>
+    </div>
+  </section>
+
+  <!-- Where I work -->
+  <section class="py-16 lg:py-20">
+    <div class="container-narrow">
+      <div class="section-divider mb-6"></div>
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-5 text-balance">Where I Work</h2>
+      <p class="text-navy-600 leading-relaxed mb-6">
+        I help people with Medicare across Ulster, Dutchess, Orange and Westchester counties in New York, and I serve New York and
+        Connecticut by phone and Zoom. Each place below has its own page, with the price region, local detail and answers for that town.
+      </p>
+      <div class="grid sm:grid-cols-2 gap-6">
+        {placeGroups.map((g) => (
+          <div class="card">
+            <h3 class="font-heading font-semibold text-crst-primary mb-2 mt-0"><a href={g.href}>{g.county}</a></h3>
+            <ul class="space-y-1 text-sm text-navy-600">
+              {g.towns.map(([label, slug]) => (<li><a href={`/service-areas/${slug}`} class="text-crst-accent font-semibold">Medicare help in {label}</a></li>))}
+              <li><a href={g.href} class="font-semibold">Every place in {g.county}</a></li>
+            </ul>
+          </div>
+        ))}
+      </div>
+      <p class="text-navy-600 leading-relaxed mt-6">See all of it on the <a href="/service-areas" class="text-crst-accent font-semibold">service areas page</a>.</p>
+    </div>
+  </section>
+
+  <!-- Questions -->
+  <section class="pb-16 lg:pb-20">
+    <div class="container-narrow">
+      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-6 text-balance">Common Medicare Questions</h2>
+      <div class="space-y-4">
+        {faqs.map((f) => (
+          <div class="card">
+            <h3 class="font-heading font-semibold text-crst-primary text-lg mb-2 mt-0">{f.q}</h3>
+            <p class="text-navy-700 leading-relaxed m-0">{f.a}</p>
+          </div>
+        ))}
+      </div>
+      <p class="text-navy-600 leading-relaxed mt-6">More answers are on the <a href="/faq" class="text-crst-accent font-semibold">FAQ page</a> and in the <a href="/medicare-basics" class="text-crst-accent font-semibold">Medicare basics guide</a>.</p>
+    </div>
+  </section>
+
+  <CTASection text="Get a no-cost, no-obligation Medicare analysis and review. Call or text Jim directly, or request a call and he’ll get back to you as soon as possible." />
 </BaseLayout>

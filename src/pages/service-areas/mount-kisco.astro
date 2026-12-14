@@ -1,0 +1,103 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Mount Kisco in?',
+    a: 'Mount Kisco ZIP code 10549 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Mount Kisco?',
+    a: 'Yes. Northern Westchester Hospital is at 400 East Main Street. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name before you enroll.',
+  },
+  {
+    q: 'Where is the senior center in Mount Kisco?',
+    a: 'The Fox Senior Center is at 198 Carpenter Avenue. The village’s senior recreation office is at (914) 666-8766, and the lunch and transportation line is (914) 666-8931.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling in Westchester County?',
+    a: 'The county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. It also holds Medicare Basics workshops at the County Office Building in Mount Vernon.',
+  },
+];
+---
+
+<TownPage
+  name="Mount Kisco"
+  slug="mount-kisco"
+  county="westchester"
+  seoTitle="Medicare Help in Mount Kisco, NY | Farnham Senior Health"
+  description="Local Medicare help for Mount Kisco, NY: Medigap, Part D and Medicare Advantage, Westchester prices, Northern Westchester Hospital and senior center."
+  subtitle="Plain-English Medicare guidance for the Village/Town of Mount Kisco."
+  wikiPath="Mount_Kisco,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10549)"
+  mapQuery="Mount Kisco, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Bedford', slug: 'bedford' }, { name: 'New Castle', slug: 'new-castle' }, { name: 'North Castle', slug: 'north-castle' }, { name: 'Pound Ridge', slug: 'pound-ridge' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Mount Kisco, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village/Town of Mount Kisco. The
+    community has its own hospital and its own senior center. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Mount Kisco compare Medicare Supplement, Part D and Medicare Advantage plans. With a hospital on East Main Street, the question of how each plan treats it
+    comes up early.
+  </Fragment>
+
+  <h2>Mount Kisco’s own services</h2>
+  <p>
+    The village calls itself “The Big Little Village.” Village Hall is at 104 Main Street, Mount Kisco, NY 10549, and it is open weekdays from 8:30 a.m. to 4:30 p.m. The
+    Mount Kisco Public Library is at 100 Main Street. The National Park Service has a National Register record for the Municipal Complex at 100 to 120 Main Street.
+  </p>
+  <p>
+    Westchester County runs Merestead at 455 Byram Lake Road. It has about 2.3 miles of trails, and the grounds are open from 8 a.m. to dusk every day. The park sits on the old
+    estate of Margaret Sloane Patterson and Dr. Robert Patterson, who deeded it to the county in 1982.
+  </p>
+
+  <h2>Northern Westchester Hospital</h2>
+  <p>
+    Northern Westchester Hospital is at 400 East Main Street. The federal CMS site lists it at that address. Here is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The Fox Senior Center</h2>
+  <p>
+    The Fox Senior Center, at 198 Carpenter Avenue, is home to the Mount Kisco Senior Group. The village says it serves seniors in the Village/Town of Mount Kisco and surrounding
+    communities. Programs include wellness and exercise classes, workshops and health screenings. The center is open weekdays from 9 a.m. to 3 p.m.
+  </p>
+  <p>
+    A hot lunch is served at noon, and you must register ahead by calling (914) 666-8931. The village also offers transportation within Mount Kisco to the program. For
+    programs, call senior recreation at (914) 666-8766. Pre-registered programs are free to Mount Kisco residents, and non-residents pay $3 for programs with an instructor.
+  </p>
+
+  <h2>Free counseling from the county</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services offers a Medicare Information Line at (914) 813-6100. The department also holds Medicare Basics workshops at the
+    County Office Building at 9 South First Avenue in Mount Vernon. See the county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> for current details.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Working with me from Mount Kisco</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Mount Kisco’s ZIP code, 10549, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

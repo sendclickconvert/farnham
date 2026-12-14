@@ -1,0 +1,92 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Woodbury in?',
+    a: 'Woodbury ZIP codes 10917 (Central Valley) and 10930 (Highland Mills) start with 109, so you are in the state’s Westchester price region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Woodbury?',
+    a: 'The hospital I verified for this area is Garnet Health Medical Center, at 707 East Main Street in Middletown. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether it and your own doctors are in the network.',
+  },
+  {
+    q: 'I live in Harriman. Is that Woodbury or Monroe?',
+    a: 'The Village of Harriman says it sits almost evenly between the Towns of Woodbury and Monroe. Its ZIP code, 10926, starts with 109, so the price region is the same either way.',
+  },
+  {
+    q: 'Can you help if I live in Central Valley or Highland Mills?',
+    a: 'Yes. I meet by phone or Zoom, so I can help you in either hamlet and you do not need to travel.',
+  },
+];
+---
+
+<TownPage
+  name="Woodbury"
+  slug="woodbury"
+  county="orange"
+  seoTitle="Medicare Help in Woodbury, NY | Farnham Senior Health"
+  description="Local Medicare help for Woodbury, Central Valley and Highland Mills, NY: Medigap, Part D, Medicare Advantage, Westchester-region prices. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Woodbury, including Central Valley and Highland Mills."
+  wikiPath="Woodbury,_Orange_County,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10917 and 10930)"
+  mapQuery="Woodbury, NY 10930"
+  faqs={faqs}
+  nearby={[{ name: 'Monroe', slug: 'monroe' }, { name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Highlands', slug: 'highlands' }, { name: 'Cornwall', slug: 'cornwall' }, { name: 'Blooming Grove', slug: 'blooming-grove' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Woodbury, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Central Valley, Highland Mills and the rest of the
+    Town of Woodbury. Your ZIP code starts with 109, so you are in the Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Woodbury compare Medicare Supplement, Part D and Medicare Advantage plans. Woodbury is in Orange County, but its ZIP codes are priced in the Westchester region.
+  </Fragment>
+
+  <h2>Central Valley, Highland Mills and Harriman</h2>
+  <p>
+    Woodbury has two hamlets that most people name first. Central Valley uses ZIP code 10917, and Highland Mills uses 10930. Part of the Village of Harriman also lies in Woodbury. Harriman’s
+    own site says the village, ZIP code 10926, sits almost evenly between the Towns of Woodbury and Monroe. Its village hall is at 1 Church Street, and its phone is 845-783-4421.
+    Woodbury Common Premium Outlets, a large outlet center, is also in the town.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The hospital I verified for this area is Garnet Health Medical Center, at 707 East Main Street in Middletown. How it fits with your coverage depends on the plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether this hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    New York’s free Medicare counseling program is HIICAP. You can reach it through the state’s toll-free line at 1-800-701-0501. The state says callers are asked for their
+    county and are connected to the local program, so say Orange County. The
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">state HIICAP page</a> explains
+    what counselors cover. A directory lists the Ida Cornell Branch of the Woodbury Public Library at 23 Smith Clove Road in Central Valley, phone (845) 928-2114. Call before you go,
+    because hours can change.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Woodbury</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Woodbury’s ZIP codes, 10917 and 10930, start with 109. That puts you in the Westchester price region, even though you live in Orange County. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state
+      lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

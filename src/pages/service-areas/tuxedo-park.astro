@@ -1,0 +1,98 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Tuxedo Park in?',
+    a: 'The village’s ZIP code is 10987, which starts with 109. That puts you in the state’s Westchester region, not the Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Tuxedo Park?',
+    a: 'I did not find a hospital listed in the village. Good Samaritan Hospital is at 255 Lafayette Avenue in Suffern, and Garnet Health Medical Center is at 707 East Main Street in Middletown. A Medigap plan works with either one. A Medicare Advantage plan uses a network, so check by name.',
+  },
+  {
+    q: 'Do I need to come through the gate to meet you?',
+    a: 'No. I meet by phone or Zoom screen-share, so nobody needs to arrange a visit through the village gates. We can go over your plans from your own kitchen table.',
+  },
+  {
+    q: 'Does Orange County have a senior dining site in Tuxedo Park?',
+    a: 'The county’s Senior Dining Program lists sites in Blooming Grove, Chester, Cornwall, Greenwood Lake and Montgomery, plus St. Paul’s Methodist Church. It lists none in Tuxedo Park. Call the Office for the Aging at 845-615-3700 to ask about other help.',
+  },
+];
+---
+
+<TownPage
+  name="Tuxedo Park"
+  slug="tuxedo-park"
+  county="orange"
+  seoTitle="Medicare Help in Tuxedo Park, NY | Farnham Senior Health"
+  description="Medicare help for Tuxedo Park, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, village services and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Tuxedo Park, in the Town of Tuxedo."
+  wikiPath="Tuxedo_Park,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10987)"
+  mapQuery="Tuxedo Park, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Harriman', slug: 'harriman' }, { name: 'Greenwood Lake', slug: 'greenwood-lake' }, { name: 'Monroe', slug: 'monroe' }, { name: 'Warwick', slug: 'warwick' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Tuxedo Park, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the village. Tuxedo Park is a gated
+    village in the Town of Tuxedo. Its ZIP code is priced in the Westchester region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Tuxedo Park compare Medicare Supplement, Part D and Medicare Advantage plans. Because I work by phone and Zoom, the gates are never in the way.
+  </Fragment>
+
+  <h2>A planned village with gates</h2>
+  <p>
+    The village says it was founded in 1886. It was listed on the National Register of Historic Places on March 13, 1980. The Town of Tuxedo was formed in 1890 from part of the
+    Town of Monroe. The village was incorporated in 1952. The village has three lakes: Tuxedo Lake, Pond No. 3 and Wee Wah Lake. Village Hall is at 80 Lorillard Road, ZIP code 10987.
+    The village runs a Main Gate on Route 17 and a South Gate, and village police run both. For the town around it, see my <a href="/service-areas/tuxedo">Tuxedo page</a>.
+  </p>
+
+  <h2>Village services for residents</h2>
+  <p>
+    Wee Wah Park and Beach Club is open year-round to village residents. Swimming in summer requires a membership. The membership list includes a Senior Citizen category for
+    ages 65 and up. The village also keeps a prescription drug disposal kiosk that is open at all hours. Officers will collect medications from residents who cannot travel. If you
+    want to check which plans cover your medications, I can help with that. See <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+  <p>
+    The Tuxedo Park Library is at 227 Route 17. Its website lists a digital navigator, tech appointments, public computers and a notary public. Those help when you need to set up an
+    online Medicare account or copy a form.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I did not find a hospital listed in the village. Good Samaritan Hospital, part of WMCHealth, is at 255 Lafayette Avenue in Suffern. Garnet Health Medical Center is at 707 East
+    Main Street in Middletown. Each plan type treats a hospital differently.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether each hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    The Orange County Office for the Aging runs
+    <a href="https://www.orangecountyny.gov/1424/Health-Ins-Info-Counseling-Assistance-Pr" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. The county lists its HIICAP line as 845-862-5315. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Tuxedo Park</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      The village’s ZIP code, 10987, starts with 109, so you fall in the state’s Westchester price region. That is different from Newburgh and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,4 +1,5 @@
 ---
+import PlacesList from '../../components/PlacesList.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
@@ -99,6 +100,14 @@ const schema = { '@context': 'https://schema.org', '@graph': [
         lower-cost option for you. And because New York’s guaranteed issue means you’re never locked in, there’s no harm in getting a
         clear-eyed comparison — before or after you decide.
       </p>
+
+      <h2>Places in Westchester County I serve</h2>
+      <p>
+        Every place below has its own page, with the state price region, local senior services and answers for that town. For the plans themselves, see <a href="/services/medicare-supplement">Medicare Supplement</a>,
+        <a href="/services/prescription-drug-plans">Part D drug plans</a> and <a href="/services/medicare-advantage">Medicare Advantage</a>.
+      </p>
+      <PlacesList county="westchester" />
+      
 
       <h2>How we meet</h2>
       <p>

@@ -1,0 +1,97 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Tarrytown in?',
+    a: 'Tarrytown ZIP code 10591 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Tarrytown?',
+    a: 'The hospital I verified is Phelps Hospital, at 701 North Broadway in Sleepy Hollow. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Does Tarrytown have free rides for seniors?',
+    a: 'The Village of Tarrytown lists a Senior Shuttle that gives free rides to local medical appointments, grocery stores and pharmacies. Call Village Hall at (914) 631-1885 to ask how it works.',
+  },
+  {
+    q: 'Can you help if I live in Tarrytown but my mail says Sleepy Hollow?',
+    a: 'Yes. The two villages are separate governments but share ZIP code 10591. I meet by phone or Zoom, so I can help in either one.',
+  },
+];
+---
+
+<TownPage
+  name="Tarrytown"
+  slug="tarrytown"
+  county="westchester"
+  seoTitle="Medicare Help in Tarrytown, NY | Farnham Senior Health"
+  description="Medicare help for Tarrytown, NY: Medigap, Part D and Medicare Advantage, Westchester prices, the free senior shuttle and counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Tarrytown."
+  wikiPath="Tarrytown,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10591)"
+  mapQuery="Tarrytown, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Sleepy Hollow', slug: 'sleepy-hollow' }, { name: 'Dobbs Ferry', slug: 'dobbs-ferry' }, { name: 'Greenburgh', slug: 'greenburgh' }, { name: 'Mount Pleasant', slug: 'mount-pleasant' }, { name: 'Ossining', slug: 'ossining' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Tarrytown, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Tarrytown. The village lists a
+    free senior shuttle, and Phelps Hospital is in Sleepy Hollow. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Tarrytown compare Medicare Supplement, Part D and Medicare Advantage plans. Tarrytown shares ZIP code 10591 with its northern neighbor, Sleepy Hollow, and
+    both are priced in the state’s Westchester region.
+  </Fragment>
+
+  <h2>Tarrytown, one stop at a time</h2>
+  <p>
+    Village offices are at One Depot Plaza. Warner Library is at 121 North Broadway. The Tarrytown Music Hall, a nonprofit, is at 13 Main Street. Lyndhurst, a site of the National
+    Trust for Historic Preservation, is at 635 South Broadway. The TaSH Farmers Market serves both Tarrytown and Sleepy Hollow. When we talk, I ask where you get your care and
+    where you shop for prescriptions, because both can shape which plan fits.
+  </p>
+
+  <h2>The hospital question</h2>
+  <p>
+    Tarrytown has no hospital that I could confirm from an official source. The one I verified is Phelps Hospital, at 701 North Broadway in Sleepy Hollow, the next village north. Here is how each kind
+    of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including Phelps.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether Phelps and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Senior help in and around Tarrytown</h2>
+  <p>
+    The village lists Tarrytown Senior Citizen Services under its Parks and Recreation Department, along with the free Senior Shuttle. The Neighborhood House, at 43 Wildey Street,
+    offers classes and hot meals for seniors. Westchester County lists a Senior Nutrition Program at 114 North Washington Avenue, phone (914) 631-2717.
+  </p>
+  <p>
+    For free Medicare counseling, the county’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. The Westchester Library System
+    lists walk-in help from
+    <a href="https://seniors.westchesterlibraries.org/senior-benefits/" rel="nofollow noopener" target="_blank">HIICAP-certified counselors</a>
+    at several libraries. One is the Greenburgh Public Library, at 300 Tarrytown Road in Elmsford. Check the page for current dates.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Tarrytown</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Tarrytown’s ZIP code, 10591, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

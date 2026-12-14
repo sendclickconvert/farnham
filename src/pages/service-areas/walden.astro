@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Walden in?',
+    a: 'Walden ZIP code 12586 starts with 125, which puts you in the state’s Mid-Hudson region. Many other Orange County ZIP codes start with 109 and fall in the Westchester region instead. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Walden?',
+    a: 'I could not confirm a hospital in Walden. The nearest one I verified is Garnet Health Medical Center at 707 East Main Street in Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Is there a senior club or senior bus for Walden residents?',
+    a: 'The village’s 2024 guide lists a Senior Citizen Club that meets Tuesdays at 1 p.m. at the Walden Firehouse. It also lists the Town of Montgomery Senior Bus for people 60 and older. Call 845-457-2622 to confirm current service.',
+  },
+  {
+    q: 'Can you help me if my address is just outside the village?',
+    a: 'Yes. Medicare treats you the same wherever you live. I meet by phone or Zoom. That works in the village, in nearby parts of Montgomery or on a back road.',
+  },
+];
+---
+
+<TownPage
+  name="Walden"
+  slug="walden"
+  county="orange"
+  seoTitle="Medicare Help in Walden, NY | Farnham Senior Health"
+  description="Local Medicare help for the Village of Walden, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, the senior club and senior bus. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Walden, on the Wallkill River."
+  wikiPath="Walden,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12586)"
+  mapQuery="Walden, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Montgomery', slug: 'montgomery' }, { name: 'Wallkill', slug: 'wallkill' }, { name: 'Crawford', slug: 'crawford' }, { name: 'Middletown', slug: 'middletown' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Walden, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Walden. The village has a
+    senior club, a library and a senior bus. Its ZIP code prices in the Mid-Hudson region. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Walden compare Medicare Supplement, Part D and Medicare Advantage plans. Walden is in the Mid-Hudson price region, which is not true of every Orange County
+    town. I could not confirm a hospital inside the village.
+  </Fragment>
+
+  <h2>Medicare in Walden</h2>
+  <p>
+    Village Hall is at 1 Municipal Square. The village’s own guide places Walden on the Wallkill River, at the crossroads of Routes 208 and 52. Walden was a knife-making town. A statue of
+    President McKinley at that crossroads was paid for with money left by the president of the U.S. Knife Company. The village runs several parks, including Wooster Memorial
+    Grove, Bradley Park and James W. Olley Community Park. Residents use the Valley Central School District.
+  </p>
+
+  <h2>Hospitals and doctors for Walden residents</h2>
+  <p>
+    I could not confirm a hospital in Walden. The nearest one I verified is Garnet Health Medical Center, at 707 East Main Street in Middletown. A trip to Middletown is a real
+    factor when you compare plans.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether the hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Neighbors helping neighbors</h2>
+  <p>
+    The village’s 2024 guide lists several things that matter to older residents. The Walden Senior Citizen Club meets Tuesdays at 1 p.m. at the Walden Firehouse, 230 Old Orange
+    Avenue, with trips, aerobics classes and speakers. The Walden Sunshine Society lends walkers, wheelchairs and other medical equipment free of charge. The Josephine-Louise Public
+    Library, also called Walden Public Library, is at 5 Scofield Street.
+  </p>
+  <p>
+    The Town of Montgomery runs a Senior Bus for people 60 and older. The guide says it makes two medical runs each month to sites in Middletown. The town’s Dial-A-Bus also serves
+    Walden, and the guide lists a reduced senior fare. Call 845-457-2622 to confirm what is running now.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York runs a free Medicare counseling program called
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Its helpline, 1-800-701-0501,
+    routes you to your local program by ZIP code. The Orange County Office for the Aging is at 40 Matthews Street in Goshen. I am an independent agent, and the first conversation with
+    me is no-cost. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Walden</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I can also explain
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Walden’s ZIP code, 12586, starts with 125, so you fall in the Mid-Hudson price region, as in Newburgh and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

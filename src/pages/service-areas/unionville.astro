@@ -1,0 +1,99 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Unionville in?',
+    a: 'Unionville ZIP code 10988 starts with 109, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code, not your county or your closeness to New Jersey. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Unionville?',
+    a: 'I could not confirm a hospital in the village. The hospital I verified at a street address is Garnet Health Medical Center, 707 East Main Street, Middletown. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Does living so close to New Jersey change my Medicare options?',
+    a: 'Your plan options depend on your New York address, not on how near the state line is. A Medigap plan lets you use any provider that accepts Medicare. A Medicare Advantage plan uses a network, so ask whether a New Jersey doctor you use is in it.',
+  },
+  {
+    q: 'Can you help me if I live in Unionville?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so you do not need to travel to see me.',
+  },
+];
+---
+
+<TownPage
+  name="Unionville"
+  slug="unionville"
+  county="orange"
+  seoTitle="Medicare Help in Unionville, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Unionville, NY, at the New Jersey line: Medigap, Part D, Medicare Advantage, Westchester-region prices, free counseling."
+  subtitle="Plain-English Medicare guidance for the Village of Unionville, inside the Town of Minisink."
+  wikiPath="Unionville,_Orange_County,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10988)"
+  mapQuery="Unionville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Minisink', slug: 'minisink' }, { name: 'Port Jervis', slug: 'port-jervis' }, { name: 'Middletown', slug: 'middletown' }, { name: 'Mount Hope', slug: 'mount-hope' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Unionville, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Unionville and the Town
+    of Minisink around it. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Village of Unionville compare Medicare Supplement, Part D and Medicare Advantage plans. Unionville is a village inside the Town of
+    <a href="/service-areas/minisink">Minisink</a>, right at the New Jersey line, and I could not confirm a hospital in it. That makes hospital and doctor access a main question.
+  </Fragment>
+
+  <h2>A village at the state line</h2>
+  <p>
+    Unionville lies on NY Route 284, close to the New Jersey border. It became a village in 1871, when it separated from the Town of Minisink. The village
+    has its own government. Its Village Office is at 7 Main Street, Unionville, NY. A mayor and four trustees make up the Board of Trustees, and a village clerk takes
+    care of village records. The village budget year begins June 1.
+  </p>
+  <p>
+    The Town of Minisink is separate. Its town hall is at 20 Roy Smith Drive, Westtown, NY 10998.
+  </p>
+
+  <h2>Hospitals, doctors and the state line</h2>
+  <p>
+    I could not confirm a hospital inside the village. The hospital I verified at a street address is Garnet Health Medical Center, at 707 East Main Street in Middletown.
+    Port Jervis Community Hospital, part of the Westchester Medical Center Health Network, is another hospital in the area. I have not measured drives from your door, so
+    check the distances yourself.
+  </p>
+  <p>
+    If you see a doctor across the state line, the plan type matters.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name, including any in New Jersey.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York runs HIICAP, a free Medicare counseling program. The state
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP page</a>
+    lists a helpline, 1-800-701-0501. The helpline asks for your county and routes you to the local program.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Unionville</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care
+    year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Unionville’s ZIP code, 10988, starts with 109, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for
+      your region.
+    </p>
+  </Fragment>
+</TownPage>

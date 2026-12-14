@@ -1,0 +1,108 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Warwick in?',
+    a: 'Warwick ZIP code 10990 starts with 109, so you are in the state’s Westchester price region, even though Warwick is in Orange County. Greenwood Lake’s ZIP code, 10925, also starts with 109.',
+  },
+  {
+    q: 'Does Warwick have a hospital?',
+    a: 'I could not confirm a hospital address in Warwick from an official source, so I do not list one. The hospital I verified in Orange County is Garnet Health Medical Center, at 707 East Main Street in Middletown. A Medigap plan works at any hospital that accepts Medicare, and a Medicare Advantage plan depends on its network.',
+  },
+  {
+    q: 'Does the Town of Warwick help older residents with rides?',
+    a: 'Yes. The Town runs Dial-A-Ride at 845-986-2877, with a reduced fare for seniors 60 and older and for Medicare card holders. Its Friendly Visitor Program, at 845-986-1124 ext. 400, lists rides to medical appointments.',
+  },
+  {
+    q: 'Can you help if I live in Greenwood Lake, Florida or Pine Island?',
+    a: 'Yes. I meet by phone or Zoom, so it does not matter which village or hamlet you live in. All of them are in the Town of Warwick.',
+  },
+];
+---
+
+<TownPage
+  name="Warwick"
+  slug="warwick"
+  county="orange"
+  seoTitle="Medicare Help in Warwick, NY | Farnham Senior Health"
+  description="Local Medicare help for Warwick, Greenwood Lake and Florida, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices, senior clubs and rides."
+  subtitle="Plain-English Medicare guidance for the Town of Warwick, including Greenwood Lake, Florida and Pine Island."
+  wikiPath="Warwick,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10990 and 10925)"
+  mapQuery="Warwick, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Goshen', slug: 'goshen' }, { name: 'Chester', slug: 'chester' }, { name: 'Monroe', slug: 'monroe' }, { name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Wawayanda', slug: 'wawayanda' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Warwick, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Warwick, including the Villages of Warwick,
+    Greenwood Lake and Florida. Your ZIP code starts with 109, so you are in the Westchester price region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Warwick compare Medicare Supplement, Part D and Medicare Advantage plans. The Town of Warwick runs its own senior services, and I explain how plans fit around them.
+  </Fragment>
+
+  <h2>Three villages and several hamlets, one town</h2>
+  <p>
+    The Town of Warwick lists three villages: Warwick, Greenwood Lake and Florida. It also lists the hamlet of Pine Island, and names Sterling Forest, Amity, Bellvale and Edenville as
+    hamlets. Town Hall is at 132 Kings Highway in Warwick, and it is open Monday through Friday from 8:30 am to 4:00 pm. The phone is 845-986-1120 ext. 241. Warwick’s ZIP code is
+    10990. Wikipedia lists Greenwood Lake’s as 10925 and says the lake crosses the New York and New Jersey line. Plan prices follow your ZIP code, and all of these ZIP codes begin
+    with 109.
+  </p>
+
+  <h2>Senior clubs and the Senior Center</h2>
+  <p>
+    The Town lists seven senior clubs for adults 55 and older, spread across the town. Two meet at the Warwick Senior Center behind Town Hall: Warwick Valley Seniors on Wednesdays at
+    noon and Warwick Golden Senior Citizens on Thursdays at 11:30 am. Three meet at the Seward Senior Center, at 1 Cohen Circle in Florida. Greenwood Lake Senior Citizens meet Tuesday
+    through Friday at the Community Center, 132 Windermere Avenue. Pine Island Seniors meet at 16 Legion Road. Times can change, so call the contact the Town lists before you go.
+  </p>
+
+  <h2>Rides and the Friendly Visitor Program</h2>
+  <p>
+    Warwick Dial-A-Ride serves the town, the Villages of Florida and Greenwood Lake, and Pine Island. It runs Monday through Friday from 8:00 am to 4:30 pm. The Town lists a $1.00 fare for seniors 60 and older, disabled riders and Medicare card holders. Call to ask what verification is required. The phone is 845-986-2877.
+  </p>
+  <p>
+    The Friendly Visitor Program is run with Jewish Family Service of Orange County. It is free for adults 60 and older and adults with disabilities. The program lists rides to medical appointments, grocery help, social visits and check-in calls. Call 845-986-1124 ext. 400.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital address in Warwick from an official source, so I do not name one here. The hospital I verified in Orange County is Garnet Health Medical Center, at
+    707 East Main Street in Middletown. How a hospital fits with your coverage depends on the plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, in or out of the county.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    New York’s free Medicare counseling program is HIICAP. You can reach it through the state’s toll-free line at 1-800-701-0501. The state says callers are asked for their
+    county and are connected to the local program, so say Orange County. The
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">state HIICAP page</a> explains
+    what counselors cover. The Albert Wisner Public Library is at One McFarland Drive in Warwick, and its phone is (845) 986-1047. It lists homebound library services, so call and ask.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Warwick</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Warwick’s ZIP code, 10990, starts with 109. That puts you in the Westchester price region, not the Mid-Hudson region used in much of Ulster and Dutchess. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the
+      state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

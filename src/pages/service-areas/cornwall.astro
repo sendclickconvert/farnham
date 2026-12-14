@@ -1,0 +1,105 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Cornwall in?',
+    a: 'Cornwall ZIP code 12518 and Cornwall-on-Hudson ZIP code 12520 both start with 125. That puts you in the state’s Mid-Hudson region. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Cornwall?',
+    a: 'Montefiore St. Luke’s Cornwall Hospital has a Cornwall campus at 19 Laurel Avenue. The hospital says its emergency department is at its Newburgh campus. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where is the Cornwall senior center?',
+    a: 'Munger Cottage, at 40 Munger Drive, is the town’s senior center for people 60 and older. The Recreation Department number is (845) 534-2070.',
+  },
+  {
+    q: 'Do I have to travel to meet with you?',
+    a: 'No. I meet by phone or Zoom screen-share, so you can review plans from home.',
+  },
+];
+---
+
+<TownPage
+  name="Cornwall"
+  slug="cornwall"
+  county="orange"
+  seoTitle="Medicare Help in Cornwall, NY | Farnham Senior Health"
+  description="Local Medicare help for Cornwall and Cornwall-on-Hudson, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, Munger Cottage and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Cornwall and the Village of Cornwall-on-Hudson."
+  wikiPath="Cornwall,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12518 and 12520)"
+  mapQuery="Cornwall, NY"
+  faqs={faqs}
+  nearby={[{ name: 'New Windsor', slug: 'new-windsor' }, { name: 'Highlands', slug: 'highlands' }, { name: 'Blooming Grove', slug: 'blooming-grove' }, { name: 'Newburgh', slug: 'newburgh' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Cornwall, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Cornwall and the Village of
+    Cornwall-on-Hudson. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Cornwall compare Medicare Supplement, Part D and Medicare Advantage plans. The town has a senior center, a library and a hospital campus of its own, so there is a lot
+    to match against your plan.
+  </Fragment>
+
+  <h2>One town, two ZIP codes</h2>
+  <p>
+    The Town of Cornwall includes the Village of Cornwall-on-Hudson. Town Hall is at 183 Main Street, Cornwall, NY 12518, and its phone is (845) 534-9100. Village Hall is at 325
+    Hudson Street, Cornwall-on-Hudson, NY 12520, and its phone is (845) 534-4200. Both ZIP codes start with 125. That matters for your Medigap price region, which the state sets by the
+    first three digits.
+  </p>
+
+  <h2>Hospital care in Cornwall</h2>
+  <p>
+    Montefiore St. Luke’s Cornwall Hospital has a Cornwall campus at 19 Laurel Avenue. The hospital’s website lists a physical therapy entrance there. It also lists Medical Group offices at 21 Laurel
+    Avenue, Suite 280. It says the emergency department is on the Newburgh campus, at 70 Dubois Street in Newburgh. Your plan decides how freely you can use these.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check the hospital and your doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Munger Cottage and the senior bus</h2>
+  <p>
+    The Recreation Department runs Munger Cottage, at 40 Munger Drive, for people 60 and older. Its page lists bridge, mahjong, gentle yoga, line dancing and a monthly Golden Age Club. It
+    also lists a lunch program with the Orange County Office for the Aging, free tax help by appointment, and Medicare counseling by appointment. The senior bus runs daily lunch and
+    shopping trips from Idlewild Creek. Call (845) 534-2070 for the schedule.
+  </p>
+  <p>
+    The Village Police Department runs a Safe Seniors Program. The Cornwall Public Library, at 395 Hudson Street, is the primary warming and cooling center for the town and village,
+    according to the village.
+  </p>
+
+  <h2>The Sands-Ring Homestead and the Wednesday market</h2>
+  <p>
+    The town runs the Sands-Ring Homestead Museum, a Dutch-colonial house from the 1700s. The town says it is on the National Register of Historic Places. A farmers market sets up in front
+    of Town Hall on Wednesdays from 11 a.m. to 5 p.m., from May through November.
+  </p>
+
+  <h2>Free counseling and classes</h2>
+  <p>
+    New York offers free Medicare counseling through
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">HIICAP</a>. Call the helpline at
+    1-800-701-0501 and say Orange County when asked. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Cornwall</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year and in a heavy-care year. If you
+    are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Cornwall’s ZIP codes, 12518 and 12520, both start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

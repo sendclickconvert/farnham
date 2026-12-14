@@ -1,0 +1,95 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Rosendale in?',
+    a: 'Rosendale ZIP code 12472 starts with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Rosendale?',
+    a: 'I could not confirm a hospital in Rosendale. HealthAlliance Hospital in Kingston is the one I would check first. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'Where do Rosendale seniors meet?',
+    a: 'The Rosendale Recreation Center is at 1055 Route 32. The town lists the Rosendale Seniors there on the 2nd and 4th Wednesday of each month. The county café serves lunch there on Fridays.',
+  },
+  {
+    q: 'I live in Cottekill, Tillson or High Falls. Can you still help me?',
+    a: 'Yes. I help people across the Town of Rosendale and meet by phone or Zoom. Your hamlet does not change how I work.',
+  },
+];
+---
+
+<TownPage
+  name="Rosendale"
+  slug="rosendale"
+  county="ulster"
+  seoTitle="Medicare Help in Rosendale, NY | Farnham Senior Health"
+  description="Medicare help for the Town of Rosendale, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, town senior programs and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Rosendale, from the village to the outlying hamlets."
+  wikiPath="Rosendale,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12472)"
+  mapQuery="Rosendale, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Marbletown', slug: 'marbletown' }, { name: 'New Paltz', slug: 'new-paltz' }, { name: 'Esopus', slug: 'esopus' }, { name: 'Kingston', slug: 'kingston' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Rosendale, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Rosendale. I could not
+    confirm a hospital inside the town, so how a plan handles hospitals is worth a close look. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Rosendale compare Medicare Supplement, Part D and Medicare Advantage plans. The town has no hospital that I could confirm, so it helps to know how each
+    plan type treats the hospitals you might use.
+  </Fragment>
+
+  <h2>Rosendale and its natural cement</h2>
+  <p>
+    The Century House Historical Society is at 668 Route 213, on the Snyder Estate. It describes itself as a not-for-profit group that preserves the industrial history of the
+    Rosendale natural cement region. It runs a cement museum and manages the Widow Jane Mine. Check its website for current visiting hours.
+  </p>
+  <p>
+    Town Offices are at 1915 Lucas Avenue in Cottekill, ZIP code 12419. The town lists five fire departments or districts: Bloomington, Cottekill, High Falls, Rosendale and Tillson.
+    I help people in all of those areas.
+  </p>
+
+  <h2>Getting care from Rosendale</h2>
+  <p>
+    I could not confirm a hospital inside the town. HealthAlliance Hospital in Kingston is the one I would check first. Confirm its address and services with the hospital.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check which hospitals and doctors are in it.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Rosendale Recreation Center is at 1055 Route 32. The town lists the Rosendale Seniors there on the 2nd and 4th Wednesday of each month. They meet from 1 to 3. The Ulster County
+    Community Café serves lunch there on Fridays at 11:30. You must reserve a seat by calling (845) 443-8836. The Rosendale Library is at 264 Main Street and is open
+    on Saturdays.
+  </p>
+  <p>
+    The Ulster County Office for the Aging lists rides for people 60 and older, including volunteer drivers to medical visits. Its
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP program</a>
+    gives free Medicare counseling at 1003 Development Court in Kingston. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a>.
+  </p>
+
+  <h2>How I work with people in Rosendale</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a heavy-care year.
+    If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Rosendale’s ZIP code, 12472, starts with 124, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

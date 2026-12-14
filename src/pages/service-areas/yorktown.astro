@@ -1,0 +1,106 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Yorktown in?',
+    a: 'Yorktown Heights ZIP code 10598 starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Yorktown?',
+    a: 'I could not confirm a hospital inside the town. NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. Northern Westchester Hospital is at 400 East Main Street in Mount Kisco. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network.',
+  },
+  {
+    q: 'Where is the Yorktown senior center?',
+    a: 'The Senior Nutrition Center is in the Albert A. Capellini Community and Cultural Center, 1974 Commerce Street in Yorktown Heights. The phone is 914-962-7447. The town defines seniors as permanent residents aged 60 and over.',
+  },
+  {
+    q: 'Where can I get Medicare counseling near Yorktown?',
+    a: 'In fall 2026 the Westchester Library System listed walk-in HIICAP counseling at the Capellini Center and at the John C. Hart Memorial Library in Shrub Oak. Call 914-813-6100 to ask about other dates.',
+  },
+];
+---
+
+<TownPage
+  name="Yorktown"
+  slug="yorktown"
+  county="westchester"
+  seoTitle="Medicare Help in Yorktown, NY | Farnham Senior Health"
+  description="Local Medicare help for Yorktown, NY: Medigap, Part D, Medicare Advantage, Westchester prices, the Capellini senior center and county counseling."
+  subtitle="Plain-English Medicare guidance for the Town of Yorktown, from Yorktown Heights to Shrub Oak."
+  wikiPath="Yorktown,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10598)"
+  mapQuery="Yorktown Heights, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Somers', slug: 'somers' }, { name: 'Cortlandt', slug: 'cortlandt' }, { name: 'New Castle', slug: 'new-castle' }, { name: 'Ossining', slug: 'ossining' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Yorktown, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Yorktown. The town runs a
+    senior nutrition center at the Capellini Center, where free walk-in Medicare counseling was offered this fall. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Yorktown compare Medicare Supplement, Part D and Medicare Advantage plans. The county listed free walk-in Medicare counseling at the town’s senior center and at its library this fall.
+    I could not confirm a hospital inside the town.
+  </Fragment>
+
+  <h2>Five hamlets, four school districts</h2>
+  <p>
+    The Town of Yorktown covers about forty square miles in northern Westchester. Its website names five business hamlets: Mohegan Lake, Shrub Oak, Jefferson Valley, Crompond
+    and Yorktown Heights. Town Hall, at 363 Underhill Avenue, was built in 1935. Four public school districts serve the town: Croton-Harmon, Ossining, Lakeland and Yorktown.
+    Two fire districts cover it, Yorktown Heights and Lake Mohegan, along with the Yorktown and Mohegan volunteer ambulance corps.
+  </p>
+
+  <h2>The Capellini Center and senior services</h2>
+  <p>
+    The town runs its senior services in the Albert A. Capellini Community and Cultural Center at 1974 Commerce Street. The Senior Nutrition Center serves a hot lunch Monday
+    to Friday at noon. You reserve at least a day ahead, by 1 p.m. The town also delivers meals to eligible homebound seniors. A town bus runs on weekdays to the nutrition
+    program and to local supermarkets. Blood pressure screening is weekly, and sugar screening is on the second Wednesday of each month. Call 914-962-7447.
+  </p>
+  <p>
+    For medical rides, the town’s transportation page points to RideConnect Westchester. It schedules volunteer and bus rides at 914-242-7433. The
+    town’s Senior Advisory Committee meets on the third Friday of the month at 1 p.m. in Town Hall.
+  </p>
+
+  <h2>Getting hospital care from Yorktown</h2>
+  <p>
+    I could not confirm a hospital inside Yorktown. I verified two. NewYork-Presbyterian Hudson Valley Hospital is at 1980 Crompond Road in Cortlandt Manor. Northern
+    Westchester Hospital is at 400 East Main Street in Mount Kisco. Your plan decides whether you can use either one.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Pines Bridge, the Old Put and the museum</h2>
+  <p>
+    The town says it was first settled in 1683 and incorporated in 1788. Its website describes the Battle of Pines Bridge, fought on May 14, 1781. The fight took place at a Croton River crossing
+    inside today’s town. The Yorktown Museum, on the top floor of the Capellini Center, is open weekdays from 9 a.m. to 4 p.m. It has a recreated 18th century home, a room on the
+    Old Put railroad and a Mohegan village display. The town’s parks list includes Granite Knolls Park, Turkey Mountain Nature Preserve and Sylvan Glen Park Preserve.
+  </p>
+
+  <h2>Free counseling, and how I work with you</h2>
+  <p>
+    Westchester County runs a Medicare Information Line at 914-813-6100. It connects you with counselors certified in
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. During fall 2026 open enrollment, the library system listed walk-in days at the Capellini Center. It also listed days at the John C. Hart Memorial Library, 1130 East
+    Main Street in Shrub Oak. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Yorktown Heights ZIP code 10598 starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

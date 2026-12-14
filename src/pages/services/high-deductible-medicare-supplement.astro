@@ -3,7 +3,9 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHero from '../../components/PageHero.astro';
 import CTASection from '../../components/CTASection.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
+import AuthorByline from '../../components/AuthorByline.astro';
 import { BUSINESS, MEDICARE_2027 } from '../../data/site';
+import { NY_RATES, money } from '../../data/medigap-rates';
 
 const title = 'High-Deductible Medicare Supplement Insurance (Plan G)';
 const description = 'High-Deductible Plan G is a Medigap plan with the same benefits as standard Plan G, a lower premium and a higher deductible. See if it fits your situation.';
@@ -16,9 +18,44 @@ const schema = {
     { '@type': 'WebPage', '@id': `${BUSINESS.url}/services/high-deductible-medicare-supplement#webpage`, name: title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead', 'h2'] } },
   ],
 };
+
+const faqs = [
+  {
+    "q": "What is the High-Deductible Plan G deductible in 2027?",
+    "a": "Medicare.gov lists it as $3,050 for 2027. You pay covered costs up to that amount. After that, the plan pays like standard Plan G for the rest of the year."
+  },
+  {
+    "q": "Is the High-Deductible Plan G premium lower?",
+    "a": "New York lists Mid-Hudson premiums of $60.25 to $99.74 a month for High-Deductible Plan G. It lists $336.25 to $666.60 for standard Plan G. These are state ranges, not quotes."
+  },
+  {
+    "q": "Does High-Deductible Plan G have the same benefits as standard Plan G?",
+    "a": "Yes, once the deductible is met. Before that, you pay the covered costs yourself, up to the deductible."
+  }
+];
+const baseNodes = (schema['@graph'] ?? [schema]).filter((n) => n['@type'] !== 'WebPage').map(({ '@context': _c, ...n }) => n);
+const pageSchema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    ...baseNodes,
+    {
+      '@type': 'WebPage',
+      '@id': `${BUSINESS.url}/services/high-deductible-medicare-supplement#webpage`,
+      url: `${BUSINESS.url}/services/high-deductible-medicare-supplement`,
+      name: title,
+      inLanguage: 'en-US',
+      isPartOf: { '@id': `${BUSINESS.url}/#website` },
+      author: { '@id': `${BUSINESS.url}/#agent` },
+      reviewedBy: { '@id': `${BUSINESS.url}/#agent` },
+      dateModified: '2026-12-14',
+      speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.lead'] },
+    },
+    { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+  ],
+};
 ---
 
-<BaseLayout title={title} description={description} schema={schema}>
+<BaseLayout title={title} description={description} schema={pageSchema}>
   <PageHero
     title="High-Deductible Medicare Supplement Insurance"
     subtitle="The same coverage as standard Plan G — at a lower monthly premium. Here's how it works and who it fits."
@@ -50,6 +87,9 @@ const schema = {
         deductible — and for many people, even that amount compares favorably to a full year of standard Plan G premiums. You
         trade a lower monthly premium for a higher deductible. You only pay if you actually need care.
       </p>
+      <p class="text-sm text-navy-500 -mt-2">
+        Written by <a href="/about">Jim Farnham, MS, MBA</a>, Licensed Agent / Insurance Broker (NY license {BUSINESS.nyLicense}). Last updated December 14, 2026.
+      </p>
 
       <h2>How does High-Deductible Plan G work?</h2>
       <p>Here's the trade-off:</p>
@@ -71,6 +111,42 @@ const schema = {
           </ul>
         </div>
       </div>
+
+      <h2>What the state lists for High-Deductible Plan G</h2>
+      <p>
+        New York publishes Medigap price tables by region. Your region comes from the first three digits of your ZIP code, not your county.
+        <a href="https://www.medicare.gov/health-drug-plans/medigap/basics/compare-plan-benefits" rel="nofollow noopener" target="_blank">Medicare.gov</a>
+        lists the 2027 deductible for High-Deductible Plan G as {MEDICARE_2027.hdDeductible}.
+      </p>
+      <div class="not-prose my-6 overflow-x-auto rounded-xl border border-navy-100">
+        <table class="w-full text-left text-sm">
+          <thead class="bg-navy-50 text-navy-700">
+            <tr>
+              <th class="px-4 py-3 font-heading font-semibold">Region (ZIP starts with)</th>
+              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
+              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-navy-100 text-navy-700">
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.midHudson.name} ({NY_RATES.regions.midHudson.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.hdG.min)} to {money(NY_RATES.regions.midHudson.hdG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.planG.min)} to {money(NY_RATES.regions.midHudson.planG.max)}</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3">{NY_RATES.regions.westchester.name} ({NY_RATES.regions.westchester.zips})</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.hdG.min)} to {money(NY_RATES.regions.westchester.hdG.max)}</td>
+              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.planG.min)} to {money(NY_RATES.regions.westchester.planG.max)}</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="text-sm text-navy-500">
+        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums effective
+        {NY_RATES.effective}, checked {NY_RATES.checked}. These are ranges, not quotes, and I do not represent every insurer the state lists. New York had not
+        posted final 2027 regional tables when I checked, so 2027 prices may differ. The ranges for the two plans overlap once you add the deductible, so the
+        right answer depends on how much care you use. <a href="/high-deductible-plan-g-worth-it">Read whether it is worth it</a>.
+      </p>
 
       <h2>With the high-deductible option, here's what you retain</h2>
       <ul>
@@ -176,12 +252,33 @@ const schema = {
         <a href={`tel:${BUSINESS.phoneClean}`} class="btn-accent text-base px-7 py-3">Call {BUSINESS.phone}</a>
       </div>
 
+      <h2>Common questions</h2>
+      <div class="not-prose space-y-5">
+        {faqs.map((f) => (
+          <div class="card">
+            <h3 class="font-heading font-semibold text-crst-primary text-lg mb-2">{f.q}</h3>
+            <p class="text-navy-700 leading-relaxed m-0">{f.a}</p>
+          </div>
+        ))}
+      </div>
+
       <h2>Go deeper on High-Deductible Plan G</h2>
       <ul>
         <li><a href="/high-deductible-plan-g-worth-it">Is a High-Deductible Plan Worth it...the Pros &amp; Cons</a></li>
         <li><a href="/high-deductible-plan-g-vs-plan-g">High-Deductible Plan G vs. standard Plan G</a></li>
         <li><a href="/switch-high-deductible-plan-g-to-plan-g">Can you switch out of High-Deductible Plan G later?</a></li>
+        <li><a href="/new-york-high-deductible-plan-g">High-Deductible Plan G in New York</a>: why the state rules matter.</li>
+        <li><a href="/medicare-supplement/when-can-you-change-your-medigap-plan">When can you change your Medigap plan?</a></li>
+        <li><a href="/medigap-open-enrollment">When can you enroll in Medigap?</a></li>
+        <li><a href="/medigap-pros-and-cons">The pros and cons of Medigap</a></li>
+        <li><a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage?</a></li>
       </ul>
+      <p>
+        Looking for plan details beyond the deductible? See <a href="/services/medicare-supplement">what a standard Plan G pays and what Medigap costs in the Hudson Valley</a>,
+        or compare it with <a href="/services/medicare-advantage">Medicare Advantage</a> and <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+      </p>
+
+      <p>I help people with Medicare across <a href="/service-areas/ulster-county">Ulster</a>, <a href="/service-areas/dutchess-county">Dutchess</a>, <a href="/service-areas/orange-county">Orange</a> and <a href="/service-areas/westchester-county">Westchester</a> counties in New York, and in Connecticut, by phone or Zoom. See <a href="/service-areas">all the places I serve</a>. I look up the price region for your ZIP code and run the numbers for your year with you.</p>
 
       <div class="not-prose mt-8">
         <Disclaimer variant="tpmo" />

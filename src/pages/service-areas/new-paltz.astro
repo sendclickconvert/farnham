@@ -1,0 +1,105 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is New Paltz in?',
+    a: 'New Paltz ZIP codes start with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code, not from your county. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in New Paltz, and will my plan cover the nearby ones?',
+    a: 'I could not confirm a hospital inside New Paltz. SUNY New Paltz’s health center names HealthAlliance Hospital in Kingston, plus MidHudson Regional Hospital and Vassar Brothers Medical Center in Poughkeepsie, as nearby emergency rooms. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan works through a network, so check each hospital by name.',
+  },
+  {
+    q: 'Is there free Medicare counseling near New Paltz?',
+    a: 'Yes. The Ulster County Office for the Aging runs HIICAP, New York’s free Medicare and health insurance counseling program. Counselors meet at the Office for the Aging in Kingston, and the office can arrange community appointments. I am a licensed agent, so I can also compare and explain specific plans.',
+  },
+  {
+    q: 'Can we meet in New Paltz?',
+    a: 'I meet by phone or Zoom screen-share, so you do not need to travel. Most people like Zoom because we can look at the numbers together on screen. A phone call works just as well.',
+  },
+];
+---
+
+<TownPage
+  name="New Paltz"
+  slug="new-paltz"
+  county="ulster"
+  seoTitle="Medicare Help in New Paltz, NY | Farnham Senior Health"
+  description="Local Medicare help for New Paltz, NY: Medigap, Part D and Medicare Advantage, with Mid-Hudson prices, nearby hospitals and free counseling. By phone or Zoom."
+  subtitle="Plain-English Medicare guidance for people in the Village and Town of New Paltz."
+  wikiPath="New_Paltz,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12561)"
+  mapQuery="New Paltz, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Kingston', slug: 'kingston' }, { name: 'Saugerties', slug: 'saugerties' }, { name: 'Woodstock', slug: 'woodstock' }, { name: 'Poughkeepsie', slug: 'poughkeepsie' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in New Paltz, from an independent agent.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village
+    and Town of New Paltz, by phone or Zoom. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in New Paltz compare Medicare Supplement, Part D and Medicare Advantage plans. Here is what is
+    different about Medicare in a college town where I could not confirm a hospital.
+  </Fragment>
+
+  <h2>Medicare in New Paltz</h2>
+  <p>
+    The Village of New Paltz was incorporated in 1887 and sits inside the Town of New Paltz. The village counted 7,324 people in the 2020 census, and the
+    town around it is larger. SUNY New Paltz, founded in 1828, and Historic Huguenot Street, a National Register historic district, give the village its
+    character. Mohonk Mountain House and the Shawangunk Ridge sit just outside it.
+  </p>
+  <p>
+    One practical question comes up again and again. How do you keep your doctors when the nearest hospitals are in another town?
+  </p>
+
+  <h2>The hospital question</h2>
+  <p>
+    I could not confirm a hospital inside New Paltz. SUNY New Paltz’s health center names HealthAlliance Hospital in Kingston, and MidHudson Regional Hospital
+    and Vassar Brothers Medical Center in Poughkeepsie, as the emergency rooms nearby. That matters when you pick a plan.
+  </p>
+  <ul>
+    <li>
+      <strong>With a <a href="/services/medicare-supplement">Medigap plan</a>,</strong> you can use any hospital or doctor that accepts Medicare. There is no network
+      to check.
+    </li>
+    <li>
+      <strong>With a <a href="/services/medicare-advantage">Medicare Advantage plan</a>,</strong> care runs through a network. Before you enroll, look up the
+      hospital you would actually use and the doctors you see now.
+    </li>
+  </ul>
+  <p>
+    For a deeper look at the trade-off, read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a>. If you take regular medications,
+    also check <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Ulster County Office for the Aging runs <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. Counselors meet at the office in Kingston, and the office can arrange community appointments. The county also
+    serves a community meal in New Paltz at the Town of New Paltz Community Center, 3 Veterans Drive. Reservations are required, so check the
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Food-and-Nutrition/Community-Cafes" rel="nofollow noopener" target="_blank">county’s schedule</a> first.
+  </p>
+  <p>
+    Elting Memorial Library, at 93 Main Street, is open to all Town of New Paltz residents, including village residents. Libraries are a common place to find free
+    programs. I teach no-cost Medicare 101 classes, and you can see the current list on the <a href="/events">classes page</a>.
+  </p>
+
+  <h2>How I work with people in New Paltz</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home in the village or at your desk on campus. We start with your doctors, your medications and how you like to
+    manage risk. Then we compare what each option would cost you in a light year and in a heavy-care year. If you are turning 65, start with
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a> and <a href="/medicare-initial-enrollment-period">the Initial Enrollment Period</a>.
+    If you already have a plan, <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      New Paltz ZIP codes start with 125, which puts you in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A
+      <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> lowers the monthly premium in exchange for a yearly deductible.
+      Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

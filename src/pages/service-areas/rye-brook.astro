@@ -1,0 +1,101 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Rye Brook in?',
+    a: 'Rye Brook’s ZIP code, 10573, starts with 105, which puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is Rye Brook the same as the City of Rye?',
+    a: 'No. Rye Brook is a village inside the Town of Rye, and the City of Rye is a separate government. your Medicare benefits are the same in both, and I meet by phone or Zoom wherever you live.',
+  },
+  {
+    q: 'Does Rye Brook have a senior center?',
+    a: 'A 2012 Westchester County planning study lists the Anthony J. Posillipo Community Senior Center at 32 Garibaldi Place, with hot meals and activities for seniors on weekdays. Call Village Hall at (914) 939-1121 to confirm current hours.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Rye Brook?',
+    a: 'The Westchester Library System has listed walk-in Medicare counseling at the Port Chester–Rye Brook Public Library, 1 Haseco Avenue in Port Chester. Check the current dates first. The county’s Medicare Information Line is (914) 813-6100.',
+  },
+];
+---
+
+<TownPage
+  name="Rye Brook"
+  slug="rye-brook"
+  county="westchester"
+  seoTitle="Medicare Help in Rye Brook, NY | Farnham Senior Health"
+  description="Medicare help for the Village of Rye Brook, NY: Medigap, Part D and Medicare Advantage, Westchester prices, senior center, counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Village of Rye Brook, in the Town of Rye."
+  wikiPath="Rye_Brook,_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10573)"
+  mapQuery="Rye Brook, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Rye', slug: 'rye' }, { name: 'Port Chester', slug: 'port-chester' }, { name: 'Harrison', slug: 'harrison' }, { name: 'White Plains', slug: 'white-plains' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Rye Brook, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Village of Rye Brook. A 2012 county study lists a senior center, and walk-in Medicare counseling has been listed at the library it shares with Port Chester. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Rye Brook compare Medicare Supplement, Part D and Medicare Advantage plans. The village sits inside the Town of Rye, and its ZIP code, 10573, falls in the
+    state’s Westchester price region.
+  </Fragment>
+
+  <h2>A young village on the Connecticut line</h2>
+  <p>
+    A 2012 Westchester County planning study says Rye Brook was incorporated on July 7, 1982. It was the last unincorporated area in the
+    <a href="/service-areas/rye">Town of Rye</a>. The study gives the village an area of 3.47 square miles. It borders Port Chester, the City of Rye and Harrison, and Greenwich,
+    Connecticut lies to the east. A portion of Westchester County Airport sits at the village’s northern tip. The same 2012 study lists Village Hall, with the police department, at 938 King
+    Street. The village phone is (914) 939-1121.
+  </p>
+
+  <h2>Doctors and hospitals across a state line</h2>
+  <p>
+    Rye Brook borders Greenwich, Connecticut. I have not listed a hospital for Rye Brook, because I could not verify one from an
+    official source. I ask which hospital you use and check it against each plan.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name, including any in Connecticut.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>The senior center and the library</h2>
+  <p>
+    The county study lists the Anthony J. Posillipo Community Senior Center at 32 Garibaldi Place. It says the center focuses on seniors during the weekday and offers hot meals and
+    activities. The study is from 2012, so call Village Hall to confirm the current hours. The county study says Rye Brook is served by the Port Chester–Rye Brook Public Library, at 1 Haseco
+    Avenue in Port Chester. It was founded in 1876, and the villages of Port Chester and Rye Brook fund it. The Westchester Library System has listed walk-in Medicare counseling there on Fridays in October and November 2026. Check the current dates before you go.
+  </p>
+
+  <h2>Ward’s Castle</h2>
+  <p>
+    The William E. Ward House, known as Ward’s Castle, is on the National Register of Historic Places. The National Park Service lists its address as Comly Avenue. The American Society of
+    Civil Engineers says it is built of reinforced concrete and was named a National Historic Civil and Concrete Engineering Landmark in 1977.
+  </p>
+
+  <h2>Free counseling and my classes</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a
+    <a href="https://seniorcitizens.westchestercountyny.gov/senior-programs-and-services/contact-us" rel="nofollow noopener" target="_blank">Medicare Information Line</a>
+    at (914) 813-6100. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Rye Brook</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and in a
+    heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Rye Brook’s ZIP code, 10573, starts with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

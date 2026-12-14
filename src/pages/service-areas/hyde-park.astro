@@ -1,0 +1,96 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Hyde Park in?',
+    a: 'Hyde Park ZIP code 12538 and Staatsburg ZIP code 12580 both start with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Hyde Park?',
+    a: 'The county’s hospital list shows none in Hyde Park. It lists Vassar Brothers Medical Center and MidHudson Regional Hospital in neighboring Poughkeepsie. A Medigap plan lets you use any hospital that accepts Medicare, while a Medicare Advantage plan depends on its network.',
+  },
+  {
+    q: 'Does Hyde Park have a county senior center?',
+    a: 'The Dutchess County Office for the Aging lists no Friendship Center in Hyde Park. It lists centers in Poughkeepsie at 114 Delafield Street and in Red Hook at 59 Fisk Street. Call ahead for days and hours.',
+  },
+  {
+    q: 'Do you help people in Staatsburg and the rest of the town?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so it does not matter which hamlet you live in. Medicare treats every address in the town the same way.',
+  },
+];
+---
+
+<TownPage
+  name="Hyde Park"
+  slug="hyde-park"
+  county="dutchess"
+  seoTitle="Medicare Help in Hyde Park, NY | Farnham Senior Health"
+  description="Medicare help for Hyde Park, NY: Medigap, Part D and Medicare Advantage, Mid-Hudson prices, Poughkeepsie hospitals and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Hyde Park, including Staatsburg."
+  wikiPath="Hyde_Park,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12538 and 12580)"
+  mapQuery="Hyde Park, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Poughkeepsie', slug: 'poughkeepsie' }, { name: 'Rhinebeck', slug: 'rhinebeck' }, { name: 'Red Hook', slug: 'red-hook' }, { name: 'Pleasant Valley', slug: 'pleasant-valley' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Hyde Park, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Hyde Park, including
+    Staatsburg. The county’s hospitals are in neighboring Poughkeepsie, so how a plan treats them matters. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Hyde Park compare Medicare Supplement, Part D and Medicare Advantage plans. Hyde Park has no hospital of its own, so the choice of plan
+    type affects where you can go.
+  </Fragment>
+
+  <h2>Medicare in Hyde Park</h2>
+  <p>
+    Hyde Park was part of the Town of Clinton until 1821, according to the town’s history page. Town Hall is at 4383 Albany Post Road, ZIP code 12538. The town lists
+    two hamlets for visitors: Hyde Park, centered on the crossroads of Market Street and Albany Post Road, and Staatsburg.
+  </p>
+  <p>
+    The National Park Service runs three sites here: the Home of Franklin D. Roosevelt, the Eleanor Roosevelt site at Val-Kill, and Vanderbilt Mansion. The Culinary Institute of America’s main campus is
+    at 1946 Campus Drive. In Staatsburg, Mills Norrie State Park is at 9 Old Post Road, ZIP code 12580.
+  </p>
+
+  <h2>Hospitals near Hyde Park</h2>
+  <p>
+    Dutchess County’s list of hospitals names none in Hyde Park. It names two in Poughkeepsie: Vassar Brothers Medical Center at 45 Reade Place, and MidHudson Regional
+    Hospital at 241 North Road. Here is how each kind of plan treats them.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, with no network to check.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Look up your hospital and your own doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling
+    program. Its office is at 114 Delafield Street in Poughkeepsie, and the town’s website points residents there. Hyde Park has no county Friendship Center. The county lists
+    centers in neighboring Poughkeepsie, at the same Delafield Street address, and in Red Hook at 59 Fisk Street.
+  </p>
+  <p>
+    For reading and programs, the Hyde Park Library is at 2 Main Street, and the Staatsburg Library is at 70 Old Post Road. The town’s site also lists Meals on Wheels of Greater
+    Hyde Park, which asks for volunteer drivers. I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Hyde Park</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Hyde Park ZIP codes 12538 and 12580 start with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

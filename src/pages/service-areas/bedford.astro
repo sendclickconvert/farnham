@@ -1,0 +1,103 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Bedford in?',
+    a: 'Bedford ZIP code 10506, Bedford Hills 10507 and Katonah 10536 all start with 105. That puts you in the state’s Westchester region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Bedford?',
+    a: 'I could not confirm a hospital in the town. Northern Westchester Hospital is in Mount Kisco, at 400 East Main Street. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital and your doctors by name.',
+  },
+  {
+    q: 'What senior programs does the Town of Bedford run?',
+    a: 'The town holds senior drop-in days at the Bedford Hills Community House, 74 Main Street. They run Mondays, Wednesdays and Fridays from 10 a.m. to 2 p.m. They are open to independent seniors age 60 and older. Call the Recreation and Parks Office at 914-666-7004.',
+  },
+  {
+    q: 'Can you help if I live in Katonah or Bedford Village?',
+    a: 'Yes. Bedford Village, Bedford Hills and Katonah are the town’s three hamlets. I meet by phone or Zoom screen-share, so it does not matter which one you live in.',
+  },
+];
+---
+
+<TownPage
+  name="Bedford"
+  slug="bedford"
+  county="westchester"
+  seoTitle="Medicare Help in Bedford, NY | Farnham Senior Health"
+  description="Local Medicare help for Bedford, Bedford Hills and Katonah, NY: Medigap, Part D, Medicare Advantage, Westchester prices, senior programs. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Bedford: Bedford Village, Bedford Hills and Katonah."
+  wikiPath="Bedford_(town),_New_York"
+  region="westchester"
+  zipPrefixes="105 (for example 10506, 10507 and 10536)"
+  mapQuery="Bedford, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Mount Kisco', slug: 'mount-kisco' }, { name: 'North Castle', slug: 'north-castle' }, { name: 'Pound Ridge', slug: 'pound-ridge' }, { name: 'Lewisboro', slug: 'lewisboro' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Bedford, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Bedford Village, Bedford Hills and
+    Katonah. The town runs senior drop-in days, and Northern Westchester Hospital is in Mount Kisco. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Bedford compare Medicare Supplement, Part D and Medicare Advantage plans. Each of the town’s three hamlets has its own library, ZIP code and park.
+  </Fragment>
+
+  <h2>Three hamlets, one town</h2>
+  <p>
+    The town’s own history page says Bedford Village is the site of the original 1680 settlement. Its landmarks include the Village Green and an 1787 courthouse. Bedford Hills is
+    the seat of town government, and Town Hall is at 321 Bedford Road, Bedford Hills, NY 10507. Katonah was moved in the late 1890s to make room for New York City’s watershed
+    expansion.
+  </p>
+  <p>
+    Each hamlet has a library. The Bedford Free Library is at 32 Village Green. The Bedford Hills Free Library is at 26 Main Street. The Katonah Village Library is at 26 Bedford
+    Road. Each hamlet also has a town park. Bedford Village Memorial Park is at 65 Greenwich Road, and Bedford Hills Memorial Park is at 60 Haines Road. Katonah Memorial Park is at the
+    top of North Street.
+  </p>
+
+  <h2>Senior programs run by the town</h2>
+  <p>
+    The Recreation and Parks Office is at 425 Cherry Street in Bedford Hills. Its senior drop-in days run Mondays, Wednesdays and Fridays from 10 a.m. to 2 p.m. at the Bedford
+    Hills Community House, 74 Main Street. They are open to independent seniors age 60 and older. The town also lists free rides for local shopping and meetings, and a Senior Advocate.
+  </p>
+  <p>
+    Senior meals work through an agreement with the Village of Mount Kisco. Home-delivered meals are for older residents assessed as medically homebound. To ask about any of it,
+    call the Recreation and Parks Office at 914-666-7004 or the Seniors Line at 914-666-7203.
+  </p>
+
+  <h2>Hospital care in Mount Kisco</h2>
+  <p>
+    I could not confirm a hospital inside the town. Northern Westchester Hospital is at 400 East Main Street in Mount Kisco. The federal CMS site lists it at that address. Here
+    is how each kind of plan treats it.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether your hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free counseling from the county</h2>
+  <p>
+    Westchester County’s Department of Senior Programs and Services runs a Medicare Information Line at (914) 813-6100. It also holds Medicare Basics workshops at the County Office
+    Building in Mount Vernon. See the county’s
+    <a href="https://seniorcitizens.westchestercountyny.gov/money-and-legal/medicare" rel="nofollow noopener" target="_blank">Medicare page</a> for current details.
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Bedford</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. I start with your doctors, your hospital and your medications. Then I compare what each option could cost in a light year
+    and in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Bedford’s ZIP codes, 10506, 10507 and 10536, all start with 105, so you fall in the Westchester price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

@@ -1,0 +1,103 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Monroe in?',
+    a: 'Monroe ZIP code 10950 starts with 109, so you are in the state’s Westchester price region, even though Monroe is in Orange County. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in Monroe?',
+    a: 'The hospital I verified for this area is Garnet Health Medical Center, at 707 East Main Street in Middletown. With a Medigap plan you can use any hospital that accepts Medicare. With a Medicare Advantage plan, ask whether it and your own doctors are in the network before you enroll.',
+  },
+  {
+    q: 'Who can use the Town of Monroe Senior Center?',
+    a: 'The Town lists the center, at 101 Mine Road, as open to Town of Monroe residents age 55 and older. It asks for proof of residency, so call (845) 783-9486 before you go.',
+  },
+  {
+    q: 'Do you help people in the Village of Harriman?',
+    a: 'Yes. Harriman ZIP code 10926 also starts with 109, so it is in the same price region as Monroe. I meet by phone or Zoom, so it does not matter which village you live in.',
+  },
+];
+---
+
+<TownPage
+  name="Monroe"
+  slug="monroe"
+  county="orange"
+  seoTitle="Medicare Help in Monroe, NY | Farnham Senior Health"
+  description="Local Medicare help for Monroe and Harriman, NY: Medigap, Part D and Medicare Advantage, Westchester-region prices and free counseling. Phone or Zoom."
+  subtitle="Plain-English Medicare guidance for the Town of Monroe and the Villages of Monroe and Harriman."
+  wikiPath="Monroe,_New_York"
+  region="westchester"
+  zipPrefixes="109 (for example 10950 and 10926)"
+  mapQuery="Monroe, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Woodbury', slug: 'woodbury' }, { name: 'Tuxedo', slug: 'tuxedo' }, { name: 'Chester', slug: 'chester' }, { name: 'Blooming Grove', slug: 'blooming-grove' }, { name: 'Goshen', slug: 'goshen' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Monroe, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Monroe and the Villages of Monroe and
+    Harriman. Your ZIP code starts with 109, so Orange County prices follow the Westchester region. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in Monroe compare Medicare Supplement, Part D and Medicare Advantage plans. The Town runs a Senior Center for residents 55 and older, and I can help with the
+    insurance side.
+  </Fragment>
+
+  <h2>Which office is yours: town, village or both</h2>
+  <p>
+    Monroe is a town with villages inside it, so you may deal with more than one office. Town Hall is at 1465 Orange Turnpike, and the phone is (845) 783-1900. The Village of Monroe
+    has its own hall at 7 Stage Road. The Village of Harriman has its own hall at 1 Church Street, and Harriman’s ZIP code is 10926. Harriman says it sits almost evenly between the
+    Towns of Woodbury and Monroe. Plan prices follow your ZIP code, not your village, and both ZIP codes begin with 109.
+  </p>
+
+  <h2>The Senior Center and getting around</h2>
+  <p>
+    The Town of Monroe Senior Center is at 101 Mine Road. The Town lists it as open to residents 55 and older, with proof of residency required. The Town lists exercise classes,
+    BINGO, card games and blood pressure screenings on the second Thursday of the month. The phone is (845) 783-9486.
+  </p>
+  <p>
+    The Town also runs Dial-A-Ride from 91 Mine Road. Its phone is (845) 783-6222. The Town’s page lists a $1.00 fare for riders 55 and older, with verification. The service
+    area includes the Villages of Monroe, Harriman and South Blooming Grove, with limited service to parts of Chester, Kiryas Joel and Wallkill. Fares and hours can change, so confirm
+    them with the Town.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    The hospital I verified for this area is Garnet Health Medical Center, at 707 East Main Street in Middletown. How it fits with your plan depends on the plan type.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare, including this one.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Ask whether this hospital and your own doctors are in it before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    New York’s free Medicare counseling program is HIICAP. You can reach it through the state’s toll-free line at 1-800-701-0501. The state says callers are asked for their
+    county and are connected to the local program, so say Orange County. The
+    <a href="https://aging.ny.gov/health-insurance-information-counseling-and-assistance-program-hiicap" rel="nofollow noopener" target="_blank">state HIICAP page</a> explains
+    what counselors cover. The Monroe Free Library is at 44 Millpond Parkway, and its phone is (845) 783-4411. It is open until 8:00 pm Monday through Thursday.
+  </p>
+  <p>
+    I teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>How I work with people in Monroe</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Monroe’s ZIP code, 10950, and Harriman’s, 10926, start with 109. That puts you in the Westchester price region, which is not the same as the Mid-Hudson region used for
+      Newburgh or Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

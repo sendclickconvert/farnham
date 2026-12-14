@@ -1,0 +1,100 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Stanfordville in?',
+    a: 'Stanfordville ZIP code 12581 starts with 125, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code.',
+  },
+  {
+    q: 'Is there a hospital in the Town of Stanford?',
+    a: 'The county’s list of Dutchess hospitals has none in Stanford. It does list Northern Dutchess Hospital at 6511 Springbrook Avenue in Rhinebeck and Vassar Brothers Medical Center at 45 Reade Place in Poughkeepsie. A Medigap plan works at any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check each hospital by name.',
+  },
+  {
+    q: 'Is there a county senior center in Stanford?',
+    a: 'The Dutchess County Office for the Aging lists no Friendship Center in Stanford. It lists one in Millerton at 28 Century Boulevard and one in Red Hook at 59 Fisk Street. The town site also lists a Forever Young Club, so ask Town Hall about it.',
+  },
+  {
+    q: 'Do you help people in Bangall as well as Stanfordville?',
+    a: 'Yes. Bangall and Stanfordville are both in the Town of Stanford, and I help people in either one by phone or Zoom.',
+  },
+];
+---
+
+<TownPage
+  name="Stanford"
+  slug="stanford"
+  county="dutchess"
+  seoTitle="Medicare Help in Stanford, NY | Farnham Senior Health"
+  description="Local Medicare help for the Town of Stanford, NY (Stanfordville, Bangall): Medigap, Part D and Medicare Advantage by phone or Zoom. Mid-Hudson prices."
+  subtitle="Plain-English Medicare guidance for the Town of Stanford, including Stanfordville and Bangall."
+  wikiPath="Stanford,_New_York"
+  region="midHudson"
+  zipPrefixes="125 (for example 12581)"
+  mapQuery="Stanfordville, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Washington', slug: 'washington' }, { name: 'Pine Plains', slug: 'pine-plains' }, { name: 'Clinton', slug: 'clinton' }, { name: 'Milan', slug: 'milan' }, { name: 'Amenia', slug: 'amenia' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in the Town of Stanford, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in Stanfordville, Bangall and the
+    rest of the town. There is no hospital in town, so I look at how each plan treats the hospitals the county lists. The first conversation is no-cost.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people in the Town of Stanford compare Medicare Supplement, Part D and Medicare Advantage plans. Your ZIP code, 12581 for Stanfordville, puts you in the Mid-Hudson
+    price region.
+  </Fragment>
+
+  <h2>The Town of Stanford</h2>
+  <p>
+    The town’s own site describes about 50 square miles in northeastern Dutchess County, with two historic hamlets, Stanfordville and Bangall. Town Hall is at 26 Town Hall Road in
+    Stanfordville. The town was established in 1793. Most of it is served by the Pine Plains Central School District, and parts fall in the Millbrook, Rhinebeck and Webutuck
+    districts. Your doctor list comes first when I compare plans, wherever those doctors practice.
+  </p>
+
+  <h2>Hospitals and doctors</h2>
+  <p>
+    The county’s hospital list shows none in Stanford. It does list Northern Dutchess Hospital, at 6511 Springbrook Avenue in Rhinebeck, and Vassar Brothers Medical Center, at
+    45 Reade Place in Poughkeepsie.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check each hospital and doctor by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Free local help</h2>
+  <p>
+    The Dutchess County Office for the Aging runs
+    <a href="https://www.dutchessny.gov/Departments/Aging/OFA-Health-Insurance.htm" rel="nofollow noopener" target="_blank">HIICAP</a>, New York’s free Medicare counseling program.
+    Its hotline is 845-486-2566. The county’s Friendship Centers are in other towns, including Millerton and Red Hook. The town site
+    lists a Forever Young Club under its community pages.
+  </p>
+  <p>
+    The Stanford Free Library is at 6035 Route 82. It is open 9 am to 7 pm Monday through Friday and 9 am to 2 pm on Saturday. Its calendar has listed a caregiver session with the
+    Dutchess County Office for the Aging. I also teach no-cost Medicare 101 classes by Zoom. See the <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <h2>Land and landmarks</h2>
+  <p>
+    The town site lists the Lovett Preserve, the Buttercup Sanctuary, Burdick Park and the Stissing Mountain Multiple Use Area. The Bangall Post Office, at 105 Hunns Lake Road, is
+    in the National Park Service’s National Register records.
+  </p>
+
+  <h2>How I work with people in Stanford</h2>
+  <p>
+    I meet by phone or Zoom, so you can stay home. We start with your doctors, your hospital and your medications. Then I compare what each option would cost in a light year and
+    in a heavy-care year. If you are turning 65, read <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether your coverage still makes sense</a>, or
+    <a href="/medicare-supplement/when-can-you-change-your-medigap-plan">see when you can change your Medigap plan</a>.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Stanfordville’s ZIP code, 12581, starts with 125, so you fall in the Mid-Hudson price region. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>

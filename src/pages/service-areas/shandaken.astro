@@ -1,0 +1,103 @@
+---
+import TownPage from '../../components/TownPage.astro';
+
+const faqs = [
+  {
+    q: 'Which Medigap price region is Shandaken in?',
+    a: 'Shandaken ZIP codes such as 12464, 12465 and 12480 start with 124, which puts you in the state’s Mid-Hudson region. Your region comes from the first three digits of your ZIP code. The table above shows the range the state lists for that region.',
+  },
+  {
+    q: 'Is there a hospital in Shandaken?',
+    a: 'I could not confirm a hospital inside the town. Two I could confirm are Margaretville Hospital, 42084 State Highway 28, and HealthAlliance Hospital, 105 Mary’s Avenue in Kingston. A Medigap plan lets you use any hospital that accepts Medicare. A Medicare Advantage plan uses a network, so check the hospital by name.',
+  },
+  {
+    q: 'Where can I get free Medicare counseling near Shandaken?',
+    a: 'The Ulster County Office for the Aging runs HIICAP, New York’s free Medicare counseling program. Call (845) 340-3456. The county says it can also set up appointments in the community.',
+  },
+  {
+    q: 'I live up a hollow or on a mountain road. Can you still help me?',
+    a: 'Yes. I meet by phone or Zoom screen-share, so the road you live on does not matter. We can go through your plan together without either of us driving.',
+  },
+];
+---
+
+<TownPage
+  name="Shandaken"
+  slug="shandaken"
+  county="ulster"
+  seoTitle="Medicare Help in Shandaken, NY | Farnham Senior Health"
+  description="Medicare help for Shandaken, NY, including Phoenicia, Pine Hill and Mount Tremper: Medigap, Part D and Medicare Advantage, with Mid-Hudson prices."
+  subtitle="Plain-English Medicare guidance for the Town of Shandaken, from Phoenicia and Mount Tremper to Pine Hill and Big Indian."
+  wikiPath="Shandaken,_New_York"
+  region="midHudson"
+  zipPrefixes="124 (for example 12464, 12465, 12480)"
+  mapQuery="Shandaken, NY"
+  faqs={faqs}
+  nearby={[{ name: 'Woodstock', slug: 'woodstock' }, { name: 'Olive', slug: 'olive' }, { name: 'Hurley', slug: 'hurley' }, { name: 'Kingston', slug: 'kingston' }]}
+  isoModified="2026-12-14"
+>
+  <Fragment slot="answer">
+    <strong>Medicare help in Shandaken, by phone or Zoom.</strong> I compare Medigap, Part D and Medicare Advantage plans for people in the Town of Shandaken, including
+    Phoenicia, Pine Hill and Mount Tremper. The first conversation is no-cost and carries no obligation.
+  </Fragment>
+  <Fragment slot="lead">
+    I help people across the Town of Shandaken compare Medicare plans. The town has twelve hamlets spread along mountain roads, so I do much of this work by phone or Zoom.
+  </Fragment>
+
+  <h2>Twelve hamlets, one town</h2>
+  <p>
+    The Town of Shandaken lists twelve hamlets on its own website. They are Mount Tremper, Mount Pleasant, Phoenicia, Chichester, Woodland Valley, Allaben, Shandaken,
+    Bushnellsville, Big Indian, Oliverea, Pine Hill and Highmount. The town calls Phoenicia its largest hamlet. Town Hall is at 7209 NY-28, in Allaben. The office is open
+    Monday to Friday from 9 a.m. to 3 p.m., and the town asks you to call ahead at (845) 688-7165.
+  </p>
+  <p>
+    Ask me about any of these places. Medicare plan prices follow your ZIP code, and the town’s own pages show ZIP codes in the 124 range, such as 12464 in Phoenicia and 12465
+    in Pine Hill.
+  </p>
+
+  <h2>Hospitals and your plan</h2>
+  <p>
+    I could not confirm a hospital inside Shandaken. Margaretville Hospital is at 42084 State Highway 28 in Margaretville. HealthAlliance Hospital is at 105 Mary’s Avenue in
+    Kingston. Both appear on the Westchester Medical Center Health Network’s website. Which one you would use depends on where you live and what kind of care you need.
+  </p>
+  <ul>
+    <li><strong>A <a href="/services/medicare-supplement">Medigap plan</a></strong> lets you use any hospital or doctor that accepts Medicare.</li>
+    <li><strong>A <a href="/services/medicare-advantage">Medicare Advantage plan</a></strong> uses a network. Check your hospital and doctors by name before you enroll.</li>
+  </ul>
+  <p>
+    Read <a href="/medicare-advantage-vs-medigap">Medigap or Medicare Advantage</a> for the full comparison. If you take regular medications, see
+    <a href="/services/prescription-drug-plans">Part D drug plans</a>.
+  </p>
+
+  <h2>Local help beyond the plan itself</h2>
+  <p>
+    Some help in Shandaken comes from neighbors and local groups. Phoenicia Library is at 48 Main Street, and Morton Memorial Library is at 22 Elm Street in Pine Hill. The
+    Pine Hill Community Center is at 287 Main Street. The Phoenicia Food Pantry serves Shandaken residents on Thursdays from 10 a.m. to noon and by appointment, at the United
+    Methodist Church on Church Street.
+  </p>
+  <p>
+    The town’s website points seniors to Catskill Neighbors for transportation and assistance. Catskill Neighbors says its volunteers help seniors stay in their own homes
+    across Ulster, Delaware and Greene counties. It runs a rides program for medical appointments in remote areas. Its number is 845-280-0459.
+  </p>
+
+  <h2>Free Medicare counseling</h2>
+  <p>
+    The Ulster County Office for the Aging runs
+    <a href="https://www.ulstercountyny.gov/Departments/Aging/Services/Medicare-and-Insurance-Assistance-HIICAP" rel="nofollow noopener" target="_blank">HIICAP</a>,
+    New York’s free Medicare counseling program. The office is at 1003 Development Court in Kingston, and the number is (845) 340-3456. You may use HIICAP, me, or both.
+  </p>
+
+  <h2>How I work with people in Shandaken</h2>
+  <p>
+    I meet by phone or Zoom. We start with your doctors, your hospital and your medications. If you are turning 65, read
+    <a href="/your-first-medicare-decisions">your first Medicare decisions</a>. If you already have a plan,
+    <a href="/does-your-coverage-still-make-sense">check whether it still makes sense</a>. I also teach no-cost Medicare 101 classes by Zoom. See the
+    <a href="/events">classes page</a> for the current list.
+  </p>
+
+  <Fragment slot="cost">
+    <p>
+      Shandaken ZIP codes start with 124, so you fall in the Mid-Hudson price region, the same as Woodstock and Kingston. Standard Plan G has a higher monthly price. A <a href="/services/high-deductible-medicare-supplement">High-Deductible Plan G</a> has a lower monthly price and a yearly deductible. Here is what the state lists for your region.
+    </p>
+  </Fragment>
+</TownPage>
