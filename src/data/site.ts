@@ -45,7 +45,8 @@ export const BUSINESS = {
 
   // Service-area business: NO street address and NO P.O. box is shown anywhere on the site (Bryan, 14 Dec 2026).
   // Jim's own profiles for the footer icons. Leave a value empty until Jim supplies the real URL; empty ones are not shown.
-  social: { facebook: '', youtube: '' },
+  // Add any other profile here too (linkedin, instagram, x, pinterest...): every non-empty one goes into the Organization's sameAs.
+  social: { facebook: '', youtube: '', linkedin: '', instagram: '' } as Record<string, string>,
 
   owner: 'James W. Farnham',
   // Domain: jimfarnhaminsurance.com, bought in the Farnham GHL sub-account on 14 Dec 2026 and connected

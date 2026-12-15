@@ -77,6 +77,10 @@ const topics = [
   { '@type': 'Thing', name: 'Centers for Medicare & Medicaid Services', sameAs: WIKI('Centers_for_Medicare_%26_Medicaid_Services') },
 ];
 
+// The business's own profiles (Facebook, YouTube, LinkedIn and so on, from BUSINESS.social). They go on the
+// Organization only, never on the Person, and only once a real URL is filled in.
+const profileLinks = Object.values(BUSINESS.social).filter(Boolean) as string[];
+
 const businessSchema = {
   '@context': 'https://schema.org',
   '@type': 'InsuranceAgency',
@@ -88,6 +92,7 @@ const businessSchema = {
   email: BUSINESS.email,
   image: `${BUSINESS.url}/images/farnham-og.jpg`,
   logo: `${BUSINESS.url}/images/farnham-logo-1200.png`,
+  ...(profileLinks.length ? { sameAs: profileLinks } : {}),
   priceRange: 'No-cost consultation',
   // Street address and geo only once Jim supplies a real one (service-area business until then).
   address: {
@@ -131,6 +136,7 @@ const organizationLite = {
   name: BUSINESS.legalName,
   url: BUSINESS.url,
   logo: `${BUSINESS.url}/images/farnham-logo-1200.png`,
+  ...(profileLinks.length ? { sameAs: profileLinks } : {}),
   telephone: BUSINESS.phone,
 };
 const websiteSchema = {
