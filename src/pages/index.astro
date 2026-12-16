@@ -5,7 +5,6 @@ import TrustBar from '../components/TrustBar.astro';
 import ServiceCard from '../components/ServiceCard.astro';
 import CTASection from '../components/CTASection.astro';
 import { BUSINESS, SERVICES, MEDICARE_2027 } from '../data/site';
-import { NY_RATES, money } from '../data/medigap-rates';
 
 // Client-requested display order for the "How I Can Help" grid (site.ts stays untouched).
 const SERVICE_ORDER = [
@@ -65,10 +64,6 @@ const faqs = [
   {
     q: 'Does Medicare cover dental, vision and hearing?',
     a: 'Original Medicare generally does not cover routine dental, vision or hearing care. Stand-alone plans can help, and some Medicare Advantage plans include extra benefits. Check what each plan pays before you decide.',
-  },
-  {
-    q: 'How much does Medigap cost in the Hudson Valley?',
-    a: `New York lists Plan G prices by region. For the Mid-Hudson region the state lists ${money(NY_RATES.regions.midHudson.planG.min)} to ${money(NY_RATES.regions.midHudson.planG.max)} a month. These are ranges, not quotes, and your ZIP code decides your region.`,
   },
   {
     q: 'Do I pay for your help?',
@@ -233,7 +228,7 @@ const placeGroups = [
         A Medigap plan is private insurance that works alongside Original Medicare. It pays costs Medicare leaves to you, such as
         deductibles, copays and coinsurance. The law sets the benefits for each plan letter, so Plan G from one company pays the
         same as Plan G from another. You can use any provider that accepts Medicare, with no network and no referrals. Drug
-        coverage is separate. Read <a href="/services/medicare-supplement" class="text-crst-accent font-semibold">what a standard Plan G pays, what it does not, and what it costs in the Hudson Valley</a>. Also see <a href="/medigap-open-enrollment" class="text-crst-accent font-semibold">Medigap open enrollment</a>, the <a href="/medigap-pros-and-cons" class="text-crst-accent font-semibold">pros and cons</a> and <a href="/medicare-supplement/when-can-you-change-your-medigap-plan" class="text-crst-accent font-semibold">when you can change plans</a>.
+        coverage is separate. Read <a href="/services/medicare-supplement" class="text-crst-accent font-semibold">what a standard Plan G pays and what it does not</a>. Also see <a href="/medigap-open-enrollment" class="text-crst-accent font-semibold">Medigap open enrollment</a>, the <a href="/medigap-pros-and-cons" class="text-crst-accent font-semibold">pros and cons</a> and <a href="/medicare-supplement/when-can-you-change-your-medigap-plan" class="text-crst-accent font-semibold">when you can change plans</a>.
       </p>
 
       <h3 class="text-2xl font-display text-crst-primary mt-10 mb-3">High-Deductible Medigap</h3>
@@ -267,52 +262,6 @@ const placeGroups = [
         Original Medicare generally does not cover routine dental, vision or hearing care. Stand-alone plans can help with those costs. Hospital
         indemnity coverage pays a cash benefit if you are admitted to the hospital. See
         <a href="/services/dental-vision-hearing" class="text-crst-accent font-semibold">what these plans do and what to ask before you buy</a>.
-      </p>
-    </div>
-  </section>
-
-  <!-- What Medigap costs -->
-  <section class="py-16 lg:py-20 bg-navy-50/60">
-    <div class="container-narrow">
-      <h2 class="text-3xl sm:text-4xl font-display text-crst-primary mb-5 text-balance">What Medigap Costs in the Hudson Valley</h2>
-      <p class="text-navy-600 leading-relaxed mb-5">
-        New York publishes its own Medigap price tables. Your price region depends on the first three digits of your ZIP code, not on your county.
-        This is the range the state lists for each region, from the lowest-priced insurer to the highest.
-      </p>
-      <div class="overflow-x-auto rounded-xl border border-navy-100 bg-white mb-4">
-        <table class="w-full text-left text-sm">
-          <thead class="bg-navy-50 text-navy-700">
-            <tr>
-              <th class="px-4 py-3 font-heading font-semibold">Region (ZIP starts with)</th>
-              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
-              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-navy-100 text-navy-700">
-            <tr>
-              <td class="px-4 py-3">{NY_RATES.regions.midHudson.name} ({NY_RATES.regions.midHudson.zips})</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.planG.min)} to {money(NY_RATES.regions.midHudson.planG.max)}</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.hdG.min)} to {money(NY_RATES.regions.midHudson.hdG.max)}</td>
-            </tr>
-            <tr>
-              <td class="px-4 py-3">{NY_RATES.regions.westchester.name} ({NY_RATES.regions.westchester.zips})</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.planG.min)} to {money(NY_RATES.regions.westchester.planG.max)}</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.hdG.min)} to {money(NY_RATES.regions.westchester.hdG.max)}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="text-sm text-navy-500 leading-relaxed mb-4">
-        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums effective {NY_RATES.effective},
-        checked {NY_RATES.checked}. These are ranges, not quotes. They are not my prices, and I do not represent every insurer the state lists. New York had not posted its final 2027 regional tables when I checked, so 2027 prices may differ.
-      </p>
-      <p class="text-navy-600 leading-relaxed">
-        Every insurer pays the same benefits for the same plan letter. So the real questions are your price, the company behind the plan, and
-        whether a high deductible suits how you use care. I look up what is offered at your ZIP code and walk through it with you.
-      </p>
-      <p class="text-sm text-navy-500 leading-relaxed mt-4">
-        For official Medicare information, visit <a href="https://www.medicare.gov" rel="nofollow noopener" target="_blank">Medicare.gov</a>. Last reviewed December 14, 2026.
-        Learn more <a href="/about">about Jim Farnham</a>.
       </p>
     </div>
   </section>

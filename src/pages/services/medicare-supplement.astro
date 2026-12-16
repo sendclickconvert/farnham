@@ -5,7 +5,6 @@ import CTASection from '../../components/CTASection.astro';
 import Disclaimer from '../../components/Disclaimer.astro';
 import AuthorByline from '../../components/AuthorByline.astro';
 import { BUSINESS, MEDICARE_2027 } from '../../data/site';
-import { NY_RATES, money } from '../../data/medigap-rates';
 
 const title = 'Medicare Supplement Insurance (Medigap)';
 const description = 'A Medicare Supplement (Medigap) plan works alongside Original Medicare to pay the deductibles, copays and coinsurance it leaves. Learn which plan fits you.';
@@ -150,50 +149,6 @@ const pageSchema = {
       <p>
         Plan G pays the Part A deductible. It does not pay the Part B deductible or the Part B premium. Your Medigap
         premium comes on top of what you pay Medicare.
-      </p>
-
-      <h2>What Medigap costs in the Hudson Valley</h2>
-      <p>
-        New York publishes its own price tables for Medigap. Your region depends on the first three digits of your ZIP code,
-        not on your county. Here is the range the state lists for each region, from the lowest-priced insurer to the highest:
-      </p>
-      <div class="not-prose my-6 overflow-x-auto rounded-xl border border-navy-100">
-        <table class="w-full text-left text-sm">
-          <thead class="bg-navy-50 text-navy-700">
-            <tr>
-              <th class="px-4 py-3 font-heading font-semibold">Region (ZIP starts with)</th>
-              <th class="px-4 py-3 font-heading font-semibold">Standard Plan G, per month</th>
-              <th class="px-4 py-3 font-heading font-semibold">High-Deductible Plan G, per month</th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-navy-100 text-navy-700">
-            <tr>
-              <td class="px-4 py-3">{NY_RATES.regions.midHudson.name} ({NY_RATES.regions.midHudson.zips})</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.planG.min)} to {money(NY_RATES.regions.midHudson.planG.max)}</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.midHudson.hdG.min)} to {money(NY_RATES.regions.midHudson.hdG.max)}</td>
-            </tr>
-            <tr>
-              <td class="px-4 py-3">{NY_RATES.regions.westchester.name} ({NY_RATES.regions.westchester.zips})</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.planG.min)} to {money(NY_RATES.regions.westchester.planG.max)}</td>
-              <td class="px-4 py-3">{money(NY_RATES.regions.westchester.hdG.min)} to {money(NY_RATES.regions.westchester.hdG.max)}</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="text-sm text-navy-500">
-        Source: <a href={NY_RATES.sourceUrl} rel="nofollow noopener" target="_blank">{NY_RATES.sourceName}</a>, monthly premiums
-        effective {NY_RATES.effective}, checked {NY_RATES.checked}. These are ranges, not quotes. They are not my prices, and I do
-        not represent every insurer the state lists. New York had not posted final 2027 regional tables when I checked on
-        {NY_RATES.checked}, so 2027 prices may differ.
-      </p>
-      <p>
-        Ulster County towns such as <a href="/service-areas/kingston">Kingston</a>, <a href="/service-areas/new-paltz">New Paltz</a>
-        and <a href="/service-areas/saugerties">Saugerties</a> fall in the Mid-Hudson region. So do
-        <a href="/service-areas/poughkeepsie">Poughkeepsie</a>, <a href="/service-areas/rhinebeck">Rhinebeck</a> and
-        <a href="/service-areas/newburgh">Newburgh</a>, along with <a href="/service-areas/woodstock">Woodstock</a>.
-        <a href="/service-areas/white-plains">White Plains</a> falls in the Westchester region. <a href="/service-areas/middletown">Middletown</a>
-        does too, because its ZIP codes start with 109, which the state’s tables place in the Westchester region. Connecticut publishes its own
-        <a href={NY_RATES.ctSourceUrl} rel="nofollow noopener" target="_blank">rate sheet</a>.
       </p>
 
       <h2>How to compare Medigap insurers</h2>

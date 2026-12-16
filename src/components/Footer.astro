@@ -5,9 +5,6 @@ import { BUSINESS, SERVICES, COUNTIES, DISCLAIMERS } from '../data/site';
 const currentYear = Math.max(new Date().getFullYear(), 2027);
 // Jim's disclaimer: the NY license number and High-Deductible paragraph appear on the home page only.
 const isHome = Astro.url.pathname === '/';
-// County names for the map caption (from the same list as the Service Areas links).
-const names = Object.values(COUNTIES).map((c) => c.name.replace(' County', ''));
-const countyNames = names.length > 1 ? `${names.slice(0, -1).join(', ')} and ${names[names.length - 1]} counties` : `${names[0]} County`;
 // Social links appear only when a real profile URL is set in BUSINESS.social (src/data/site.ts).
 const ICONS = {
   facebook: 'M13.5 21v-7.5h2.5l.5-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.5V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H8v3h2.5V21h3z',
@@ -28,7 +25,7 @@ const socials = [
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8">
 
         <!-- Company info -->
-        <div class="lg:col-span-3">
+        <div class="lg:col-span-5">
           <a href="/" title={`${BUSINESS.name} — Home`} class="inline-block mb-5">
             <img src="/images/farnham-logo-white.svg" alt={`${BUSINESS.name} — a non-government health insurance agent`} width="3228" height="1067" class="w-64 max-w-full h-auto" loading="lazy" />
           </a>
@@ -62,7 +59,7 @@ const socials = [
         </div>
 
         <!-- Plans -->
-        <div class="lg:col-span-2">
+        <div class="lg:col-span-3">
           <h2 class="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-4">Medicare Plans</h2>
           <ul class="space-y-2">
             {SERVICES.map((service) => (
@@ -73,7 +70,7 @@ const socials = [
           </ul>
         </div>
 
-        <!-- Service areas + company -->
+        <!-- Service areas -->
         <div class="lg:col-span-2">
           <h2 class="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-4">Service Areas</h2>
           <ul class="space-y-2">
@@ -81,7 +78,11 @@ const socials = [
               <li><a href={`/service-areas/${county.slug}`} title={county.name} class="text-sm hover:text-white transition-colors">{county.name}</a></li>
             ))}
           </ul>
-          <h2 class="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-4 mt-6">Company</h2>
+        </div>
+
+        <!-- Company -->
+        <div class="lg:col-span-2">
+          <h2 class="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-4">Company</h2>
           <ul class="space-y-2">
             <li><a href="/about" class="text-sm hover:text-white transition-colors">About Jim</a></li>
             <li><a href="/medicare-basics" class="text-sm hover:text-white transition-colors">Medicare Basics</a></li>
@@ -89,15 +90,6 @@ const socials = [
             <li><a href="/faq" class="text-sm hover:text-white transition-colors">FAQ</a></li>
             <li><a href="/contact" class="text-sm hover:text-white transition-colors">Contact</a></li>
           </ul>
-        </div>
-
-        <!-- Service area map (a drawn map of the four counties: no street address, no pin) -->
-        <div class="md:col-span-2 lg:col-span-5">
-          <h2 class="text-white font-heading font-semibold text-sm uppercase tracking-wider mb-4">Our Service Area</h2>
-          <a href="/service-areas" title="See our service areas" class="block">
-            <img src="/images/service-area-map.svg" alt="Map of the service area: Ulster, Dutchess, Orange and Westchester counties, New York" width="600" height="395" class="w-full h-auto rounded-lg border border-white/10" loading="lazy" />
-          </a>
-          <p class="text-xs text-white/50 mt-2">{countyNames}, New York.</p>
         </div>
       </div>
 
